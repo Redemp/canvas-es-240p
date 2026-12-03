@@ -1,0 +1,1022 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Canvas: native 320x240 240p profile. Loaded last for the compact 240p layout.
+     Safe content: x=16..304, y=12..228. Default: seven larger list rows.
+     Font sizes allow for Batocera's default 1.5x scaling at 240 lines.
+     Larger font settings use fewer rows. Physical 240p validation remains. -->
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <crtFontScaleSetting>${settings.FontScale}</crtFontScaleSetting>
+    <crtFontScale>1.5</crtFontScale>
+    <crtFontScale if="${crtFontScaleSetting} &gt;= '0' &amp;&amp; ${crtFontScaleSetting} &lt; '4'">${crtFontScaleSetting} * 1.0</crtFontScale>
+    <crtFontScale if="${crtFontScale} &lt;= 0 || ${crtFontScale} &gt;= 4">1.5</crtFontScale>
+    <crtMenuScaleSetting>${settings.MenuFontScale}</crtMenuScaleSetting>
+    <crtMenuScale>1.5</crtMenuScale>
+    <crtMenuScale if="${crtMenuScaleSetting} &gt;= '0' &amp;&amp; ${crtMenuScaleSetting} &lt; '4'">${crtMenuScaleSetting} * 1.0</crtMenuScale>
+    <crtMenuScale if="${crtMenuScale} &lt;= 0 || ${crtMenuScale} &gt;= 4">1.5</crtMenuScale>
+    <crtRows>7</crtRows>
+    <crtRows if="${crtFontScale} &gt; 1.5">6</crtRows>
+    <crtRows if="${crtFontScale} &gt; 1.9">5</crtRows>
+    <crtRows if="${crtFontScale} &gt; 2.2">4</crtRows>
+    <crtRows if="${crtFontScale} &gt; 2.6">3</crtRows>
+    <crtRows if="${crtFontScale} &gt; 3.2">2</crtRows>
+    <crtSelectorHeight>0.675 / ${crtRows}</crtSelectorHeight>
+    <crtListFont>0.05</crtListFont>
+    <crtListFont if="${crtFontScale} &lt; 1.5">0.075 / ${crtFontScale}</crtListFont>
+    <crtHeaderFont>0.075 / ${crtFontScale}</crtHeaderFont>
+    <crtTitleFont>0.075 / ${crtFontScale}</crtTitleFont>
+    <crtSmallFont>0.0625 / ${crtFontScale}</crtSmallFont>
+    <crtHelpFont>0.0626 / ${crtFontScale}</crtHelpFont>
+    <crtMenuHeaderFont>0.0626 / ${crtMenuScale}</crtMenuHeaderFont>
+    <crtMenuBodyFont>0.066666667 / ${crtMenuScale}</crtMenuBodyFont>
+    <crtMenuSmallFont>0.058333333 / ${crtMenuScale}</crtMenuSmallFont>
+    <status240pFont>0.0626 / ${crtFontScale}</status240pFont>
+  </variables>
+  <view name="basic,detailed,video,grid,gamecarousel">
+    <!-- Typed stubs also hide built-in defaults in views the original theme omitted. -->
+    <image name="logo,md_image,md_thumbnail,md_marquee" />
+    <text name="logoText,md_name,md_description,md_lbl_rating,md_lbl_releasedate,md_lbl_developer,md_lbl_publisher,md_lbl_genre,md_lbl_players,md_lbl_lastplayed,md_lbl_playcount,md_lbl_gametime,md_developer,md_publisher,md_genre,md_players,md_playcount,md_gametime" />
+    <datetime name="md_releasedate,md_lastplayed" />
+    <rating name="md_rating" />
+    <video name="md_video" />
+    <control name="md_image,md_video,md_description">
+      <visible>false</visible>
+    </control>
+    <image name="md_flag,md_kidgame,md_notkidgame,md_cheevos,md_notcheevos,md_hidden,md_manual,md_nomanual,md_savestate,md_nosavestate" />
+    <control name="logo,logoText,system_name,console-icon,gamecarouselLogo,gamecarouselLogoText,md_lbl_rating,md_lbl_releasedate,md_lbl_developer,md_lbl_publisher,md_lbl_genre,md_lbl_players,md_lbl_lastplayed,md_lbl_playcount,md_lbl_gametime,md_rating,lbl_rating,md_releasedate,md_developer,md_publisher,md_genre,md_players,md_lastplayed,md_playcount,md_gametime,md_gametime_custom,md_marquee,md_thumbnail,md_name,md_flag,ghost_flag,md_manual,md_nomanual,ghost_manual,md_savestate,md_nosavestate,ghost_savestate,md_cheevos,md_notcheevos,ghost_cheevos,md_kidgame,md_notkidgame,ghost_kidgame,md_hidden,ghost_hidden,frame,frame2,gridLineLeft,gridLineRight,gridLineUp,gridLineDown,helpInformations,helpFrame,game-list-background,game-list-background-shadow,game-metadata-background-image-base,game-metadata-background-image-extended,game-metadata-background-shadow-base,game-metadata-background-shadow-extended,playtime-logo,none,description,backgroundx">
+      <visible>false</visible>
+    </control>
+    <rectangle name="240p-shade" extra="true">
+      <pos>0 0</pos>
+      <size>1 1</size>
+      <color>000000A0</color>
+      <zIndex>10000</zIndex>
+    </rectangle>
+    <text name="240p-title" extra="true">
+      <text>${system.fullName}</text>
+      <pos>0.05 0.1</pos>
+      <size>0.9 0.075</size>
+      <origin>0 0</origin>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${crtHeaderFont}</fontSize>
+      <color>FFFFFF</color>
+      <alignment>left</alignment>
+      <verticalAlignment>center</verticalAlignment>
+      <autoScroll>horizontal</autoScroll>
+      <autoScrollDelay>2500</autoScrollDelay>
+      <autoScrollSpeed>25</autoScrollSpeed>
+      <glowSize>0</glowSize>
+      <zIndex>10020</zIndex>
+      <x>0.05</x>
+      <y>0.1</y>
+      <w>0.9</w>
+      <h>0.075</h>
+      <scale>1</scale>
+      <offset>0 0</offset>
+      <offsetX>0</offsetX>
+      <offsetY>0</offsetY>
+      <rotation>0</rotation>
+      <reflexion>0 0</reflexion>
+      <multiLine>false</multiLine>
+    </text>
+    <helpsystem name="help">
+      <pos>0.05 0.916666667</pos>
+      <origin>0 0.5</origin>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${crtHelpFont}</fontSize>
+      <textColor>FFFFFF</textColor>
+      <iconColor>FFFFFF</iconColor>
+      <glowSize>0</glowSize>
+      <iconStart>./240p-help-start.svg</iconStart>
+      <iconSelect>./240p-help-select.svg</iconSelect>
+      <iconA>./240p-help-a.svg</iconA>
+      <iconY>./240p-help-y.svg</iconY>
+    </helpsystem>
+  </view>
+  <customView name="grid-detailed">
+    <image name="md_flag,md_kidgame,md_notkidgame,md_cheevos,md_notcheevos,md_hidden,md_manual,md_nomanual,md_savestate,md_nosavestate" />
+    <control name="logo,logoText,system_name,console-icon,gamecarouselLogo,gamecarouselLogoText,md_lbl_rating,md_lbl_releasedate,md_lbl_developer,md_lbl_publisher,md_lbl_genre,md_lbl_players,md_lbl_lastplayed,md_lbl_playcount,md_lbl_gametime,md_rating,lbl_rating,md_releasedate,md_developer,md_publisher,md_genre,md_players,md_lastplayed,md_playcount,md_gametime,md_gametime_custom,md_marquee,md_thumbnail,md_name,md_flag,ghost_flag,md_manual,md_nomanual,ghost_manual,md_savestate,md_nosavestate,ghost_savestate,md_cheevos,md_notcheevos,ghost_cheevos,md_kidgame,md_notkidgame,ghost_kidgame,md_hidden,ghost_hidden,frame,frame2,gridLineLeft,gridLineRight,gridLineUp,gridLineDown,helpInformations,helpFrame,game-list-background,game-list-background-shadow,game-metadata-background-image-base,game-metadata-background-image-extended,game-metadata-background-shadow-base,game-metadata-background-shadow-extended,playtime-logo,none,description,backgroundx">
+      <visible>false</visible>
+    </control>
+    <rectangle name="240p-shade" extra="true">
+      <pos>0 0</pos>
+      <size>1 1</size>
+      <color>000000A0</color>
+      <zIndex>10000</zIndex>
+    </rectangle>
+    <text name="240p-title" extra="true">
+      <text>${system.fullName}</text>
+      <pos>0.05 0.1</pos>
+      <size>0.9 0.075</size>
+      <origin>0 0</origin>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${crtHeaderFont}</fontSize>
+      <color>FFFFFF</color>
+      <alignment>left</alignment>
+      <verticalAlignment>center</verticalAlignment>
+      <autoScroll>horizontal</autoScroll>
+      <autoScrollDelay>2500</autoScrollDelay>
+      <autoScrollSpeed>25</autoScrollSpeed>
+      <glowSize>0</glowSize>
+      <zIndex>10020</zIndex>
+      <x>0.05</x>
+      <y>0.1</y>
+      <w>0.9</w>
+      <h>0.075</h>
+      <scale>1</scale>
+      <offset>0 0</offset>
+      <offsetX>0</offsetX>
+      <offsetY>0</offsetY>
+      <rotation>0</rotation>
+      <reflexion>0 0</reflexion>
+      <multiLine>false</multiLine>
+    </text>
+    <helpsystem name="help">
+      <pos>0.05 0.916666667</pos>
+      <origin>0 0.5</origin>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${crtHelpFont}</fontSize>
+      <textColor>FFFFFF</textColor>
+      <iconColor>FFFFFF</iconColor>
+      <glowSize>0</glowSize>
+      <iconStart>./240p-help-start.svg</iconStart>
+      <iconSelect>./240p-help-select.svg</iconSelect>
+      <iconA>./240p-help-a.svg</iconA>
+      <iconY>./240p-help-y.svg</iconY>
+    </helpsystem>
+  </customView>
+  <view name="basic">
+    <textlist name="gamelist">
+      <pos>0.05 0.175</pos>
+      <size>0.9 0.675</size>
+      <origin>0 0</origin>
+      <fontPath>./_inc/fonts/Gilroy-Bold.ttf</fontPath>
+      <fontSize>${crtListFont}</fontSize>
+      <lines>${crtRows}</lines>
+      <lineSpacing>1</lineSpacing>
+      <selectorHeight>${crtSelectorHeight}</selectorHeight>
+      <selectorOffsetY>0</selectorOffsetY>
+      <selectorColor>7655AB</selectorColor>
+      <selectorColorEnd>7655AB</selectorColorEnd>
+      <selectedColor>FFFFFF</selectedColor>
+      <primaryColor>FFFFFF</primaryColor>
+      <secondaryColor>D0D0D0</secondaryColor>
+      <alignment>left</alignment>
+      <horizontalMargin>0.0125</horizontalMargin>
+      <forceUppercase>false</forceUppercase>
+      <glowSize>0</glowSize>
+      <zIndex>10015</zIndex>
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+      <storyboard />
+      <x>0.05</x>
+      <y>0.175</y>
+      <w>0.9</w>
+      <h>0.675</h>
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <selectorImagePath>none</selectorImagePath>
+    </textlist>
+    <control name="md_image,md_video,md_description">
+      <visible>false</visible>
+    </control>
+  </view>
+  <view name="detailed,video">
+    <textlist name="gamelist">
+      <pos>0.425 0.175</pos>
+      <size>0.525 0.675</size>
+      <origin>0 0</origin>
+      <fontPath>./_inc/fonts/Gilroy-Bold.ttf</fontPath>
+      <fontSize>${crtListFont}</fontSize>
+      <lines>${crtRows}</lines>
+      <lineSpacing>1</lineSpacing>
+      <selectorHeight>${crtSelectorHeight}</selectorHeight>
+      <selectorOffsetY>0</selectorOffsetY>
+      <selectorColor>7655AB</selectorColor>
+      <selectorColorEnd>7655AB</selectorColorEnd>
+      <selectedColor>FFFFFF</selectedColor>
+      <primaryColor>FFFFFF</primaryColor>
+      <secondaryColor>D0D0D0</secondaryColor>
+      <alignment>left</alignment>
+      <horizontalMargin>0.0125</horizontalMargin>
+      <forceUppercase>false</forceUppercase>
+      <glowSize>0</glowSize>
+      <zIndex>10015</zIndex>
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+      <storyboard />
+      <x>0.425</x>
+      <y>0.175</y>
+      <w>0.525</w>
+      <h>0.675</h>
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <selectorImagePath>none</selectorImagePath>
+    </textlist>
+    <image name="md_image">
+      <pos>0.225 0.425</pos>
+      <maxSize>0.35 0.5</maxSize>
+      <origin>0.5 0.5</origin>
+      <visible>false</visible>
+      <opacity>1</opacity>
+      <color>FFFFFFFF</color>
+      <reflexion>0 0</reflexion>
+      <roundCorners>0</roundCorners>
+      <default>./240p-no-art.svg</default>
+      <zIndex>10012</zIndex>
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+      <storyboard />
+      <scale>1</scale>
+      <offset>0 0</offset>
+      <rotation>0</rotation>
+    </image>
+    <video name="md_video">
+      <pos>0.225 0.425</pos>
+      <maxSize>0.35 0.5</maxSize>
+      <origin>0.5 0.5</origin>
+      <visible>true</visible>
+      <opacity>1</opacity>
+      <delay>2</delay>
+      <showSnapshotNoVideo>true</showSnapshotNoVideo>
+      <showSnapshotDelay>true</showSnapshotDelay>
+      <snapshotSource>image</snapshotSource>
+      <roundCorners>0</roundCorners>
+      <zIndex>10013</zIndex>
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+      <storyboard />
+      <scale>1</scale>
+      <offset>0 0</offset>
+      <rotation>0</rotation>
+      <defaultSnapshot>./240p-no-art.svg</defaultSnapshot>
+      <effect>none</effect>
+      <color>FFFFFFFF</color>
+      <snapshotSource ifSubset="media-type:boxart">thumbnail</snapshotSource>
+    </video>
+    <text name="md_description">
+      <forceUppercase>false</forceUppercase>
+      <pos>0.05 0.7</pos>
+      <size>0.35 0.166666667</size>
+      <origin>0 0</origin>
+      <visible>true</visible>
+      <opacity>1</opacity>
+      <fontPath>./_inc/fonts/Gilroy-Bold.ttf</fontPath>
+      <fontSize>${crtSmallFont}</fontSize>
+      <lineSpacing>1.125</lineSpacing>
+      <color>FFFFFF</color>
+      <glowSize>0</glowSize>
+      <autoScroll>vertical</autoScroll>
+      <autoScrollDelay>10000</autoScrollDelay>
+      <autoScrollSpeed>150</autoScrollSpeed>
+      <zIndex>10015</zIndex>
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+      <storyboard />
+      <visible ifSubset="metadata:off">false</visible>
+      <x>0.05</x>
+      <y>0.7</y>
+      <w>0.35</w>
+      <h>0.166666667</h>
+      <scale>1</scale>
+      <offset>0 0</offset>
+      <offsetX>0</offsetX>
+      <offsetY>0</offsetY>
+      <rotation>0</rotation>
+      <reflexion>0 0</reflexion>
+      <padding>0 2 0 2</padding>
+      <alignment>left</alignment>
+      <verticalAlignment>top</verticalAlignment>
+      <multiLine>true</multiLine>
+    </text>
+  </view>
+  <view name="grid">
+    <control name="md_image,md_video,md_description">
+      <visible>false</visible>
+    </control>
+    <imagegrid name="gamegrid">
+      <pos>0.05 0.175</pos>
+      <size>0.9 0.575</size>
+      <autoLayout>3 1</autoLayout>
+      <autoLayoutSelectedZoom>1.05</autoLayoutSelectedZoom>
+      <margin>0.025 0.025</margin>
+      <padding>0.0125 0.016666667 0.0125 0.016666667</padding>
+      <imageSource>image</imageSource>
+      <gameImage>./240p-no-art.svg</gameImage>
+      <animateSelection>false</animateSelection>
+      <scrollDirection>horizontal</scrollDirection>
+      <centerSelection>true</centerSelection>
+      <scrollLoop>true</scrollLoop>
+      <scrollbarSize>0</scrollbarSize>
+      <zIndex>10012</zIndex>
+    </imagegrid>
+    <gridtile name="default">
+      <padding>2 2</padding>
+      <backgroundCornerSize>2 2</backgroundCornerSize>
+      <backgroundColor>242424FF</backgroundColor>
+      <backgroundCenterColor>242424FF</backgroundCenterColor>
+      <backgroundEdgeColor>242424FF</backgroundEdgeColor>
+      <selectionMode>full</selectionMode>
+      <imageSizeMode>maxSize</imageSizeMode>
+      <imageColor>FFFFFFFF</imageColor>
+      <reflexion>0 0</reflexion>
+    </gridtile>
+    <gridtile name="selected">
+      <backgroundColor>7655AB</backgroundColor>
+      <backgroundCenterColor>7655AB</backgroundCenterColor>
+      <backgroundEdgeColor>7655AB</backgroundEdgeColor>
+      <imageColor>FFFFFFFF</imageColor>
+    </gridtile>
+    <ninepatch name="gridtile.background:selected">
+      <color>7655AB</color>
+      <animateColor>7655AB</animateColor>
+      <animateColorTime>0</animateColorTime>
+      <scale>1</scale>
+    </ninepatch>
+    <control name="gridtile,gridtile:selected">
+      <visible>false</visible>
+    </control>
+    <text name="md_name">
+      <pos>0.05 0.775</pos>
+      <size>0.9 0.091666667</size>
+      <origin>0 0</origin>
+      <visible>true</visible>
+      <opacity>1</opacity>
+      <fontPath>./_inc/fonts/Gilroy-Bold.ttf</fontPath>
+      <fontSize>${crtTitleFont}</fontSize>
+      <color>FFFFFF</color>
+      <alignment>center</alignment>
+      <verticalAlignment>center</verticalAlignment>
+      <glowSize>0</glowSize>
+      <autoScroll>horizontal</autoScroll>
+      <autoScrollDelay>2500</autoScrollDelay>
+      <autoScrollSpeed>25</autoScrollSpeed>
+      <zIndex>10015</zIndex>
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+      <storyboard />
+      <x>0.05</x>
+      <y>0.775</y>
+      <w>0.9</w>
+      <h>0.091666667</h>
+      <scale>1</scale>
+      <offset>0 0</offset>
+      <offsetX>0</offsetX>
+      <offsetY>0</offsetY>
+      <rotation>0</rotation>
+      <reflexion>0 0</reflexion>
+    </text>
+  </view>
+  <view name="gamecarousel">
+    <image name="gamecarouselLogo">
+      <visible>true</visible>
+      <opacity>1</opacity>
+      <color>FFFFFFFF</color>
+      <default>./240p-no-art.svg</default>
+    </image>
+    <text name="gamecarouselLogoText">
+      <visible>true</visible>
+      <fontPath>./_inc/fonts/Gilroy-Bold.ttf</fontPath>
+      <fontSize>${crtTitleFont}</fontSize>
+      <color>FFFFFF</color>
+    </text>
+    <control name="md_image,md_video,md_description">
+      <visible>false</visible>
+    </control>
+    <gamecarousel name="gamecarousel">
+      <pos>0.05 0.175</pos>
+      <size>0.9 0.575</size>
+      <origin>0 0</origin>
+      <type>horizontal</type>
+      <logoSize>0.4 0.666666667</logoSize>
+      <logoScale>1.1</logoScale>
+      <maxLogoCount>3</maxLogoCount>
+      <minLogoOpacity>0.5</minLogoOpacity>
+      <color>00000000</color>
+      <imageSource>image</imageSource>
+      <defaultTransition>instant</defaultTransition>
+      <zIndex>10012</zIndex>
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+      <storyboard />
+    </gamecarousel>
+    <text name="md_name">
+      <pos>0.05 0.775</pos>
+      <size>0.9 0.091666667</size>
+      <origin>0 0</origin>
+      <visible>true</visible>
+      <opacity>1</opacity>
+      <fontPath>./_inc/fonts/Gilroy-Bold.ttf</fontPath>
+      <fontSize>${crtTitleFont}</fontSize>
+      <color>FFFFFF</color>
+      <alignment>center</alignment>
+      <verticalAlignment>center</verticalAlignment>
+      <glowSize>0</glowSize>
+      <autoScroll>horizontal</autoScroll>
+      <autoScrollDelay>2500</autoScrollDelay>
+      <autoScrollSpeed>25</autoScrollSpeed>
+      <zIndex>10015</zIndex>
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+      <storyboard />
+      <x>0.05</x>
+      <y>0.775</y>
+      <w>0.9</w>
+      <h>0.091666667</h>
+      <scale>1</scale>
+      <offset>0 0</offset>
+      <offsetX>0</offsetX>
+      <offsetY>0</offsetY>
+      <rotation>0</rotation>
+      <reflexion>0 0</reflexion>
+    </text>
+  </view>
+  <customView name="grid-detailed">
+    <image name="md_image">
+      <pos>0.225 0.425</pos>
+      <maxSize>0.35 0.5</maxSize>
+      <origin>0.5 0.5</origin>
+      <visible>false</visible>
+      <opacity>1</opacity>
+      <color>FFFFFFFF</color>
+      <reflexion>0 0</reflexion>
+      <roundCorners>0</roundCorners>
+      <default>./240p-no-art.svg</default>
+      <zIndex>10012</zIndex>
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+      <storyboard />
+      <scale>1</scale>
+      <offset>0 0</offset>
+      <rotation>0</rotation>
+    </image>
+    <video name="md_video">
+      <pos>0.225 0.425</pos>
+      <maxSize>0.35 0.5</maxSize>
+      <origin>0.5 0.5</origin>
+      <visible>true</visible>
+      <opacity>1</opacity>
+      <delay>2</delay>
+      <showSnapshotNoVideo>true</showSnapshotNoVideo>
+      <showSnapshotDelay>true</showSnapshotDelay>
+      <snapshotSource>image</snapshotSource>
+      <roundCorners>0</roundCorners>
+      <zIndex>10013</zIndex>
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+      <storyboard />
+      <scale>1</scale>
+      <offset>0 0</offset>
+      <rotation>0</rotation>
+      <defaultSnapshot>./240p-no-art.svg</defaultSnapshot>
+      <effect>none</effect>
+      <color>FFFFFFFF</color>
+      <snapshotSource ifSubset="media-type:boxart">thumbnail</snapshotSource>
+    </video>
+    <text name="md_description">
+      <pos>0.05 0.7</pos>
+      <size>0.35 0.166666667</size>
+      <origin>0 0</origin>
+      <visible>true</visible>
+      <opacity>1</opacity>
+      <fontPath>./_inc/fonts/Gilroy-Bold.ttf</fontPath>
+      <fontSize>${crtSmallFont}</fontSize>
+      <lineSpacing>1.125</lineSpacing>
+      <color>FFFFFF</color>
+      <glowSize>0</glowSize>
+      <autoScroll>vertical</autoScroll>
+      <autoScrollDelay>10000</autoScrollDelay>
+      <autoScrollSpeed>150</autoScrollSpeed>
+      <zIndex>10015</zIndex>
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+      <storyboard />
+      <visible ifSubset="metadata:off">false</visible>
+      <x>0.05</x>
+      <y>0.7</y>
+      <w>0.35</w>
+      <h>0.166666667</h>
+      <scale>1</scale>
+      <offset>0 0</offset>
+      <offsetX>0</offsetX>
+      <offsetY>0</offsetY>
+      <rotation>0</rotation>
+      <reflexion>0 0</reflexion>
+      <padding>0 2 0 2</padding>
+      <alignment>left</alignment>
+      <verticalAlignment>top</verticalAlignment>
+      <multiLine>true</multiLine>
+    </text>
+    <imagegrid name="gamegrid">
+      <pos>0.425 0.175</pos>
+      <size>0.525 0.575</size>
+      <autoLayout>2 1</autoLayout>
+      <autoLayoutSelectedZoom>1.05</autoLayoutSelectedZoom>
+      <margin>0.025 0.025</margin>
+      <padding>0.0125 0.016666667 0.0125 0.016666667</padding>
+      <imageSource>image</imageSource>
+      <gameImage>./240p-no-art.svg</gameImage>
+      <animateSelection>false</animateSelection>
+      <scrollDirection>horizontal</scrollDirection>
+      <centerSelection>true</centerSelection>
+      <scrollLoop>true</scrollLoop>
+      <scrollbarSize>0</scrollbarSize>
+      <zIndex>10012</zIndex>
+    </imagegrid>
+    <gridtile name="default">
+      <padding>2 2</padding>
+      <backgroundCornerSize>2 2</backgroundCornerSize>
+      <backgroundColor>242424FF</backgroundColor>
+      <backgroundCenterColor>242424FF</backgroundCenterColor>
+      <backgroundEdgeColor>242424FF</backgroundEdgeColor>
+      <selectionMode>full</selectionMode>
+      <imageSizeMode>maxSize</imageSizeMode>
+      <imageColor>FFFFFFFF</imageColor>
+      <reflexion>0 0</reflexion>
+    </gridtile>
+    <gridtile name="selected">
+      <backgroundColor>7655AB</backgroundColor>
+      <backgroundCenterColor>7655AB</backgroundCenterColor>
+      <backgroundEdgeColor>7655AB</backgroundEdgeColor>
+      <imageColor>FFFFFFFF</imageColor>
+    </gridtile>
+    <ninepatch name="gridtile.background:selected">
+      <color>7655AB</color>
+      <animateColor>7655AB</animateColor>
+      <animateColorTime>0</animateColorTime>
+      <scale>1</scale>
+    </ninepatch>
+    <control name="gridtile,gridtile:selected">
+      <visible>false</visible>
+    </control>
+    <text name="md_name">
+      <pos>0.425 0.775</pos>
+      <size>0.525 0.091666667</size>
+      <origin>0 0</origin>
+      <visible>true</visible>
+      <opacity>1</opacity>
+      <fontPath>./_inc/fonts/Gilroy-Bold.ttf</fontPath>
+      <fontSize>${crtTitleFont}</fontSize>
+      <color>FFFFFF</color>
+      <alignment>center</alignment>
+      <verticalAlignment>center</verticalAlignment>
+      <glowSize>0</glowSize>
+      <autoScroll>horizontal</autoScroll>
+      <autoScrollDelay>2500</autoScrollDelay>
+      <autoScrollSpeed>25</autoScrollSpeed>
+      <zIndex>10015</zIndex>
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+      <storyboard />
+      <x>0.425</x>
+      <y>0.775</y>
+      <w>0.525</w>
+      <h>0.091666667</h>
+      <scale>1</scale>
+      <offset>0 0</offset>
+      <offsetX>0</offsetX>
+      <offsetY>0</offsetY>
+      <rotation>0</rotation>
+      <reflexion>0 0</reflexion>
+    </text>
+  </customView>
+  <view name="system">
+    <control name="systemInfoEx,systemInfoGrid,gamesicon,countline,illustration,randomVideo,backCarousel,helpInformations,helpFrame,rcbx,username">
+      <visible>false</visible>
+    </control>
+    <rectangle name="240p-shade" extra="true">
+      <pos>0 0</pos>
+      <size>1 1</size>
+      <color>00000080</color>
+      <zIndex>10000</zIndex>
+    </rectangle>
+    <text name="240p-title" extra="true">
+      <text>${system.fullName}</text>
+      <pos>0.05 0.1</pos>
+      <size>0.9 0.075</size>
+      <origin>0 0</origin>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${crtHeaderFont}</fontSize>
+      <color>FFFFFF</color>
+      <alignment>center</alignment>
+      <verticalAlignment>center</verticalAlignment>
+      <autoScroll>horizontal</autoScroll>
+      <glowSize>0</glowSize>
+      <zIndex>10020</zIndex>
+      <x>0.05</x>
+      <y>0.1</y>
+      <w>0.9</w>
+      <h>0.075</h>
+      <scale>1</scale>
+      <offset>0 0</offset>
+      <offsetX>0</offsetX>
+      <offsetY>0</offsetY>
+      <rotation>0</rotation>
+      <reflexion>0 0</reflexion>
+      <multiLine>false</multiLine>
+      <autoScrollDelay>4000</autoScrollDelay>
+      <autoScrollSpeed>35</autoScrollSpeed>
+    </text>
+    <text name="logoText">
+      <fontPath>./_inc/fonts/Gilroy-Bold.ttf</fontPath>
+      <fontSize>${crtHeaderFont}</fontSize>
+      <color>FFFFFF</color>
+    </text>
+    <text name="systemInfo">
+      <pos>0.05 0.775</pos>
+      <size>0.9 0.091666667</size>
+      <origin>0 0</origin>
+      <fontPath>./_inc/fonts/Gilroy-Bold.ttf</fontPath>
+      <fontSize>${crtSmallFont}</fontSize>
+      <color>FFFFFF</color>
+      <backgroundColor>00000000</backgroundColor>
+      <alignment>center</alignment>
+      <verticalAlignment>center</verticalAlignment>
+      <visible>true</visible>
+      <opacity>1</opacity>
+      <glowSize>0</glowSize>
+      <zIndex>10015</zIndex>
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+      <storyboard />
+      <x>0.05</x>
+      <y>0.775</y>
+      <w>0.9</w>
+      <h>0.091666667</h>
+      <scale>1</scale>
+      <offset>0 0</offset>
+      <offsetX>0</offsetX>
+      <offsetY>0</offsetY>
+      <rotation>0</rotation>
+      <reflexion>0 0</reflexion>
+    </text>
+    <helpsystem name="help">
+      <pos>0.05 0.916666667</pos>
+      <origin>0 0.5</origin>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${crtHelpFont}</fontSize>
+      <textColor>FFFFFF</textColor>
+      <iconColor>FFFFFF</iconColor>
+      <glowSize>0</glowSize>
+      <iconStart>./240p-help-start.svg</iconStart>
+      <iconSelect>./240p-help-select.svg</iconSelect>
+      <iconA>./240p-help-a.svg</iconA>
+      <iconY>./240p-help-y.svg</iconY>
+    </helpsystem>
+  </view>
+  <view name="system" ifSubset="system-view:carousel">
+    <carousel name="systemcarousel">
+      <pos>0.05 0.175</pos>
+      <size>0.9 0.55</size>
+      <origin>0 0</origin>
+      <type>horizontal</type>
+      <color>00000000</color>
+      <logoSize>0.75 0.55</logoSize>
+      <logoScale>1</logoScale>
+      <logoRotation>0</logoRotation>
+      <maxLogoCount>1</maxLogoCount>
+      <defaultTransition>instant</defaultTransition>
+      <zIndex>10012</zIndex>
+      <storyboard event="open" />
+      <storyboard event="activate" />
+      <storyboard event="deactivate" />
+      <storyboard event="activateNext" />
+      <storyboard event="activatePrev" />
+      <storyboard event="deactivateNext" />
+      <storyboard event="deactivatePrev" />
+      <storyboard />
+      <itemTemplate>
+        <container size="1 1" padding="0" clipChildren="true">
+          <rectangle name="240p-card" size="1 1" color="202020FF">
+            <storyboard event="activate">
+              <animation property="color" to="7655ABFF" duration="1" />
+            </storyboard>
+            <storyboard event="deactivate">
+              <animation property="color" to="202020FF" duration="1" />
+            </storyboard>
+          </rectangle>
+          <image name="240p-system-art" pos="0.3 0.5" origin="0.5 0.5" maxSize="0.6 0.9" linearSmooth="true">
+            <path ifSubset="icon-scheme:art">firstfile("${themePath}/_inc/systems/carousel-icons-art/" + {system:theme} + ".webp", "${themePath}/_inc/systems/carousel-icons-art/_default.webp")</path>
+            <path ifSubset="icon-scheme:custom-art">firstfile("${themeCustomizationsPath}/artwork/" + {system:theme} + ".webp", "${themeCustomizationsPath}/artwork/" + {system:theme} + ".png", "${themePath}/_inc/systems/carousel-icons-art/_default.webp")</path>
+            <path ifSubset="icon-scheme:icon">firstfile("${themePath}/_inc/systems/carousel-icons-icons/" + {system:theme} + ".webp", "${themePath}/_inc/systems/carousel-icons-icons/_default.webp")</path>
+            <path ifSubset="icon-scheme:custom-icon">firstfile("${themeCustomizationsPath}/icons/" + {system:theme} + ".webp", "${themeCustomizationsPath}/icons/" + {system:theme} + ".png", "${themePath}/_inc/systems/carousel-icons-icons/_default.webp")</path>
+            <visible>true</visible>
+          </image>
+          <image name="240p-system-logo" pos="0.775 0.5" origin="0.5 0.5" maxSize="0.4 0.62" color="FFFFFF" linearSmooth="true">
+            <path>firstfile("${themePath}/_inc/systems/logos/" + {system:theme} + ".svg", "${themePath}/_inc/systems/logos/" + {system:theme} + ".png")</path>
+            <visible>(!({system:theme} == "amiga4000" || {system:theme} == "atarijaguar" || {system:theme} == "c16" || {system:theme} == "c20" || {system:theme} == "c64" || {system:theme} == "cps" || {system:theme} == "cps1" || {system:theme} == "cps2" || {system:theme} == "cps3" || {system:theme} == "fds" || {system:theme} == "flash" || {system:theme} == "genesis" || {system:theme} == "genh" || {system:theme} == "ggh" || {system:theme} == "gmaster" || {system:theme} == "laser310" || {system:theme} == "lutro" || {system:theme} == "megadrive-japan" || {system:theme} == "megadrivejp" || {system:theme} == "msu-md" || {system:theme} == "multivision" || {system:theme} == "n64dd" || {system:theme} == "naomigd" || {system:theme} == "nes" || {system:theme} == "nesh" || {system:theme} == "pcfx" || {system:theme} == "psp" || {system:theme} == "pv1000" || {system:theme} == "satellaview" || {system:theme} == "sega32x" || {system:theme} == "sega32xjp" || {system:theme} == "sega32xna" || {system:theme} == "sfc" || {system:theme} == "snes" || {system:theme} == "snes-msu1" || {system:theme} == "snesh" || {system:theme} == "snesmsu1" || {system:theme} == "snesna" || {system:theme} == "socrates" || {system:theme} == "sufami" || {system:theme} == "ti99" || {system:theme} == "triforce" || {system:theme} == "vc4000" || {system:theme} == "vis" || {system:theme} == "vsmile" || {system:theme} == "zeldac" || {system:theme} == "zxnext")) &amp;&amp; !({system:theme} == "3dsen" || {system:theme} == "64dd" || {system:theme} == "aae" || {system:theme} == "aarch" || {system:theme} == "abuse" || {system:theme} == "acclaim" || {system:theme} == "aleck64" || {system:theme} == "alg" || {system:theme} == "alphadenshi" || {system:theme} == "amazon" || {system:theme} == "amcoe" || {system:theme} == "apogee" || {system:theme} == "apogeesoftware" || {system:theme} == "appleios" || {system:theme} == "aquarius" || {system:theme} == "astrocde" || {system:theme} == "atari" || {system:theme} == "atari8bit" || {system:theme} == "atlus" || {system:theme} == "auto-runandgun" || {system:theme} == "auto-spinner" || {system:theme} == "auto-trackball" || {system:theme} == "banpresto" || {system:theme} == "bbc" || {system:theme} == "bennugd" || {system:theme} == "bstone" || {system:theme} == "capcom" || {system:theme} == "cassettevision" || {system:theme} == "cave3rd" || {system:theme} == "centurye" || {system:theme} == "cgenie" || {system:theme} == "cinematronics" || {system:theme} == "coleco" || {system:theme} == "comad" || {system:theme} == "commanderx16" || {system:theme} == "darkforces" || {system:theme} == "dataeast" || {system:theme} == "dice" || {system:theme} == "dxx-rebirth" || {system:theme} == "dynavision" || {system:theme} == "dynax" || {system:theme} == "eagames" || {system:theme} == "eighting" || {system:theme} == "enterprise" || {system:theme} == "etlegacy" || {system:theme} == "exidy" || {system:theme} == "exl100" || {system:theme} == "fallout1-ce" || {system:theme} == "fallout2-ce" || {system:theme} == "flatpak" || {system:theme} == "fmtownsmarty" || {system:theme} == "freejdme" || {system:theme} == "fury" || {system:theme} == "gaelco" || {system:theme} == "gamegearh" || {system:theme} == "gb-msu" || {system:theme} == "gba2players" || {system:theme} == "gbahack" || {system:theme} == "gemrb" || {system:theme} == "gmloader" || {system:theme} == "gog" || {system:theme} == "gong" || {system:theme} == "gottlieb" || {system:theme} == "hbmame" || {system:theme} == "hcl" || {system:theme} == "heroic" || {system:theme} == "hikaru" || {system:theme} == "homebrew" || {system:theme} == "hurrican" || {system:theme} == "ibmpc" || {system:theme} == "igs" || {system:theme} == "ikemen" || {system:theme} == "incredibletech" || {system:theme} == "internet" || {system:theme} == "iortcw" || {system:theme} == "iqueplayer" || {system:theme} == "irem" || {system:theme} == "jaleco" || {system:theme} == "jupace" || {system:theme} == "kaneko" || {system:theme} == "karaoke" || {system:theme} == "konami" || {system:theme} == "konamigq" || {system:theme} == "konamigv" || {system:theme} == "lightgun" || {system:theme} == "lindbergh" || {system:theme} == "linux" || {system:theme} == "loopy" || {system:theme} == "love" || {system:theme} == "makecode" || {system:theme} == "mame-libretro" || {system:theme} == "mame-mame4all" || {system:theme} == "mame4all" || {system:theme} == "megadrive-msu" || {system:theme} == "megadrivemsu" || {system:theme} == "megaplay" || {system:theme} == "megatech" || {system:theme} == "midway" || {system:theme} == "mikrosha" || {system:theme} == "mitchell" || {system:theme} == "model1" || {system:theme} == "mrboom" || {system:theme} == "msxlaserdisk" || {system:theme} == "namco" || {system:theme} == "namco11" || {system:theme} == "namco12" || {system:theme} == "namco22" || {system:theme} == "namco3xx" || {system:theme} == "neocdz" || {system:theme} == "neogeo64" || {system:theme} == "neogeomvs" || {system:theme} == "nesj" || {system:theme} == "nichibutsu" || {system:theme} == "nintendo" || {system:theme} == "nmk" || {system:theme} == "nreader" || {system:theme} == "o2em" || {system:theme} == "odcommander" || {system:theme} == "opengoal" || {system:theme} == "openjazz" || {system:theme} == "openlara" || {system:theme} == "p2000t" || {system:theme} == "pc60" || {system:theme} == "pcw" || {system:theme} == "pdark" || {system:theme} == "pecom64" || {system:theme} == "pegasus" || {system:theme} == "pinballfx" || {system:theme} == "pinballfx2" || {system:theme} == "pinballfx3" || {system:theme} == "pinballm" || {system:theme} == "playchoice" || {system:theme} == "pocketstation" || {system:theme} == "powerbomberman" || {system:theme} == "projectarcade" || {system:theme} == "ps4pro" || {system:theme} == "psikyo" || {system:theme} == "quake3" || {system:theme} == "rawthrills" || {system:theme} == "raze" || {system:theme} == "recordings" || {system:theme} == "reminiscence" || {system:theme} == "residualvm" || {system:theme} == "retrobat_old" || {system:theme} == "sammy" || {system:theme} == "sc-3000" || {system:theme} == "sc3000" || {system:theme} == "sdlpop" || {system:theme} == "sega" || {system:theme} == "segaclassics" || {system:theme} == "segasystem32" || {system:theme} == "seibu" || {system:theme} == "seibukaihatsu" || {system:theme} == "semicom" || {system:theme} == "seta" || {system:theme} == "setup" || {system:theme} == "singe" || {system:theme} == "snes-msu" || {system:theme} == "snk" || {system:theme} == "soh" || {system:theme} == "sonic-mania" || {system:theme} == "sonic3-air" || {system:theme} == "spinner" || {system:theme} == "starship" || {system:theme} == "stratagus" || {system:theme} == "svc" || {system:theme} == "switch2" || {system:theme} == "taito" || {system:theme} == "taitofx1" || {system:theme} == "taitognet" || {system:theme} == "taitox" || {system:theme} == "tandy1k" || {system:theme} == "technos" || {system:theme} == "tecmo" || {system:theme} == "tecmotps" || {system:theme} == "teknoparrot" || {system:theme} == "theforceengine" || {system:theme} == "toaplan" || {system:theme} == "trackball" || {system:theme} == "turrican" || {system:theme} == "tvgame" || {system:theme} == "typex" || {system:theme} == "typex2" || {system:theme} == "universal" || {system:theme} == "vemulator" || {system:theme} == "vg5k" || {system:theme} == "vircon32" || {system:theme} == "visco" || {system:theme} == "vitaquake2" || {system:theme} == "vsc" || {system:theme} == "windows_installers" || {system:theme} == "xash3d_fwgs" || {system:theme} == "xrick" || {system:theme} == "zaccariapinball" || {system:theme} == "zinc" || {system:theme} == "zn1" || {system:theme} == "zn2")</visible>
+          </image>
+          <image name="240p-optical-logo-regular" pos="0.775 0.5" origin="0.5 0.5" maxSize="0.4 0.62" color="FFFFFF" linearSmooth="true">
+            <path>firstfile("${themePath}/240p-logos/regular/" + {system:theme} + ".svg")</path>
+            <visible>{system:theme} == "c16" || {system:theme} == "c64" || {system:theme} == "fds" || {system:theme} == "genesis" || {system:theme} == "genh" || {system:theme} == "ggh" || {system:theme} == "gmaster" || {system:theme} == "multivision" || {system:theme} == "satellaview" || {system:theme} == "sfc" || {system:theme} == "socrates" || {system:theme} == "zxnext"</visible>
+          </image>
+          <image name="240p-optical-logo-roomy" pos="0.775 0.5" origin="0.5 0.5" maxSize="0.4 0.62" color="FFFFFF" linearSmooth="true">
+            <path>firstfile("${themePath}/240p-logos/roomy/" + {system:theme} + ".svg")</path>
+            <visible>{system:theme} == "amiga4000" || {system:theme} == "atarijaguar" || {system:theme} == "c20" || {system:theme} == "cps" || {system:theme} == "cps1" || {system:theme} == "cps2" || {system:theme} == "cps3" || {system:theme} == "flash" || {system:theme} == "laser310" || {system:theme} == "lutro" || {system:theme} == "megadrive-japan" || {system:theme} == "megadrivejp" || {system:theme} == "msu-md" || {system:theme} == "n64dd" || {system:theme} == "naomigd" || {system:theme} == "pcfx" || {system:theme} == "psp" || {system:theme} == "pv1000" || {system:theme} == "sega32x" || {system:theme} == "sega32xjp" || {system:theme} == "sega32xna" || {system:theme} == "snes-msu1" || {system:theme} == "snesmsu1" || {system:theme} == "sufami" || {system:theme} == "ti99" || {system:theme} == "triforce" || {system:theme} == "vc4000" || {system:theme} == "vis" || {system:theme} == "vsmile" || {system:theme} == "zeldac"</visible>
+          </image>
+          <image name="240p-optical-logo-nes" pos="0.775 0.5" origin="0.5 0.5" maxSize="0.42 0.62" color="FFFFFF" linearSmooth="true">
+            <path>firstfile("${themePath}/240p-logos/nes/" + {system:theme} + ".svg")</path>
+            <visible>{system:theme} == "nes" || {system:theme} == "nesh"</visible>
+          </image>
+          <image name="240p-optical-logo-snes" pos="0.775 0.5" origin="0.5 0.5" maxSize="0.42 0.62" color="FFFFFF" linearSmooth="true">
+            <path>firstfile("${themePath}/240p-logos/snes/" + {system:theme} + ".svg")</path>
+            <visible>{system:theme} == "snes" || {system:theme} == "snesh" || {system:theme} == "snesna"</visible>
+          </image>
+          <text name="240p-system-fallback" pos="0.575 0.2" size="0.4 0.6" fontPath="${fontBold}" fontSize="${crtSmallFont}" color="FFFFFF" alignment="center" verticalAlignment="center" multiLine="false" autoScroll="horizontal" autoScrollDelay="2500" autoScrollSpeed="80">
+            <visible>!(exists("${themePath}/_inc/systems/logos/" + {system:theme} + ".svg") || exists("${themePath}/_inc/systems/logos/" + {system:theme} + ".png"))</visible>
+            <text>{system:fullName}</text>
+          </text>
+          <image name="240p-stock-logo-regular" pos="0.775 0.5" origin="0.5 0.5" maxSize="0.4 0.62" color="FFFFFF" linearSmooth="true">
+            <path>firstfile("${themePath}/240p-logos/stock/regular/" + {system:theme} + ".svg", "${themePath}/240p-logos/stock/regular/" + {system:theme} + ".png")</path>
+            <visible>{system:theme} == "aarch" || {system:theme} == "abuse" || {system:theme} == "acclaim" || {system:theme} == "aquarius" || {system:theme} == "astrocde" || {system:theme} == "atari8bit" || {system:theme} == "atlus" || {system:theme} == "auto-spinner" || {system:theme} == "auto-trackball" || {system:theme} == "bbc" || {system:theme} == "bstone" || {system:theme} == "cassettevision" || {system:theme} == "cinematronics" || {system:theme} == "coleco" || {system:theme} == "commanderx16" || {system:theme} == "dxx-rebirth" || {system:theme} == "dynavision" || {system:theme} == "dynax" || {system:theme} == "flatpak" || {system:theme} == "fury" || {system:theme} == "gamegearh" || {system:theme} == "gb-msu" || {system:theme} == "gottlieb" || {system:theme} == "hbmame" || {system:theme} == "ikemen" || {system:theme} == "kaneko" || {system:theme} == "lightgun" || {system:theme} == "lindbergh" || {system:theme} == "loopy" || {system:theme} == "mame4all" || {system:theme} == "mikrosha" || {system:theme} == "mrboom" || {system:theme} == "namco" || {system:theme} == "namco11" || {system:theme} == "namco12" || {system:theme} == "namco3xx" || {system:theme} == "neogeo64" || {system:theme} == "nesj" || {system:theme} == "nichibutsu" || {system:theme} == "nintendo" || {system:theme} == "odcommander" || {system:theme} == "opengoal" || {system:theme} == "openlara" || {system:theme} == "pinballfx2" || {system:theme} == "pinballfx3" || {system:theme} == "playchoice" || {system:theme} == "pocketstation" || {system:theme} == "projectarcade" || {system:theme} == "ps4pro" || {system:theme} == "quake3" || {system:theme} == "raze" || {system:theme} == "reminiscence" || {system:theme} == "residualvm" || {system:theme} == "sdlpop" || {system:theme} == "snk" || {system:theme} == "taitofx1" || {system:theme} == "taitognet" || {system:theme} == "taitox" || {system:theme} == "tandy1k" || {system:theme} == "tecmo" || {system:theme} == "tecmotps" || {system:theme} == "theforceengine" || {system:theme} == "toaplan" || {system:theme} == "trackball" || {system:theme} == "turrican" || {system:theme} == "tvgame" || {system:theme} == "typex" || {system:theme} == "typex2" || {system:theme} == "universal" || {system:theme} == "vemulator" || {system:theme} == "visco" || {system:theme} == "vsc" || {system:theme} == "windows_installers" || {system:theme} == "xash3d_fwgs" || {system:theme} == "xrick" || {system:theme} == "zn1" || {system:theme} == "zn2"</visible>
+          </image>
+          <image name="240p-stock-logo-roomy" pos="0.775 0.5" origin="0.5 0.5" maxSize="0.4 0.62" color="FFFFFF" linearSmooth="true">
+            <path>firstfile("${themePath}/240p-logos/stock/roomy/" + {system:theme} + ".svg", "${themePath}/240p-logos/stock/roomy/" + {system:theme} + ".png")</path>
+            <visible>{system:theme} == "3dsen" || {system:theme} == "64dd" || {system:theme} == "aae" || {system:theme} == "aleck64" || {system:theme} == "alg" || {system:theme} == "alphadenshi" || {system:theme} == "amazon" || {system:theme} == "amcoe" || {system:theme} == "apogee" || {system:theme} == "apogeesoftware" || {system:theme} == "appleios" || {system:theme} == "atari" || {system:theme} == "auto-runandgun" || {system:theme} == "banpresto" || {system:theme} == "bennugd" || {system:theme} == "capcom" || {system:theme} == "cave3rd" || {system:theme} == "centurye" || {system:theme} == "cgenie" || {system:theme} == "comad" || {system:theme} == "darkforces" || {system:theme} == "dataeast" || {system:theme} == "dice" || {system:theme} == "eagames" || {system:theme} == "eighting" || {system:theme} == "enterprise" || {system:theme} == "etlegacy" || {system:theme} == "exidy" || {system:theme} == "exl100" || {system:theme} == "fallout1-ce" || {system:theme} == "fallout2-ce" || {system:theme} == "fmtownsmarty" || {system:theme} == "freejdme" || {system:theme} == "gaelco" || {system:theme} == "gba2players" || {system:theme} == "gbahack" || {system:theme} == "gemrb" || {system:theme} == "gmloader" || {system:theme} == "gog" || {system:theme} == "gong" || {system:theme} == "hcl" || {system:theme} == "heroic" || {system:theme} == "hikaru" || {system:theme} == "homebrew" || {system:theme} == "hurrican" || {system:theme} == "ibmpc" || {system:theme} == "igs" || {system:theme} == "incredibletech" || {system:theme} == "internet" || {system:theme} == "iortcw" || {system:theme} == "iqueplayer" || {system:theme} == "irem" || {system:theme} == "jaleco" || {system:theme} == "jupace" || {system:theme} == "karaoke" || {system:theme} == "konami" || {system:theme} == "konamigq" || {system:theme} == "konamigv" || {system:theme} == "linux" || {system:theme} == "love" || {system:theme} == "makecode" || {system:theme} == "mame-libretro" || {system:theme} == "mame-mame4all" || {system:theme} == "megadrive-msu" || {system:theme} == "megadrivemsu" || {system:theme} == "megaplay" || {system:theme} == "megatech" || {system:theme} == "midway" || {system:theme} == "mitchell" || {system:theme} == "model1" || {system:theme} == "msxlaserdisk" || {system:theme} == "namco22" || {system:theme} == "neocdz" || {system:theme} == "neogeomvs" || {system:theme} == "nmk" || {system:theme} == "nreader" || {system:theme} == "o2em" || {system:theme} == "openjazz" || {system:theme} == "p2000t" || {system:theme} == "pc60" || {system:theme} == "pcw" || {system:theme} == "pdark" || {system:theme} == "pecom64" || {system:theme} == "pegasus" || {system:theme} == "pinballfx" || {system:theme} == "pinballm" || {system:theme} == "powerbomberman" || {system:theme} == "psikyo" || {system:theme} == "rawthrills" || {system:theme} == "recordings" || {system:theme} == "retrobat_old" || {system:theme} == "sammy" || {system:theme} == "sc-3000" || {system:theme} == "sc3000" || {system:theme} == "sega" || {system:theme} == "segaclassics" || {system:theme} == "segasystem32" || {system:theme} == "seibu" || {system:theme} == "seibukaihatsu" || {system:theme} == "semicom" || {system:theme} == "seta" || {system:theme} == "setup" || {system:theme} == "singe" || {system:theme} == "snes-msu" || {system:theme} == "soh" || {system:theme} == "sonic-mania" || {system:theme} == "sonic3-air" || {system:theme} == "spinner" || {system:theme} == "starship" || {system:theme} == "stratagus" || {system:theme} == "svc" || {system:theme} == "switch2" || {system:theme} == "taito" || {system:theme} == "technos" || {system:theme} == "teknoparrot" || {system:theme} == "vg5k" || {system:theme} == "vircon32" || {system:theme} == "vitaquake2" || {system:theme} == "zaccariapinball" || {system:theme} == "zinc"</visible>
+          </image>
+        </container>
+      </itemTemplate>
+    </carousel>
+  </view>
+  <view name="system" ifSubset="system-view:grid">
+    <gridtile name="default">
+      <size>0.4375 0.55</size>
+    </gridtile>
+    <control name="systemInfo">
+      <visible>false</visible>
+    </control>
+    <imagegrid name="imagegrid">
+      <pos>0.05 0.175</pos>
+      <size>0.9 0.55</size>
+      <!-- These aliases override the inherited 4:3 width/height properties. -->
+      <w>0.9</w>
+      <h>0.55</h>
+      <autoLayout>2 1</autoLayout>
+      <margin>0.025 0</margin>
+      <padding>0 0 0 0</padding>
+      <autoLayoutSelectedZoom>1</autoLayoutSelectedZoom>
+      <zIndex>10012</zIndex>
+      <itemTemplate>
+        <container size="1 1" padding="0" clipChildren="true">
+          <rectangle name="240p-card" size="1 1" color="202020FF">
+            <storyboard event="activate">
+              <animation property="color" to="7655ABFF" duration="1" />
+            </storyboard>
+            <storyboard event="deactivate">
+              <animation property="color" to="202020FF" duration="1" />
+            </storyboard>
+          </rectangle>
+          <image name="240p-system-art" pos="0.5 0.38" origin="0.5 0.5" maxSize="0.8 0.65" linearSmooth="true">
+            <path ifSubset="icon-scheme:art">firstfile("${themePath}/_inc/systems/carousel-icons-art/" + {system:theme} + ".webp", "${themePath}/_inc/systems/carousel-icons-art/_default.webp")</path>
+            <path ifSubset="icon-scheme:custom-art">firstfile("${themeCustomizationsPath}/artwork/" + {system:theme} + ".webp", "${themeCustomizationsPath}/artwork/" + {system:theme} + ".png", "${themePath}/_inc/systems/carousel-icons-art/_default.webp")</path>
+            <path ifSubset="icon-scheme:icon">firstfile("${themePath}/_inc/systems/carousel-icons-icons/" + {system:theme} + ".webp", "${themePath}/_inc/systems/carousel-icons-icons/_default.webp")</path>
+            <path ifSubset="icon-scheme:custom-icon">firstfile("${themeCustomizationsPath}/icons/" + {system:theme} + ".webp", "${themeCustomizationsPath}/icons/" + {system:theme} + ".png", "${themePath}/_inc/systems/carousel-icons-icons/_default.webp")</path>
+            <visible>(!({system:theme} == "amiga4000" || {system:theme} == "atarijaguar" || {system:theme} == "c20" || {system:theme} == "cps" || {system:theme} == "cps1" || {system:theme} == "cps2" || {system:theme} == "cps3" || {system:theme} == "flash" || {system:theme} == "laser310" || {system:theme} == "lutro" || {system:theme} == "megadrive-japan" || {system:theme} == "megadrivejp" || {system:theme} == "msu-md" || {system:theme} == "n64dd" || {system:theme} == "naomigd" || {system:theme} == "pcengine" || {system:theme} == "pcfx" || {system:theme} == "psp" || {system:theme} == "pv1000" || {system:theme} == "sega32x" || {system:theme} == "sega32xjp" || {system:theme} == "sega32xna" || {system:theme} == "snes-msu1" || {system:theme} == "snesmsu1" || {system:theme} == "sufami" || {system:theme} == "ti99" || {system:theme} == "triforce" || {system:theme} == "vc4000" || {system:theme} == "vis" || {system:theme} == "vsmile" || {system:theme} == "zeldac")) &amp;&amp; !({system:theme} == "3dsen" || {system:theme} == "64dd" || {system:theme} == "aae" || {system:theme} == "aleck64" || {system:theme} == "alg" || {system:theme} == "alphadenshi" || {system:theme} == "amazon" || {system:theme} == "amcoe" || {system:theme} == "apogee" || {system:theme} == "apogeesoftware" || {system:theme} == "appleios" || {system:theme} == "atari" || {system:theme} == "auto-runandgun" || {system:theme} == "banpresto" || {system:theme} == "bennugd" || {system:theme} == "capcom" || {system:theme} == "cave3rd" || {system:theme} == "centurye" || {system:theme} == "cgenie" || {system:theme} == "comad" || {system:theme} == "darkforces" || {system:theme} == "dataeast" || {system:theme} == "dice" || {system:theme} == "eagames" || {system:theme} == "eighting" || {system:theme} == "enterprise" || {system:theme} == "etlegacy" || {system:theme} == "exidy" || {system:theme} == "exl100" || {system:theme} == "fallout1-ce" || {system:theme} == "fallout2-ce" || {system:theme} == "fmtownsmarty" || {system:theme} == "freejdme" || {system:theme} == "gaelco" || {system:theme} == "gba2players" || {system:theme} == "gbahack" || {system:theme} == "gemrb" || {system:theme} == "gmloader" || {system:theme} == "gog" || {system:theme} == "gong" || {system:theme} == "hcl" || {system:theme} == "heroic" || {system:theme} == "hikaru" || {system:theme} == "homebrew" || {system:theme} == "hurrican" || {system:theme} == "ibmpc" || {system:theme} == "igs" || {system:theme} == "incredibletech" || {system:theme} == "internet" || {system:theme} == "iortcw" || {system:theme} == "iqueplayer" || {system:theme} == "irem" || {system:theme} == "jaleco" || {system:theme} == "jupace" || {system:theme} == "karaoke" || {system:theme} == "konami" || {system:theme} == "konamigq" || {system:theme} == "konamigv" || {system:theme} == "linux" || {system:theme} == "love" || {system:theme} == "makecode" || {system:theme} == "mame-libretro" || {system:theme} == "mame-mame4all" || {system:theme} == "megadrive-msu" || {system:theme} == "megadrivemsu" || {system:theme} == "megaplay" || {system:theme} == "megatech" || {system:theme} == "midway" || {system:theme} == "mitchell" || {system:theme} == "model1" || {system:theme} == "msxlaserdisk" || {system:theme} == "namco22" || {system:theme} == "neocdz" || {system:theme} == "neogeomvs" || {system:theme} == "nmk" || {system:theme} == "nreader" || {system:theme} == "o2em" || {system:theme} == "openjazz" || {system:theme} == "p2000t" || {system:theme} == "pc60" || {system:theme} == "pcw" || {system:theme} == "pdark" || {system:theme} == "pecom64" || {system:theme} == "pegasus" || {system:theme} == "pinballfx" || {system:theme} == "pinballm" || {system:theme} == "powerbomberman" || {system:theme} == "psikyo" || {system:theme} == "rawthrills" || {system:theme} == "recordings" || {system:theme} == "retrobat_old" || {system:theme} == "sammy" || {system:theme} == "sc-3000" || {system:theme} == "sc3000" || {system:theme} == "sega" || {system:theme} == "segaclassics" || {system:theme} == "segasystem32" || {system:theme} == "seibu" || {system:theme} == "seibukaihatsu" || {system:theme} == "semicom" || {system:theme} == "seta" || {system:theme} == "setup" || {system:theme} == "singe" || {system:theme} == "snes-msu" || {system:theme} == "soh" || {system:theme} == "sonic-mania" || {system:theme} == "sonic3-air" || {system:theme} == "spinner" || {system:theme} == "starship" || {system:theme} == "stratagus" || {system:theme} == "svc" || {system:theme} == "switch2" || {system:theme} == "taito" || {system:theme} == "technos" || {system:theme} == "teknoparrot" || {system:theme} == "vg5k" || {system:theme} == "vircon32" || {system:theme} == "vitaquake2" || {system:theme} == "zaccariapinball" || {system:theme} == "zinc")</visible>
+          </image>
+          <image name="240p-optical-art-roomy" pos="0.5 0.355" origin="0.5 0.5" maxSize="0.8 0.62" linearSmooth="true">
+            <path ifSubset="icon-scheme:art">firstfile("${themePath}/_inc/systems/carousel-icons-art/" + {system:theme} + ".webp", "${themePath}/_inc/systems/carousel-icons-art/_default.webp")</path>
+            <path ifSubset="icon-scheme:custom-art">firstfile("${themeCustomizationsPath}/artwork/" + {system:theme} + ".webp", "${themeCustomizationsPath}/artwork/" + {system:theme} + ".png", "${themePath}/_inc/systems/carousel-icons-art/_default.webp")</path>
+            <path ifSubset="icon-scheme:icon">firstfile("${themePath}/_inc/systems/carousel-icons-icons/" + {system:theme} + ".webp", "${themePath}/_inc/systems/carousel-icons-icons/_default.webp")</path>
+            <path ifSubset="icon-scheme:custom-icon">firstfile("${themeCustomizationsPath}/icons/" + {system:theme} + ".webp", "${themeCustomizationsPath}/icons/" + {system:theme} + ".png", "${themePath}/_inc/systems/carousel-icons-icons/_default.webp")</path>
+            <visible>({system:theme} == "amiga4000" || {system:theme} == "atarijaguar" || {system:theme} == "c20" || {system:theme} == "cps" || {system:theme} == "cps1" || {system:theme} == "cps2" || {system:theme} == "cps3" || {system:theme} == "flash" || {system:theme} == "laser310" || {system:theme} == "lutro" || {system:theme} == "megadrive-japan" || {system:theme} == "megadrivejp" || {system:theme} == "msu-md" || {system:theme} == "n64dd" || {system:theme} == "naomigd" || {system:theme} == "pcengine" || {system:theme} == "pcfx" || {system:theme} == "psp" || {system:theme} == "pv1000" || {system:theme} == "sega32x" || {system:theme} == "sega32xjp" || {system:theme} == "sega32xna" || {system:theme} == "snes-msu1" || {system:theme} == "snesmsu1" || {system:theme} == "sufami" || {system:theme} == "ti99" || {system:theme} == "triforce" || {system:theme} == "vc4000" || {system:theme} == "vis" || {system:theme} == "vsmile" || {system:theme} == "zeldac") || ({system:theme} == "3dsen" || {system:theme} == "64dd" || {system:theme} == "aae" || {system:theme} == "aleck64" || {system:theme} == "alg" || {system:theme} == "alphadenshi" || {system:theme} == "amazon" || {system:theme} == "amcoe" || {system:theme} == "apogee" || {system:theme} == "apogeesoftware" || {system:theme} == "appleios" || {system:theme} == "atari" || {system:theme} == "auto-runandgun" || {system:theme} == "banpresto" || {system:theme} == "bennugd" || {system:theme} == "capcom" || {system:theme} == "cave3rd" || {system:theme} == "centurye" || {system:theme} == "cgenie" || {system:theme} == "comad" || {system:theme} == "darkforces" || {system:theme} == "dataeast" || {system:theme} == "dice" || {system:theme} == "eagames" || {system:theme} == "eighting" || {system:theme} == "enterprise" || {system:theme} == "etlegacy" || {system:theme} == "exidy" || {system:theme} == "exl100" || {system:theme} == "fallout1-ce" || {system:theme} == "fallout2-ce" || {system:theme} == "fmtownsmarty" || {system:theme} == "freejdme" || {system:theme} == "gaelco" || {system:theme} == "gba2players" || {system:theme} == "gbahack" || {system:theme} == "gemrb" || {system:theme} == "gmloader" || {system:theme} == "gog" || {system:theme} == "gong" || {system:theme} == "hcl" || {system:theme} == "heroic" || {system:theme} == "hikaru" || {system:theme} == "homebrew" || {system:theme} == "hurrican" || {system:theme} == "ibmpc" || {system:theme} == "igs" || {system:theme} == "incredibletech" || {system:theme} == "internet" || {system:theme} == "iortcw" || {system:theme} == "iqueplayer" || {system:theme} == "irem" || {system:theme} == "jaleco" || {system:theme} == "jupace" || {system:theme} == "karaoke" || {system:theme} == "konami" || {system:theme} == "konamigq" || {system:theme} == "konamigv" || {system:theme} == "linux" || {system:theme} == "love" || {system:theme} == "makecode" || {system:theme} == "mame-libretro" || {system:theme} == "mame-mame4all" || {system:theme} == "megadrive-msu" || {system:theme} == "megadrivemsu" || {system:theme} == "megaplay" || {system:theme} == "megatech" || {system:theme} == "midway" || {system:theme} == "mitchell" || {system:theme} == "model1" || {system:theme} == "msxlaserdisk" || {system:theme} == "namco22" || {system:theme} == "neocdz" || {system:theme} == "neogeomvs" || {system:theme} == "nmk" || {system:theme} == "nreader" || {system:theme} == "o2em" || {system:theme} == "openjazz" || {system:theme} == "p2000t" || {system:theme} == "pc60" || {system:theme} == "pcw" || {system:theme} == "pdark" || {system:theme} == "pecom64" || {system:theme} == "pegasus" || {system:theme} == "pinballfx" || {system:theme} == "pinballm" || {system:theme} == "powerbomberman" || {system:theme} == "psikyo" || {system:theme} == "rawthrills" || {system:theme} == "recordings" || {system:theme} == "retrobat_old" || {system:theme} == "sammy" || {system:theme} == "sc-3000" || {system:theme} == "sc3000" || {system:theme} == "sega" || {system:theme} == "segaclassics" || {system:theme} == "segasystem32" || {system:theme} == "seibu" || {system:theme} == "seibukaihatsu" || {system:theme} == "semicom" || {system:theme} == "seta" || {system:theme} == "setup" || {system:theme} == "singe" || {system:theme} == "snes-msu" || {system:theme} == "soh" || {system:theme} == "sonic-mania" || {system:theme} == "sonic3-air" || {system:theme} == "spinner" || {system:theme} == "starship" || {system:theme} == "stratagus" || {system:theme} == "svc" || {system:theme} == "switch2" || {system:theme} == "taito" || {system:theme} == "technos" || {system:theme} == "teknoparrot" || {system:theme} == "vg5k" || {system:theme} == "vircon32" || {system:theme} == "vitaquake2" || {system:theme} == "zaccariapinball" || {system:theme} == "zinc")</visible>
+          </image>
+          <image name="240p-system-logo" pos="0.5 0.85" origin="0.5 0.5" maxSize="0.85 0.22" color="FFFFFF" linearSmooth="true">
+            <path>firstfile("${themePath}/_inc/systems/logos/" + {system:theme} + ".svg", "${themePath}/_inc/systems/logos/" + {system:theme} + ".png")</path>
+            <visible>(!({system:theme} == "amiga4000" || {system:theme} == "atarijaguar" || {system:theme} == "c16" || {system:theme} == "c20" || {system:theme} == "c64" || {system:theme} == "cps" || {system:theme} == "cps1" || {system:theme} == "cps2" || {system:theme} == "cps3" || {system:theme} == "fds" || {system:theme} == "flash" || {system:theme} == "genesis" || {system:theme} == "genh" || {system:theme} == "ggh" || {system:theme} == "gmaster" || {system:theme} == "laser310" || {system:theme} == "lutro" || {system:theme} == "megadrive-japan" || {system:theme} == "megadrivejp" || {system:theme} == "msu-md" || {system:theme} == "multivision" || {system:theme} == "n64dd" || {system:theme} == "naomigd" || {system:theme} == "nes" || {system:theme} == "nesh" || {system:theme} == "pcengine" || {system:theme} == "pcfx" || {system:theme} == "psp" || {system:theme} == "pv1000" || {system:theme} == "satellaview" || {system:theme} == "sega32x" || {system:theme} == "sega32xjp" || {system:theme} == "sega32xna" || {system:theme} == "sfc" || {system:theme} == "snes" || {system:theme} == "snes-msu1" || {system:theme} == "snesh" || {system:theme} == "snesmsu1" || {system:theme} == "snesna" || {system:theme} == "socrates" || {system:theme} == "sufami" || {system:theme} == "ti99" || {system:theme} == "triforce" || {system:theme} == "vc4000" || {system:theme} == "vis" || {system:theme} == "vsmile" || {system:theme} == "zeldac" || {system:theme} == "zxnext")) &amp;&amp; !({system:theme} == "3dsen" || {system:theme} == "64dd" || {system:theme} == "aae" || {system:theme} == "aarch" || {system:theme} == "abuse" || {system:theme} == "acclaim" || {system:theme} == "aleck64" || {system:theme} == "alg" || {system:theme} == "alphadenshi" || {system:theme} == "amazon" || {system:theme} == "amcoe" || {system:theme} == "apogee" || {system:theme} == "apogeesoftware" || {system:theme} == "appleios" || {system:theme} == "aquarius" || {system:theme} == "astrocde" || {system:theme} == "atari" || {system:theme} == "atari8bit" || {system:theme} == "atlus" || {system:theme} == "auto-runandgun" || {system:theme} == "auto-spinner" || {system:theme} == "auto-trackball" || {system:theme} == "banpresto" || {system:theme} == "bbc" || {system:theme} == "bennugd" || {system:theme} == "bstone" || {system:theme} == "capcom" || {system:theme} == "cassettevision" || {system:theme} == "cave3rd" || {system:theme} == "centurye" || {system:theme} == "cgenie" || {system:theme} == "cinematronics" || {system:theme} == "coleco" || {system:theme} == "comad" || {system:theme} == "commanderx16" || {system:theme} == "darkforces" || {system:theme} == "dataeast" || {system:theme} == "dice" || {system:theme} == "dxx-rebirth" || {system:theme} == "dynavision" || {system:theme} == "dynax" || {system:theme} == "eagames" || {system:theme} == "eighting" || {system:theme} == "enterprise" || {system:theme} == "etlegacy" || {system:theme} == "exidy" || {system:theme} == "exl100" || {system:theme} == "fallout1-ce" || {system:theme} == "fallout2-ce" || {system:theme} == "flatpak" || {system:theme} == "fmtownsmarty" || {system:theme} == "freejdme" || {system:theme} == "fury" || {system:theme} == "gaelco" || {system:theme} == "gamegearh" || {system:theme} == "gb-msu" || {system:theme} == "gba2players" || {system:theme} == "gbahack" || {system:theme} == "gemrb" || {system:theme} == "gmloader" || {system:theme} == "gog" || {system:theme} == "gong" || {system:theme} == "gottlieb" || {system:theme} == "hbmame" || {system:theme} == "hcl" || {system:theme} == "heroic" || {system:theme} == "hikaru" || {system:theme} == "homebrew" || {system:theme} == "hurrican" || {system:theme} == "ibmpc" || {system:theme} == "igs" || {system:theme} == "ikemen" || {system:theme} == "incredibletech" || {system:theme} == "internet" || {system:theme} == "iortcw" || {system:theme} == "iqueplayer" || {system:theme} == "irem" || {system:theme} == "jaleco" || {system:theme} == "jupace" || {system:theme} == "kaneko" || {system:theme} == "karaoke" || {system:theme} == "konami" || {system:theme} == "konamigq" || {system:theme} == "konamigv" || {system:theme} == "lightgun" || {system:theme} == "lindbergh" || {system:theme} == "linux" || {system:theme} == "loopy" || {system:theme} == "love" || {system:theme} == "makecode" || {system:theme} == "mame-libretro" || {system:theme} == "mame-mame4all" || {system:theme} == "mame4all" || {system:theme} == "megadrive-msu" || {system:theme} == "megadrivemsu" || {system:theme} == "megaplay" || {system:theme} == "megatech" || {system:theme} == "midway" || {system:theme} == "mikrosha" || {system:theme} == "mitchell" || {system:theme} == "model1" || {system:theme} == "mrboom" || {system:theme} == "msxlaserdisk" || {system:theme} == "namco" || {system:theme} == "namco11" || {system:theme} == "namco12" || {system:theme} == "namco22" || {system:theme} == "namco3xx" || {system:theme} == "neocdz" || {system:theme} == "neogeo64" || {system:theme} == "neogeomvs" || {system:theme} == "nesj" || {system:theme} == "nichibutsu" || {system:theme} == "nintendo" || {system:theme} == "nmk" || {system:theme} == "nreader" || {system:theme} == "o2em" || {system:theme} == "odcommander" || {system:theme} == "opengoal" || {system:theme} == "openjazz" || {system:theme} == "openlara" || {system:theme} == "p2000t" || {system:theme} == "pc60" || {system:theme} == "pcw" || {system:theme} == "pdark" || {system:theme} == "pecom64" || {system:theme} == "pegasus" || {system:theme} == "pinballfx" || {system:theme} == "pinballfx2" || {system:theme} == "pinballfx3" || {system:theme} == "pinballm" || {system:theme} == "playchoice" || {system:theme} == "pocketstation" || {system:theme} == "powerbomberman" || {system:theme} == "projectarcade" || {system:theme} == "ps4pro" || {system:theme} == "psikyo" || {system:theme} == "quake3" || {system:theme} == "rawthrills" || {system:theme} == "raze" || {system:theme} == "recordings" || {system:theme} == "reminiscence" || {system:theme} == "residualvm" || {system:theme} == "retrobat_old" || {system:theme} == "sammy" || {system:theme} == "sc-3000" || {system:theme} == "sc3000" || {system:theme} == "sdlpop" || {system:theme} == "sega" || {system:theme} == "segaclassics" || {system:theme} == "segasystem32" || {system:theme} == "seibu" || {system:theme} == "seibukaihatsu" || {system:theme} == "semicom" || {system:theme} == "seta" || {system:theme} == "setup" || {system:theme} == "singe" || {system:theme} == "snes-msu" || {system:theme} == "snk" || {system:theme} == "soh" || {system:theme} == "sonic-mania" || {system:theme} == "sonic3-air" || {system:theme} == "spinner" || {system:theme} == "starship" || {system:theme} == "stratagus" || {system:theme} == "svc" || {system:theme} == "switch2" || {system:theme} == "taito" || {system:theme} == "taitofx1" || {system:theme} == "taitognet" || {system:theme} == "taitox" || {system:theme} == "tandy1k" || {system:theme} == "technos" || {system:theme} == "tecmo" || {system:theme} == "tecmotps" || {system:theme} == "teknoparrot" || {system:theme} == "theforceengine" || {system:theme} == "toaplan" || {system:theme} == "trackball" || {system:theme} == "turrican" || {system:theme} == "tvgame" || {system:theme} == "typex" || {system:theme} == "typex2" || {system:theme} == "universal" || {system:theme} == "vemulator" || {system:theme} == "vg5k" || {system:theme} == "vircon32" || {system:theme} == "visco" || {system:theme} == "vitaquake2" || {system:theme} == "vsc" || {system:theme} == "windows_installers" || {system:theme} == "xash3d_fwgs" || {system:theme} == "xrick" || {system:theme} == "zaccariapinball" || {system:theme} == "zinc" || {system:theme} == "zn1" || {system:theme} == "zn2")</visible>
+          </image>
+          <image name="240p-optical-logo-regular" pos="0.5 0.85" origin="0.5 0.5" maxSize="0.85 0.303030303" color="FFFFFF" linearSmooth="true">
+            <path>firstfile("${themePath}/240p-logos/regular/" + {system:theme} + ".svg")</path>
+            <visible>{system:theme} == "c16" || {system:theme} == "c64" || {system:theme} == "fds" || {system:theme} == "genesis" || {system:theme} == "genh" || {system:theme} == "ggh" || {system:theme} == "gmaster" || {system:theme} == "multivision" || {system:theme} == "satellaview" || {system:theme} == "sfc" || {system:theme} == "socrates" || {system:theme} == "zxnext"</visible>
+          </image>
+          <image name="240p-optical-logo-roomy" pos="0.5 0.83" origin="0.5 0.5" maxSize="0.85 0.303030303" color="FFFFFF" linearSmooth="true">
+            <path>firstfile("${themePath}/240p-logos/roomy/" + {system:theme} + ".svg")</path>
+            <visible>{system:theme} == "amiga4000" || {system:theme} == "atarijaguar" || {system:theme} == "c20" || {system:theme} == "cps" || {system:theme} == "cps1" || {system:theme} == "cps2" || {system:theme} == "cps3" || {system:theme} == "flash" || {system:theme} == "laser310" || {system:theme} == "lutro" || {system:theme} == "megadrive-japan" || {system:theme} == "megadrivejp" || {system:theme} == "msu-md" || {system:theme} == "n64dd" || {system:theme} == "naomigd" || {system:theme} == "pcfx" || {system:theme} == "psp" || {system:theme} == "pv1000" || {system:theme} == "sega32x" || {system:theme} == "sega32xjp" || {system:theme} == "sega32xna" || {system:theme} == "snes-msu1" || {system:theme} == "snesmsu1" || {system:theme} == "sufami" || {system:theme} == "ti99" || {system:theme} == "triforce" || {system:theme} == "vc4000" || {system:theme} == "vis" || {system:theme} == "vsmile" || {system:theme} == "zeldac"</visible>
+          </image>
+          <image name="240p-optical-logo-nes" pos="0.5 0.85" origin="0.5 0.5" maxSize="0.85 0.24" color="FFFFFF" linearSmooth="true">
+            <path>firstfile("${themePath}/240p-logos/nes/" + {system:theme} + ".svg")</path>
+            <visible>{system:theme} == "nes" || {system:theme} == "nesh"</visible>
+          </image>
+          <image name="240p-optical-logo-snes" pos="0.5 0.85" origin="0.5 0.5" maxSize="0.8 0.22" color="FFFFFF" linearSmooth="true">
+            <path>firstfile("${themePath}/240p-logos/snes/" + {system:theme} + ".svg")</path>
+            <visible>{system:theme} == "snes" || {system:theme} == "snesh" || {system:theme} == "snesna"</visible>
+          </image>
+          <image name="240p-optical-logo-pcengine" pos="0.5 0.83" origin="0.5 0.5" maxSize="0.85 0.303030303" color="FFFFFF" linearSmooth="true">
+            <path>./240p-logos/pcengine.svg</path>
+            <visible>{system:theme} == "pcengine"</visible>
+          </image>
+          <text name="240p-system-fallback" pos="0.05 0.74" size="0.9 0.24" fontPath="${fontBold}" fontSize="${crtSmallFont}" color="FFFFFF" alignment="center" multiLine="false" verticalAlignment="center" autoScroll="horizontal" autoScrollDelay="2500" autoScrollSpeed="80">
+            <visible>!(exists("${themePath}/_inc/systems/logos/" + {system:theme} + ".svg") || exists("${themePath}/_inc/systems/logos/" + {system:theme} + ".png"))</visible>
+            <text>{system:fullName}</text>
+          </text>
+          <image name="240p-stock-logo-regular" pos="0.5 0.85" origin="0.5 0.5" maxSize="0.85 0.303030303" color="FFFFFF" linearSmooth="true">
+            <path>firstfile("${themePath}/240p-logos/stock/regular/" + {system:theme} + ".svg", "${themePath}/240p-logos/stock/regular/" + {system:theme} + ".png")</path>
+            <visible>{system:theme} == "aarch" || {system:theme} == "abuse" || {system:theme} == "acclaim" || {system:theme} == "aquarius" || {system:theme} == "astrocde" || {system:theme} == "atari8bit" || {system:theme} == "atlus" || {system:theme} == "auto-spinner" || {system:theme} == "auto-trackball" || {system:theme} == "bbc" || {system:theme} == "bstone" || {system:theme} == "cassettevision" || {system:theme} == "cinematronics" || {system:theme} == "coleco" || {system:theme} == "commanderx16" || {system:theme} == "dxx-rebirth" || {system:theme} == "dynavision" || {system:theme} == "dynax" || {system:theme} == "flatpak" || {system:theme} == "fury" || {system:theme} == "gamegearh" || {system:theme} == "gb-msu" || {system:theme} == "gottlieb" || {system:theme} == "hbmame" || {system:theme} == "ikemen" || {system:theme} == "kaneko" || {system:theme} == "lightgun" || {system:theme} == "lindbergh" || {system:theme} == "loopy" || {system:theme} == "mame4all" || {system:theme} == "mikrosha" || {system:theme} == "mrboom" || {system:theme} == "namco" || {system:theme} == "namco11" || {system:theme} == "namco12" || {system:theme} == "namco3xx" || {system:theme} == "neogeo64" || {system:theme} == "nesj" || {system:theme} == "nichibutsu" || {system:theme} == "nintendo" || {system:theme} == "odcommander" || {system:theme} == "opengoal" || {system:theme} == "openlara" || {system:theme} == "pinballfx2" || {system:theme} == "pinballfx3" || {system:theme} == "playchoice" || {system:theme} == "pocketstation" || {system:theme} == "projectarcade" || {system:theme} == "ps4pro" || {system:theme} == "quake3" || {system:theme} == "raze" || {system:theme} == "reminiscence" || {system:theme} == "residualvm" || {system:theme} == "sdlpop" || {system:theme} == "snk" || {system:theme} == "taitofx1" || {system:theme} == "taitognet" || {system:theme} == "taitox" || {system:theme} == "tandy1k" || {system:theme} == "tecmo" || {system:theme} == "tecmotps" || {system:theme} == "theforceengine" || {system:theme} == "toaplan" || {system:theme} == "trackball" || {system:theme} == "turrican" || {system:theme} == "tvgame" || {system:theme} == "typex" || {system:theme} == "typex2" || {system:theme} == "universal" || {system:theme} == "vemulator" || {system:theme} == "visco" || {system:theme} == "vsc" || {system:theme} == "windows_installers" || {system:theme} == "xash3d_fwgs" || {system:theme} == "xrick" || {system:theme} == "zn1" || {system:theme} == "zn2"</visible>
+          </image>
+          <image name="240p-stock-logo-roomy" pos="0.5 0.83" origin="0.5 0.5" maxSize="0.85 0.303030303" color="FFFFFF" linearSmooth="true">
+            <path>firstfile("${themePath}/240p-logos/stock/roomy/" + {system:theme} + ".svg", "${themePath}/240p-logos/stock/roomy/" + {system:theme} + ".png")</path>
+            <visible>{system:theme} == "3dsen" || {system:theme} == "64dd" || {system:theme} == "aae" || {system:theme} == "aleck64" || {system:theme} == "alg" || {system:theme} == "alphadenshi" || {system:theme} == "amazon" || {system:theme} == "amcoe" || {system:theme} == "apogee" || {system:theme} == "apogeesoftware" || {system:theme} == "appleios" || {system:theme} == "atari" || {system:theme} == "auto-runandgun" || {system:theme} == "banpresto" || {system:theme} == "bennugd" || {system:theme} == "capcom" || {system:theme} == "cave3rd" || {system:theme} == "centurye" || {system:theme} == "cgenie" || {system:theme} == "comad" || {system:theme} == "darkforces" || {system:theme} == "dataeast" || {system:theme} == "dice" || {system:theme} == "eagames" || {system:theme} == "eighting" || {system:theme} == "enterprise" || {system:theme} == "etlegacy" || {system:theme} == "exidy" || {system:theme} == "exl100" || {system:theme} == "fallout1-ce" || {system:theme} == "fallout2-ce" || {system:theme} == "fmtownsmarty" || {system:theme} == "freejdme" || {system:theme} == "gaelco" || {system:theme} == "gba2players" || {system:theme} == "gbahack" || {system:theme} == "gemrb" || {system:theme} == "gmloader" || {system:theme} == "gog" || {system:theme} == "gong" || {system:theme} == "hcl" || {system:theme} == "heroic" || {system:theme} == "hikaru" || {system:theme} == "homebrew" || {system:theme} == "hurrican" || {system:theme} == "ibmpc" || {system:theme} == "igs" || {system:theme} == "incredibletech" || {system:theme} == "internet" || {system:theme} == "iortcw" || {system:theme} == "iqueplayer" || {system:theme} == "irem" || {system:theme} == "jaleco" || {system:theme} == "jupace" || {system:theme} == "karaoke" || {system:theme} == "konami" || {system:theme} == "konamigq" || {system:theme} == "konamigv" || {system:theme} == "linux" || {system:theme} == "love" || {system:theme} == "makecode" || {system:theme} == "mame-libretro" || {system:theme} == "mame-mame4all" || {system:theme} == "megadrive-msu" || {system:theme} == "megadrivemsu" || {system:theme} == "megaplay" || {system:theme} == "megatech" || {system:theme} == "midway" || {system:theme} == "mitchell" || {system:theme} == "model1" || {system:theme} == "msxlaserdisk" || {system:theme} == "namco22" || {system:theme} == "neocdz" || {system:theme} == "neogeomvs" || {system:theme} == "nmk" || {system:theme} == "nreader" || {system:theme} == "o2em" || {system:theme} == "openjazz" || {system:theme} == "p2000t" || {system:theme} == "pc60" || {system:theme} == "pcw" || {system:theme} == "pdark" || {system:theme} == "pecom64" || {system:theme} == "pegasus" || {system:theme} == "pinballfx" || {system:theme} == "pinballm" || {system:theme} == "powerbomberman" || {system:theme} == "psikyo" || {system:theme} == "rawthrills" || {system:theme} == "recordings" || {system:theme} == "retrobat_old" || {system:theme} == "sammy" || {system:theme} == "sc-3000" || {system:theme} == "sc3000" || {system:theme} == "sega" || {system:theme} == "segaclassics" || {system:theme} == "segasystem32" || {system:theme} == "seibu" || {system:theme} == "seibukaihatsu" || {system:theme} == "semicom" || {system:theme} == "seta" || {system:theme} == "setup" || {system:theme} == "singe" || {system:theme} == "snes-msu" || {system:theme} == "soh" || {system:theme} == "sonic-mania" || {system:theme} == "sonic3-air" || {system:theme} == "spinner" || {system:theme} == "starship" || {system:theme} == "stratagus" || {system:theme} == "svc" || {system:theme} == "switch2" || {system:theme} == "taito" || {system:theme} == "technos" || {system:theme} == "teknoparrot" || {system:theme} == "vg5k" || {system:theme} == "vircon32" || {system:theme} == "vitaquake2" || {system:theme} == "zaccariapinball" || {system:theme} == "zinc"</visible>
+          </image>
+        </container>
+      </itemTemplate>
+    </imagegrid>
+    <text name="systemInfoGrid">
+      <pos>0.5125 0.775</pos>
+      <size>0.25 0.091666667</size>
+      <origin>0 0</origin>
+      <fontPath>./_inc/fonts/Gilroy-Bold.ttf</fontPath>
+      <fontSize>${crtSmallFont}</fontSize>
+      <color>FFFFFF</color>
+      <visible>true</visible>
+      <zIndex>10015</zIndex>
+      <x>0.5125</x>
+      <y>0.775</y>
+      <w>0.25</w>
+      <h>0.091666667</h>
+      <scale>1</scale>
+      <offset>0 0</offset>
+      <offsetX>0</offsetX>
+      <offsetY>0</offsetY>
+      <rotation>0</rotation>
+      <reflexion>0 0</reflexion>
+    </text>
+    <image name="gamesicon">
+      <pos>0.4625 0.820833333</pos>
+      <maxSize>0.0625 0.058333333</maxSize>
+      <origin>0.5 0.5</origin>
+      <visible>true</visible>
+      <color>FFFFFF</color>
+      <zIndex>10015</zIndex>
+      <path>./240p-games-count.svg</path>
+      <x>0.4625</x>
+      <y>0.820833333</y>
+      <size>0.0625 0.058333333</size>
+      <w>0.0625</w>
+      <h>0.058333333</h>
+      <scale>1</scale>
+      <rotation>0</rotation>
+      <offset>0 0</offset>
+      <opacity>1</opacity>
+    </image>
+  </view>
+  <view name="screen">
+    <control name="clock,controllerActivity,batteryIndicator,system-indicators,username,cheevosIcon">
+      <visible>false</visible>
+    </control>
+  </view>
+  <view name="menu">
+    <menuText name="menutitle">
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${crtMenuHeaderFont}</fontSize>
+      <color>FFFFFF</color>
+      <selectedColor>FFFFFF</selectedColor>
+    </menuText>
+    <menuText name="menutext">
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${crtMenuBodyFont}</fontSize>
+      <color>FFFFFF</color>
+      <selectedColor>FFFFFF</selectedColor>
+      <selectorColor>7655AB</selectorColor>
+      <selectorColorEnd>7655AB</selectorColorEnd>
+    </menuText>
+    <menuText name="menufooter">
+      <fontPath>./_inc/fonts/Gilroy-Bold.ttf</fontPath>
+      <fontSize>${crtMenuSmallFont}</fontSize>
+      <color>D0D0D0</color>
+      <selectedColor>FFFFFF</selectedColor>
+    </menuText>
+    <menuTextSmall name="menutextsmall">
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${crtMenuSmallFont}</fontSize>
+      <color>FFFFFF</color>
+    </menuTextSmall>
+    <menuGroup name="menugroup">
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${crtMenuBodyFont}</fontSize>
+      <lineSpacing>1.2</lineSpacing>
+      <color>D0D0D0</color>
+    </menuGroup>
+    <menuBackground name="menubg">
+      <path>./240p-menu.svg</path>
+      <color>FFFFFFFF</color>
+      <centerColor>FFFFFFFF</centerColor>
+      <cornerSize>16 16</cornerSize>
+    </menuBackground>
+  </view>
+  <view name="system,basic,detailed,video,grid,gamecarousel">
+    <clock name="240p-status-clock" extra="true">
+      <pos>0.05 0.025</pos>
+      <size>0.25 0.058333333</size>
+      <origin>0 0</origin>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${status240pFont}</fontSize>
+      <color>FFFFFF</color>
+      <alignment>left</alignment>
+      <verticalAlignment>center</verticalAlignment>
+      <multiLine>false</multiLine>
+      <autoScroll>none</autoScroll>
+      <glowSize>0</glowSize>
+      <zIndex>10030</zIndex>
+    </clock>
+    <networkIcon name="240p-status-network" extra="true">
+      <pos>0.90625 0.041666667</pos>
+      <size>0.04375 0.058333333</size>
+      <origin>0 0</origin>
+      <path>./240p-wifi.svg</path>
+      <networkIcon>./240p-wifi.svg</networkIcon>
+      <color>FFFFFFFF</color>
+      <visible>{settings:ShowNetworkIndicator} &amp;&amp; {global:network}</visible>
+      <zIndex>10030</zIndex>
+    </networkIcon>
+  </view>
+  <customView name="grid-detailed">
+    <clock name="240p-status-clock" extra="true">
+      <pos>0.05 0.025</pos>
+      <size>0.25 0.058333333</size>
+      <origin>0 0</origin>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${status240pFont}</fontSize>
+      <color>FFFFFF</color>
+      <alignment>left</alignment>
+      <verticalAlignment>center</verticalAlignment>
+      <multiLine>false</multiLine>
+      <autoScroll>none</autoScroll>
+      <glowSize>0</glowSize>
+      <zIndex>10030</zIndex>
+    </clock>
+    <networkIcon name="240p-status-network" extra="true">
+      <pos>0.90625 0.041666667</pos>
+      <size>0.04375 0.058333333</size>
+      <origin>0 0</origin>
+      <path>./240p-wifi.svg</path>
+      <networkIcon>./240p-wifi.svg</networkIcon>
+      <color>FFFFFFFF</color>
+      <visible>{settings:ShowNetworkIndicator} &amp;&amp; {global:network}</visible>
+      <zIndex>10030</zIndex>
+    </networkIcon>
+  </customView>
+</theme>

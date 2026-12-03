@@ -9,10 +9,24 @@ Licnese: Creative Commons CC-BY-NC-SA
 <theme defaultTransition="instant">
 	<formatVersion>7</formatVersion>
 
+  <!-- Explicit selection makes the compact layout available from theme settings. -->
+  <subset name="crt240p" displayName="240p">
+    <include name="auto" displayName="Automatic" />
+    <include name="on" displayName="Enabled" />
+  </subset>
+  <include>./240p-layout.xml</include>
+  <!-- Compact captions retain all original option IDs and choices. -->
+  <include>./240p-settings.xml</include>
+
+
+
+   <!-- Metadata defaults for systems without a bundled metadata file. Known files override them. -->
+
 	<!-- Includes -->
 	<!-- ~~~~~~~~ -->
 	<include>./fonts.xml</include>
 	<include>./file_paths.xml</include>
+	<include>./_inc/systems/metadata/_default.xml</include>
 	<include>./_inc/systems/metadata/${system.theme}.xml</include>
 
 	<!--
@@ -146,7 +160,7 @@ Licnese: Creative Commons CC-BY-NC-SA
    ///
    -->
 
-   <subset name="media-type" displayName="Metadata Image Type"  appliesTo="detailed,carousel,grid-detailed">
+   <subset name="media-type" displayName="${menu240p.label1}"  appliesTo="detailed,carousel,grid-detailed">
       <include name="image" displayName="Image" />
 	  <include name="boxart" displayName="Boxart" />
       <include name="miximage" displayName="Miximage" />
@@ -158,7 +172,7 @@ Licnese: Creative Commons CC-BY-NC-SA
    ///
    -->
 
-   <subset name="metadata-option" displayName="Metadata Rating/Playtime">
+   <subset name="metadata-option" displayName="${menu240p.label2}">
       <include name="rating" displayName="Rating" />
       <include name="playtime" displayName="Playtime" />
    </subset>
@@ -174,6 +188,8 @@ Licnese: Creative Commons CC-BY-NC-SA
    <include ifSubset="aspect-ratio:3-2|3-2-auto">./_inc/variables/aspect-ratio-3-2-variables.xml</include>
    <include ifSubset="aspect-ratio:1-1|1-1-auto">./_inc/variables/aspect-ratio-1-1-variables.xml</include>
 
+
+   <include if="${crt240pEnabled} == 1">./240p-320x240-variables.xml</include>
 
 	<!-- SystemView Include -->
 	<!-- ~~~~~~~~~~~~~ -->
@@ -389,7 +405,7 @@ Licnese: Creative Commons CC-BY-NC-SA
 	<!-- ~~~~~~~~~~~~~ -->
 	<view name="basic, detailed, gamecarousel, grid" >
 		<image name="logo" origin="0.5 0.5" linearSmooth="true">
-			<path>./_inc/systems/logos/${system.theme}.svg</path>
+			<path>${themePath}/_inc/systems/logos/${system.theme}.png</path><path>${themePath}/_inc/systems/logos/${system.theme}.svg</path>
 			<zIndex>2</zIndex>
 			<color>${systemInfoColor}</color>
 			<visible>true</visible>
@@ -608,7 +624,7 @@ Licnese: Creative Commons CC-BY-NC-SA
    		<!-- Detailed Game Grid View -->
 	<!-- ~~~~~~~~~~~ -->
 
-	<subset name="autogriddetailedsize" displayName="Automatic Grid-Detailed Size" appliesTo="grid-detailed" >
+	<subset name="autogriddetailedsize" displayName="${menu240p.label3}" appliesTo="grid-detailed" >
 		<include name="automatic" displayName="Automatic"/>
 		<include name="large" displayName="2 Columns"/>
 		<include name="medium" displayName="3 Columns"/>
@@ -647,4 +663,6 @@ Licnese: Creative Commons CC-BY-NC-SA
    <include ifSubset="aspect-ratio:1-1|1-1-auto">./aspect-ratio-1-1.xml</include>
 
 
+   <!-- Resolve the native 240p layout after all aspect-ratio layouts. -->
+   <include if="${crt240pEnabled} == 1">./240p-320x240.xml</include>
 </theme>

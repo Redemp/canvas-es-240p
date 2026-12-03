@@ -1,0 +1,5631 @@
+{
+  "sourceRepository": "https://github.com/fabricecaruso/es-theme-carbon",
+  "stockArchiveCommit": "01490373475d1622e3fe90505cf294c0ad885976",
+  "standardArtPreservesSource": true,
+  "private240pChanges": "Empty-margin crops, bounded fitting, optional light backing; original shapes and colors preserved",
+  "logos": [
+    {
+      "theme": "canvas-es-main",
+      "id": "3dsen",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/3dsen.png",
+      "standardSha256": "1df3efdf7a6f61e45ce5be2c25c7e746b5f8b4cd26257e0639cb7dd40bbaa21e",
+      "catalogName": "3dsen",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": [
+        27,
+        90,
+        818,
+        342
+      ],
+      "intrinsicSize": [
+        791,
+        252
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/3dsen.png",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/3dsen.png"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "64dd",
+      "extension": ".svg",
+      "source": "canvas-es-main/_inc/systems/logos/n64dd.svg",
+      "standardSha256": "ba9ff3c054c887fabf75063d5b98d55017b1cf1d59940cce94e5ce76c43bad2a",
+      "catalogName": "64dd",
+      "aliasOf": "n64dd",
+      "approvedOpticalAliasOf": "n64dd",
+      "approvedOpticalGroup": "roomy",
+      "crop": null,
+      "intrinsicSize": [
+        3839,
+        1608.5
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/64dd.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/64dd.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "aae",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/aae-w.svg",
+      "standardSha256": "ccd3e2c31f7736d938f034f241aa740344b6ca0fe3640600257e3ddcde90cb61",
+      "catalogName": "aae",
+      "aliasOf": null,
+      "crop": [
+        12.544737083767032,
+        8.615006819391436,
+        124.90451681515853,
+        61.282231642495304
+      ],
+      "intrinsicSize": [
+        277.69343927600005,
+        136.24546257599997
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/aae.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/aae.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "aarch",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/aarch-w.svg",
+      "standardSha256": "62b6025585a205444b3aee3f8201ba82ecb54c7e52aa2d60ff14c7fc7c6b9fe6",
+      "catalogName": "aarch",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        802.028015,
+        169.334
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/aarch.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/aarch.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "abuse",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/abuse.png",
+      "standardSha256": "85926ec253de30842e53d2027fa2ab44bd9f2f350e5567d2c1c5e1f7afabfa31",
+      "catalogName": "Abuse",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        747,
+        153
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/abuse.png",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/abuse.png"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "acclaim",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/acclaim-w.svg",
+      "standardSha256": "2a17466a4f08466deace1764fd5fcc1454f2657e241e1c66ce2d7531416cb3c5",
+      "catalogName": "acclaim",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        1300.39099,
+        300
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/acclaim.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/acclaim.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "aleck64",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/aleck64.png",
+      "standardSha256": "1d94e2c7c9590ee7efc23f39f6c97ce11c9597c49e7c457fb0e1c484d85c4675",
+      "catalogName": "aleck64",
+      "aliasOf": null,
+      "crop": [
+        13,
+        11,
+        653,
+        253
+      ],
+      "intrinsicSize": [
+        640,
+        242
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/aleck64.png",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/aleck64.png"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "alg",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/alg-w.svg",
+      "standardSha256": "25389e0a829038f14d98e726d8c9f7771d59086c006b1897cedc8b5649880c56",
+      "catalogName": "alg",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        533.333008,
+        256.201996
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/alg.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/alg.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "alphadenshi",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/alphadenshi-w.svg",
+      "standardSha256": "a7ca1bc38344c998e4164e3b5fb006661e7989b1aadf697cf83f73d08937e008",
+      "catalogName": "alphadenshi",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        800,
+        400
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/alphadenshi.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/alphadenshi.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "amazon",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/amazon.svg",
+      "standardSha256": "e89c922fd815f59e77beb34d9c7bc76e6252c26b3e5dcbea1a259854100e9d54",
+      "catalogName": "amazon",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        2090,
+        560.299988
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/amazon.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/amazon.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "amcoe",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/amcoe.svg",
+      "standardSha256": "f9e517817670de0e3ba8d77ba20ae88313b5dd5eecc7807ea6a77b153ef4f8e6",
+      "catalogName": "amcoe",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        608.994019,
+        184.348007
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/amcoe.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/amcoe.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "apogee",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/apogee.svg",
+      "standardSha256": "b79c16eb17fde6e03beac1f740655efc9e1d0cedf20eb735d501557f66f62768",
+      "catalogName": "apogee",
+      "aliasOf": null,
+      "crop": [
+        0.0,
+        31.3124802,
+        600.0,
+        236.3299878
+      ],
+      "intrinsicSize": [
+        600,
+        236.3299878
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/apogee.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/apogee.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "apogeesoftware",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/apogeesoftware.png",
+      "standardSha256": "19e7a5a5890c55f44d345d6f2dc3c7c221c60b0fc0d2be6dad55fe143285db29",
+      "catalogName": "apogeesoftware",
+      "aliasOf": null,
+      "crop": [
+        3,
+        0,
+        576,
+        300
+      ],
+      "intrinsicSize": [
+        573,
+        300
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/apogeesoftware.png",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/apogeesoftware.png"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "appleios",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/appleios.svg",
+      "standardSha256": "ebb73cea1be3669646453de4703748fc3b3285ac5e83a4c8e41bb2a4521012c6",
+      "catalogName": "appleios",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        682.666687,
+        352.266663
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/appleios.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/appleios.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "aquarius",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/aquarius-w.svg",
+      "standardSha256": "493cfbfe48cb1820d73017313ca732cff597c6c39ffd7e2b11d802a16e5bd06e",
+      "catalogName": "aquarius",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        963.22699,
+        210.800003
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/aquarius.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/aquarius.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "astrocde",
+      "extension": ".svg",
+      "source": "canvas-es-main/_inc/systems/logos/astrocade.svg",
+      "standardSha256": "306dc313bc16efdcf670d00388d400af75f1701adb451c5415031b385bfa4ccf",
+      "catalogName": "astrocde",
+      "aliasOf": "astrocade",
+      "crop": null,
+      "intrinsicSize": [
+        264,
+        47
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/astrocde.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/astrocde.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "atari",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/atari.svg",
+      "standardSha256": "4d67afe7c4626c51f775eb406f13f14062a38bb27b047ad5e72950a9168f8560",
+      "catalogName": "atari",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        946.612,
+        342.856995
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/atari.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/atari.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "atari8bit",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/atari8bit-w.svg",
+      "standardSha256": "01e37add9001f2bf74de73582ed04f46e24d24561d107aaa90a5e0b70c280171",
+      "catalogName": "atari8bit",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        575,
+        128
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/atari8bit.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/atari8bit.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "atlus",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/atlus.svg",
+      "standardSha256": "c89a4fb5edd79a0c9e9386099cfc3f749d30b36e337b7c81279f0d853ddcd8b0",
+      "catalogName": "atlus",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        1000.99902,
+        264.854004
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/atlus.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/atlus.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "auto-runandgun",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/auto-runandgun.png",
+      "standardSha256": "25d715fde09cb8eeab1a1087c5c3742c8f76b6fbd5c4a176fa8683bc7f5dfcbc",
+      "catalogName": "auto-runandgun",
+      "aliasOf": null,
+      "crop": [
+        95,
+        19,
+        941,
+        512
+      ],
+      "intrinsicSize": [
+        846,
+        493
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/auto-runandgun.png",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/auto-runandgun.png"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "auto-spinner",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/auto-spinner.png",
+      "standardSha256": "430b412b943e2a2c6b9609b01bee190beb280e6aed40ed5cf683436a978f4025",
+      "catalogName": "auto-spinner",
+      "aliasOf": null,
+      "crop": [
+        26,
+        4,
+        676,
+        169
+      ],
+      "intrinsicSize": [
+        650,
+        165
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/auto-spinner.png",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/auto-spinner.png"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "auto-trackball",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/auto-trackball.png",
+      "standardSha256": "ae3ce04a7049f0180aa45f3f95ba445722e55246e484eea8ffa1921c293b5e96",
+      "catalogName": "auto-trackball",
+      "aliasOf": null,
+      "crop": [
+        0,
+        0,
+        1350,
+        299
+      ],
+      "intrinsicSize": [
+        1350,
+        299
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/auto-trackball.png",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/auto-trackball.png"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "banpresto",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/banpresto-w.svg",
+      "standardSha256": "6be4f40e3f7978e0352f38e88acffbe02c49b195ce9c0c299a14b47ef8f5c6f3",
+      "catalogName": "banpresto",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        500,
+        209.212006
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/banpresto.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/banpresto.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "bbc",
+      "extension": ".svg",
+      "source": "canvas-es-main/_inc/systems/logos/bbcmicro.svg",
+      "standardSha256": "9ac07308cd29ec8dec1e3f74e4c724849d7699d6b2fe87a2f14ecb307e03fa00",
+      "catalogName": "bbc",
+      "aliasOf": "bbcmicro",
+      "crop": null,
+      "intrinsicSize": [
+        3839,
+        508.200012
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/bbc.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/bbc.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "bennugd",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/bennugd.svg",
+      "standardSha256": "790239fd96d3fdf133223ca717eedb476f216c94cd3b10569081a84b8eee8859",
+      "catalogName": "Bennu Game Development",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        2000,
+        2000
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/bennugd.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/bennugd.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "bstone",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/bstone.png",
+      "standardSha256": "28d37d09df59f4045a2df6d1281c466808ac318aad9cd282bbd84da1a1860917",
+      "catalogName": "Blake Stone",
+      "aliasOf": null,
+      "crop": [
+        13,
+        6,
+        590,
+        79
+      ],
+      "intrinsicSize": [
+        577,
+        73
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/bstone.png",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/bstone.png"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "capcom",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/capcom.svg",
+      "standardSha256": "a1f26482f3b836ea53b7e9d70a0a6eb2247615c38af87bc2068a64dc25005338",
+      "catalogName": "capcom",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        461.135986,
+        160.901001
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/capcom.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/capcom.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "cassettevision",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/cassettevision-w.svg",
+      "standardSha256": "048a77878ba49ff4b385e7f0a1b04d426d7de10e82edcdcd27fca3692eacdf7d",
+      "catalogName": "Cassette Vision",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        2558.48901,
+        462.493988
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/cassettevision.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/cassettevision.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "cave3rd",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/cave3rd.svg",
+      "standardSha256": "7b86e3dd456fc3f0ccaf180198794ae8a73b5a15202dab7c6c6ee0de7b433c9a",
+      "catalogName": "Cave CV1000",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        388.808014,
+        169.962997
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/cave3rd.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/cave3rd.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "centurye",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/centurye-w.svg",
+      "standardSha256": "1b2c8ef88ae64c149708641146ef31ebf3e4e99c3b9819430c691af214e037a8",
+      "catalogName": "centurye",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        569.914612,
+        211.098099
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/centurye.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/centurye.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "cgenie",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/cgenie.svg",
+      "standardSha256": "0e2bb658052cf71a5c1f96fd25788199840b73bed37775f8e8e3c3256042ce06",
+      "catalogName": "Colour Genie",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": [
+        0.0,
+        39.229998800000004,
+        600.0,
+        220.54999719999998
+      ],
+      "intrinsicSize": [
+        600,
+        220.54999719999998
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/cgenie.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/cgenie.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "cinematronics",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/cinematronics.svg",
+      "standardSha256": "3ac775f6630c81b7654bd2e93523db9de71463a779bd636ebf064a8d3209b6a2",
+      "catalogName": "cinematronics",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        630.04303,
+        165.667007
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/cinematronics.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/cinematronics.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "coleco",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/coleco.svg",
+      "standardSha256": "8b0ab3cf0cb3f29d62b647fda4c8c1da1d09121f5e205934a1f89cdd59eb849d",
+      "catalogName": "coleco",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        371,
+        89
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/coleco.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/coleco.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "comad",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/comad.svg",
+      "standardSha256": "45e2df95b41622809a9c6f914682833ca0cc97fd65295ba5ecf6ad6715eb470d",
+      "catalogName": "comad",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        429.561005,
+        162.072998
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/comad.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/comad.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "commanderx16",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/commanderX16-w.svg",
+      "standardSha256": "c4ab479086800491633eb69525f6cfb6b63d9c13a6095246c01c9cade96c6b85",
+      "catalogName": "Commander X16",
+      "aliasOf": null,
+      "crop": [
+        9.220987332866928,
+        6.494072027036767,
+        191.67500681576638,
+        25.643062754719764
+      ],
+      "intrinsicSize": [
+        724.440916196,
+        96.918655096
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/commanderx16.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/commanderx16.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "darkforces",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/darkforces.png",
+      "standardSha256": "c1116222988b679b913aaff2fbf5b6f1a87e2385099ef8b12ab80d718df1cbbd",
+      "catalogName": "darkforces",
+      "aliasOf": null,
+      "crop": [
+        4,
+        82,
+        797,
+        305
+      ],
+      "intrinsicSize": [
+        793,
+        223
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/darkforces.png",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/darkforces.png"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "dataeast",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/dataeast.svg",
+      "standardSha256": "3fc227c82cd1e6833d4922edd664b45bbec6a3b76c63d8899ede1e5748f8ce3e",
+      "catalogName": "dataeast",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        352.445007,
+        153.001007
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/dataeast.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/dataeast.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "dice",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/dice-w.svg",
+      "standardSha256": "e6ce068fa4e9e445e0755a84747b20e5dcd48a3de0256ed9ca7afea8ce377ca6",
+      "catalogName": "DICE",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        640,
+        213.332993
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/dice.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/dice.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "dxx-rebirth",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/dxx-rebirth.svg",
+      "standardSha256": "53211626b7adc3a57e1c546263a8ababf4049ccccdaa1765ad49e8fe91f714f4",
+      "catalogName": "DXX Rebirth",
+      "aliasOf": null,
+      "crop": [
+        21.158457643460714,
+        38.53272439789525,
+        605.9981224130369,
+        108.81051975226033
+      ],
+      "intrinsicSize": [
+        605.998146716,
+        108.810524116
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/dxx-rebirth.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/dxx-rebirth.svg",
+      "contrastBacking": true
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "dynavision",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/dynavision.svg",
+      "standardSha256": "bf62b0bc52870b6f22b85da1e050f80d10e238e22e5453ac582c864b4e00c584",
+      "catalogName": "dynavision",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        900,
+        87
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/dynavision.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/dynavision.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "dynax",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/dynax.svg",
+      "standardSha256": "6f10b87d89ccab9118255647325179f979295c6ebaecf38851c852368d8180d3",
+      "catalogName": "dynax",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        1120.20398,
+        157.528
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/dynax.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/dynax.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "eagames",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/eagames.svg",
+      "standardSha256": "d4cf220b50bb11b4f80ae4cfc3f7f3998c82fb6df385f87dd52aa6a49cda3579",
+      "catalogName": "eagames",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        1000,
+        1000.00098
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/eagames.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/eagames.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "eighting",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/eighting-w.svg",
+      "standardSha256": "db49d110a99c29f47052024015ded27e7ddd1ba8f2a3250bc3f3483526a678b7",
+      "catalogName": "eighting",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        377.294006,
+        158.766006
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/eighting.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/eighting.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "enterprise",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/enterprise.svg",
+      "standardSha256": "4933dfacd2f4545a31c0b5d870c7f7fcd851bc77135f984cfec00c5b5f59ce5a",
+      "catalogName": "Enterprise",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        1056,
+        326.399994
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/enterprise.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/enterprise.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "etlegacy",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/etlegacy.png",
+      "standardSha256": "a02a62d39adcff3aa4bfad60b70d2c90fcbfed026de461a3712895320d1f5749",
+      "catalogName": "Wolfenstein - Enemy Territory",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": [
+        0,
+        0,
+        511,
+        182
+      ],
+      "intrinsicSize": [
+        511,
+        182
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/etlegacy.png",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/etlegacy.png"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "exidy",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/exidy.svg",
+      "standardSha256": "c98cca467d49609788c9d418ac6aa4d07315ba6c247f0719182d663bea284e38",
+      "catalogName": "exidy",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        238.158997,
+        158.255005
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/exidy.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/exidy.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "exl100",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/exl100.svg",
+      "standardSha256": "2e6632b13265eed08a7c54673ca15c1194dc7cfaf455070cf73d5d4bcb7bc448",
+      "catalogName": "exl100",
+      "aliasOf": null,
+      "crop": [
+        0.0,
+        20.8336117,
+        600.0,
+        247.96641929999998
+      ],
+      "intrinsicSize": [
+        600,
+        247.96641929999998
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/exl100.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/exl100.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "fallout1-ce",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/fallout1-ce.svg",
+      "standardSha256": "f499dfba6024467ae6913ddeec8905f3d6a424514b28dbd2cb266e086c57ba03",
+      "catalogName": "Fallout Community Edition",
+      "aliasOf": null,
+      "crop": [
+        0.0,
+        33.129801199999996,
+        699.055688,
+        314.28019680000006
+      ],
+      "intrinsicSize": [
+        699.055688,
+        314.28019680000006
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/fallout1-ce.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/fallout1-ce.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "fallout2-ce",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/fallout2-ce.svg",
+      "standardSha256": "208c1305e753f18f09242fba8747dc71eb3b08f571b9de7061f98465108a2b72",
+      "catalogName": "Fallout 2 Community Edition",
+      "aliasOf": null,
+      "crop": [
+        0.0,
+        20.699999199999997,
+        700.0,
+        340.59683880000006
+      ],
+      "intrinsicSize": [
+        700,
+        340.59683880000006
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/fallout2-ce.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/fallout2-ce.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "flatpak",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/flatpak-w.svg",
+      "standardSha256": "b79a28538b2926fb5ed7ae6a1b2e058c6fe053cbf999a9b26344c697ac9e753a",
+      "catalogName": "Applications",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        616.104004,
+        155.539993
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/flatpak.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/flatpak.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "fmtownsmarty",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/fmtownsmarty.svg",
+      "standardSha256": "3ae1aa2e0711ad1ebe70ba3991414ed53962ab59db32d1c02aa2d7d708c77379",
+      "catalogName": "fmtownsmarty",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        400,
+        144.348007
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/fmtownsmarty.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/fmtownsmarty.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "freejdme",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/freejdme.svg",
+      "standardSha256": "c521705feed2373fc1933e1fca7a05a3d8d5e3db713b682845f7b23c37ff3f92",
+      "catalogName": "freejdme",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        1337,
+        720
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/freejdme.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/freejdme.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "fury",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/fury.png",
+      "standardSha256": "6360bb995ac3dd4774053e3a8ef2e5820a92e7d5536e56f620562cbd9fc75823",
+      "catalogName": "Ion Fury",
+      "aliasOf": null,
+      "crop": [
+        0,
+        0,
+        500,
+        130
+      ],
+      "intrinsicSize": [
+        500,
+        130
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/fury.png",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/fury.png"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "gaelco",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/gaelco.svg",
+      "standardSha256": "9a4e15d336638049b5596b1727a5c406966bc49373deea4d65fd1b0f522f591d",
+      "catalogName": "Gaelco",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        454.153992,
+        162.684998
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/gaelco.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/gaelco.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "gamegearh",
+      "extension": ".svg",
+      "source": "canvas-es-main/_inc/systems/logos/ggh.svg",
+      "standardSha256": "c03997597eb38765ece9741703cdb64c7925eb0a73a180d0f76078ffaec2b81b",
+      "catalogName": "gamegearh",
+      "aliasOf": "ggh",
+      "approvedOpticalAliasOf": "ggh",
+      "approvedOpticalGroup": "regular",
+      "crop": null,
+      "intrinsicSize": [
+        264,
+        44
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/gamegearh.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/gamegearh.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "gb-msu",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/gb-msu.svg",
+      "standardSha256": "deff8c5de554a01a00e94436b5deda03a65cf14767488c9122e77548f213436c",
+      "catalogName": "gb-msu",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        3747.53003,
+        512.794006
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/gb-msu.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/gb-msu.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "gba2players",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/gba2players.svg",
+      "standardSha256": "59c41f1f420606b4ba1b81b33aa475d68526b0bd72d8577480c0fda73882f5db",
+      "catalogName": "gba2players",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        3839,
+        1503.68347
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/gba2players.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/gba2players.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "gbahack",
+      "extension": ".svg",
+      "source": "canvas-es-main/_inc/systems/logos/gbah.svg",
+      "standardSha256": "726ef4946105e4cf89437112308e15c9d71afcad8838840cc1bfa6cfaee53787",
+      "catalogName": "gbahack",
+      "aliasOf": "gbah",
+      "crop": null,
+      "intrinsicSize": [
+        264,
+        73
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/gbahack.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/gbahack.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "gemrb",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/gemrb.png",
+      "standardSha256": "f7973a9c48a5c12526e576eb72195383e16526441375f2819986204e9a1d88b3",
+      "catalogName": "gemrb",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        911,
+        360
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/gemrb.png",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/gemrb.png"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "gmloader",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/gmloader.svg",
+      "standardSha256": "2831b270bbfd23fb86377f0920bb616afa3ec2061c99df4509bbace5004666a6",
+      "catalogName": "gmloader",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        1133.85828,
+        318.0737
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/gmloader.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/gmloader.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "gog",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/gog-w.svg",
+      "standardSha256": "4f25f0de420a498482412b93dd7c1e5e3ebe6d1c1269ddbd4ff71a971149ad39",
+      "catalogName": "gog",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        75.3860016,
+        91.9850006
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/gog.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/gog.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "gong",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/gong.svg",
+      "standardSha256": "c1106e7ab561ec722b10f40cd41af15dfa137575dfb272cf6c811978ed1fdedc",
+      "catalogName": "Pong",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        700,
+        340
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/gong.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/gong.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "gottlieb",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/gottlieb-w.svg",
+      "standardSha256": "a6feef94119f67c3ff0c6551f97e4eb6febfc96738b8567c9cb2bb644c04b3bb",
+      "catalogName": "gottlieb",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": [
+        0.0,
+        821.000015,
+        6000.0,
+        1356.999985
+      ],
+      "intrinsicSize": [
+        600,
+        135.6999985
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/gottlieb.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/gottlieb.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "hbmame",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/hbmame.svg",
+      "standardSha256": "b315c336eadcbd353bf15aa2206670bd0a5dce8aed7511f97a0b3e54f961a5e0",
+      "catalogName": "hbmame",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        655.601013,
+        158.337997
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/hbmame.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/hbmame.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "hcl",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/hcl.svg",
+      "standardSha256": "01b181867f920c105559e57d0dc7b7e39cd84142a55f3be8e2eeb30f5ae33a91",
+      "catalogName": "Hydra Castle Labyrinth",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        348.041565,
+        219.016068
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/hcl.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/hcl.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "heroic",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/heroic.png",
+      "standardSha256": "d81485864a5da35f68d4283d024ee419ce811a35e0a596857a7612f037248f96",
+      "catalogName": "heroic",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        512,
+        156
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/heroic.png",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/heroic.png"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "hikaru",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/hikaru.svg",
+      "standardSha256": "e282840992b88bfa97238d0b32fa1cf3464d2d5fa608d45e4b69e4f8bb222414",
+      "catalogName": "Hikaru",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        1920,
+        784
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/hikaru.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/hikaru.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "homebrew",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/homebrew.svg",
+      "standardSha256": "72d475e81de3065b7896ccbab8495b7b2d52f5aa0ef1c381ece44a461905f0a8",
+      "catalogName": "homebrew",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        415.799988,
+        191.528
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/homebrew.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/homebrew.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "hurrican",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/hurrican.png",
+      "standardSha256": "8cb358a9b8dc30876df6d6aaf97d525966871ec7604a11260d5f26c077eca1b9",
+      "catalogName": "Hurrican",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": [
+        0,
+        0,
+        566,
+        153
+      ],
+      "intrinsicSize": [
+        566,
+        153
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/hurrican.png",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/hurrican.png"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "ibmpc",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/ibmpc.svg",
+      "standardSha256": "a3c71b5b0345036090912ff9e5f93bd8b99971329ccb254f5fe3f498c62d8b4f",
+      "catalogName": "ibmpc",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        619,
+        274
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/ibmpc.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/ibmpc.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "igs",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/igs.svg",
+      "standardSha256": "4971ad5be2eaceeea09972a11f3d2d8e722aaf1a8275c9b8301fd038bb7664f1",
+      "catalogName": "igs",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        194.714996,
+        164.011993
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/igs.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/igs.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "ikemen",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/ikemen.svg",
+      "standardSha256": "ff403e2c87b4214d79cedafdc64f855d58a794fad75067b9b43a18a3f2d7e000",
+      "catalogName": "IKEMEN",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        560.154724,
+        67.1092987
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/ikemen.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/ikemen.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "incredibletech",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/incredibletech-w.svg",
+      "standardSha256": "2ccd992bad538ca07cbb11ba1cc9a6fb4fbea9e990914eda57204ec697aa050b",
+      "catalogName": "incredibletech",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        459.740997,
+        173.128006
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/incredibletech.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/incredibletech.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "internet",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/internet.svg",
+      "standardSha256": "4d117b9b9c43b8c986c7f866f27f9689178b24b5d9e83c0e7c333cdda7b4665a",
+      "catalogName": "internet",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        1038,
+        333
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/internet.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/internet.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "iortcw",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/iortcw-w.svg",
+      "standardSha256": "f64e5d0e97e9749429ba51d399a84d82238c825cfd47a86968dd320eec968833",
+      "catalogName": "iortcw",
+      "aliasOf": null,
+      "crop": [
+        11.891147919999998,
+        13.072,
+        219.67085508,
+        64.19973678
+      ],
+      "intrinsicSize": [
+        219.67085508,
+        64.19973678
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/iortcw.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/iortcw.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "iqueplayer",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/iqueplayer.svg",
+      "standardSha256": "f18a64cbd58f340ea287a6ff1b8f55de91155bc7a6475db84330efb7fe4e9f3e",
+      "catalogName": "iqueplayer",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        768,
+        337
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/iqueplayer.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/iqueplayer.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "irem",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/irem.svg",
+      "standardSha256": "45c42c3b58ad4d31934e4d0a4e7509aad6b9025ae0d15f3950595a621fcca85b",
+      "catalogName": "irem",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        431.993011,
+        164.848999
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/irem.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/irem.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "jaleco",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/jaleco-w.svg",
+      "standardSha256": "f259b0553fca2d81189d76c83f8484f7f9b627e4dd0f3ced4f34573808936cf0",
+      "catalogName": "jaleco",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        544.737976,
+        166.399994
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/jaleco.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/jaleco.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "jupace",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/jupace.svg",
+      "standardSha256": "3d25647e18e25339fa886343e287b9c1e59e0b6e4b2d3e1eb47c0387acc8afe4",
+      "catalogName": "jupace",
+      "aliasOf": null,
+      "crop": [
+        0.0,
+        44.2,
+        600.0,
+        211.60000000000002
+      ],
+      "intrinsicSize": [
+        600,
+        211.60000000000002
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/jupace.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/jupace.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "kaneko",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/kaneko.svg",
+      "standardSha256": "c275202badc86b4e6957337a8dea94fd6f47723e7de5d1d5c9b8d36e67d855fc",
+      "catalogName": "kaneko",
+      "aliasOf": null,
+      "crop": [
+        56.109367868,
+        24.934368667999998,
+        505.856268964,
+        104.921267164
+      ],
+      "intrinsicSize": [
+        505.856268964,
+        104.921267164
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/kaneko.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/kaneko.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "karaoke",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/karaoke.png",
+      "standardSha256": "27ddcf2733bba0e03280f9b2636e20617eef96a61680516c7f3f8a9082f834af",
+      "catalogName": "karaoke",
+      "aliasOf": null,
+      "crop": [
+        0,
+        6,
+        594,
+        338
+      ],
+      "intrinsicSize": [
+        594,
+        332
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/karaoke.png",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/karaoke.png"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "konami",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/konami.svg",
+      "standardSha256": "cc4808498dc623d51eccb1809d5775319b7cb0df44c0850b7ab65c1b1d03ab84",
+      "catalogName": "konami",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        362.989014,
+        400
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/konami.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/konami.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "konamigq",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/konamigq.svg",
+      "standardSha256": "8680098ed9372b1cf47179b0cfec92764da8a51acff1dcd427dfd80651272931",
+      "catalogName": "Konami GQ",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        322.5,
+        160
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/konamigq.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/konamigq.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "konamigv",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/konamigv.svg",
+      "standardSha256": "256292f420b88ae9b1b094a04ad4bd17ce179902be073de461aebe50f55cf712",
+      "catalogName": "Konami GV",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        308.399994,
+        160
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/konamigv.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/konamigv.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "lightgun",
+      "extension": ".svg",
+      "source": "canvas-es-main/_inc/systems/logos/auto-lightgun.svg",
+      "standardSha256": "cafd2ff1580b544bdbfc17da27ea00038c87c146197ace2bdc2b36c33e1bab06",
+      "catalogName": "lightgun",
+      "aliasOf": "auto-lightgun",
+      "crop": [
+        25.3753361,
+        1.8327096899999997,
+        152.8036589,
+        37.45041101
+      ],
+      "intrinsicSize": [
+        152.8036589,
+        37.45041101
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/lightgun.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/lightgun.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "lindbergh",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/lindbergh-w.svg",
+      "standardSha256": "5c1f9a195c5a19af1795b46bf45d3d1bfb38ccade47449e7c6cd6e7344e5b9ea",
+      "catalogName": "Sega Lindbergh",
+      "aliasOf": null,
+      "crop": [
+        2.444764599999999,
+        43.4099783,
+        1064.9147953999998,
+        153.1500367
+      ],
+      "intrinsicSize": [
+        1064.9147953999998,
+        153.1500367
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/lindbergh.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/lindbergh.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "linux",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/linux.png",
+      "standardSha256": "61b2512ce28337746f109cc370f6ef85a25a31ae1328557d58e35901c04963b9",
+      "catalogName": "linux",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": [
+        16,
+        17,
+        2973,
+        940
+      ],
+      "intrinsicSize": [
+        2957,
+        923
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/linux.png",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/linux.png"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "loopy",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/loopy.svg",
+      "standardSha256": "5f193c439932567356f6506d05aba727fc28e543b79d0c749844d03c0b0410fd",
+      "catalogName": "Casio Loopy",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        3839.96094,
+        831.791992
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/loopy.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/loopy.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "love",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/love.svg",
+      "standardSha256": "ca9bf2a58dd983b8c9ecd7d304fde23090e7018c4310a9ddf81efb86b2b2f594",
+      "catalogName": "love",
+      "aliasOf": null,
+      "crop": [
+        18.547998024189393,
+        137.8390116169401,
+        238.7291151484356,
+        80.81899437211283
+      ],
+      "intrinsicSize": [
+        238.7291108,
+        80.8189929
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/love.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/love.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "makecode",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/makecode.svg",
+      "standardSha256": "da15c1319f0b5a7e42ff5df24879e1145e03583d7ab331d86faaadeb7d59a24b",
+      "catalogName": "makecode",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        800,
+        233
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/makecode.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/makecode.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "mame-libretro",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/mame-libretro.svg",
+      "standardSha256": "32b38c2bd309405974eaacdba9fc935e578b5c2ef5111504dd212a31f476f1b9",
+      "catalogName": "mame-libretro",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        565.195007,
+        186.787003
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/mame-libretro.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/mame-libretro.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "mame-mame4all",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/mame-mame4all.svg",
+      "standardSha256": "97adb1ff57b19ed889bc28b6bfb83a8cc8a116f48247a61196c4887ac8b4744e",
+      "catalogName": "mame-mame4all",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        641.882996,
+        266.225006
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/mame-mame4all.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/mame-mame4all.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "mame4all",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/mame4all.svg",
+      "standardSha256": "b5a36bc4e40612e483f5a4929f1a1217596796603714997c0c676d5f657e5f7c",
+      "catalogName": "mame4all",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        800.103027,
+        161.477005
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/mame4all.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/mame4all.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "megadrive-msu",
+      "extension": ".svg",
+      "source": "canvas-es-main/_inc/systems/logos/msu-md.svg",
+      "standardSha256": "acf2f6f0bf2e2cf357d69515075373e02f31ae3095e14559bd260267974663fb",
+      "catalogName": "MSU-MD",
+      "aliasOf": "msu-md",
+      "approvedOpticalAliasOf": "msu-md",
+      "approvedOpticalGroup": "roomy",
+      "crop": null,
+      "intrinsicSize": [
+        272.670013,
+        135
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/megadrive-msu.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/megadrive-msu.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "megadrivemsu",
+      "extension": ".svg",
+      "source": "canvas-es-main/_inc/systems/logos/msu-md.svg",
+      "standardSha256": "acf2f6f0bf2e2cf357d69515075373e02f31ae3095e14559bd260267974663fb",
+      "catalogName": "megadrivemsu",
+      "aliasOf": "msu-md",
+      "approvedOpticalAliasOf": "msu-md",
+      "approvedOpticalGroup": "roomy",
+      "crop": null,
+      "intrinsicSize": [
+        272.670013,
+        135
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/megadrivemsu.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/megadrivemsu.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "megaplay",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/megaplay.svg",
+      "standardSha256": "16847eb036076071b75f4795445a914bd343d8737c0f18520857da90bfd67778",
+      "catalogName": "megaplay",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        378.390991,
+        169.645004
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/megaplay.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/megaplay.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "megatech",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/megatech.svg",
+      "standardSha256": "3b819369b7da28e4ae9d14e44df090a4ed79a6e6b1028fd1b17cd83fd0b7769e",
+      "catalogName": "megatech",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        600,
+        174
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/megatech.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/megatech.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "midway",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/midway-w.svg",
+      "standardSha256": "d8a25ad79df24c839887cb881de2530198c1c49cb49b6e83ce888ea577c78b63",
+      "catalogName": "midway",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": [
+        6.801832999999999,
+        6.8010986,
+        386.397129,
+        108.4224614
+      ],
+      "intrinsicSize": [
+        386.397129,
+        108.4224614
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/midway.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/midway.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "mikrosha",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/mikrosha.svg",
+      "standardSha256": "211069ab6d9e9b32bd2335ab8e6a5f499a4e61bd257c57dbce1bf67b34c1674a",
+      "catalogName": "mikrosha",
+      "aliasOf": null,
+      "crop": [
+        0.0,
+        81.1974976,
+        600.0,
+        137.6224914
+      ],
+      "intrinsicSize": [
+        600,
+        137.6224914
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/mikrosha.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/mikrosha.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "mitchell",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/mitchell-w.svg",
+      "standardSha256": "6d11f0579def5fbc382a7bc97500cae7f54cea0f84f317b0e8522c95341f7fde",
+      "catalogName": "mitchell",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        334.536011,
+        155.766006
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/mitchell.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/mitchell.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "model1",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/model1.svg",
+      "standardSha256": "aa1785c69d90a5e9099d75e53e618c39ef22e32d182f7c6ec85848f930afa024",
+      "catalogName": "Model 1",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        3840,
+        1508
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/model1.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/model1.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "mrboom",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/mrboom.svg",
+      "standardSha256": "64503d0ea6c738002abb5f1079c38706e28efb1a1367febb4c4839632a4a2432",
+      "catalogName": "MrBoom",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        629.463013,
+        159.914001
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/mrboom.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/mrboom.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "msxlaserdisk",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/msxlaserdisk-w.svg",
+      "standardSha256": "bd61fa62adec32e1f50382b86ed6d1d2f113b9aefc7fed349e4deea2301ba1b6",
+      "catalogName": "msxlaserdisk",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        442.773987,
+        213.768005
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/msxlaserdisk.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/msxlaserdisk.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "namco",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/namco.svg",
+      "standardSha256": "a26d0beaf9a0b993d077960ca2666c4ab2a542e8160433f3aed16dc42b7c690a",
+      "catalogName": "namco",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        800,
+        110
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/namco.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/namco.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "namco11",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/namco11.svg",
+      "standardSha256": "fb4be496bd8e8098088cecd15f01b1032daa1d0c56c766dae42df7cb3636068a",
+      "catalogName": "Namco System 11",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": [
+        5.7215159,
+        41.5022491,
+        922.8385101,
+        79.16063589999999
+      ],
+      "intrinsicSize": [
+        922.8385101,
+        79.16063589999999
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/namco11.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/namco11.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "namco12",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/namco12.svg",
+      "standardSha256": "767ceb52b5cb9db29a617ade113d258bf0c45bebc9040f3889becf5d7d60e843",
+      "catalogName": "Namco System 12",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": [
+        5.616716233881055,
+        41.397448316880286,
+        939.9401014593559,
+        79.3702375209318
+      ],
+      "intrinsicSize": [
+        939.940077716,
+        79.370235516
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/namco12.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/namco12.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "namco22",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/namco22.svg",
+      "standardSha256": "0e91f0139e8e63fcd1d45afcde31057830387641aa7f9bfef7a8e2d0500134dc",
+      "catalogName": "Namco System 22",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        600.031982,
+        197.822998
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/namco22.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/namco22.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "namco3xx",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/namco3xx.png",
+      "standardSha256": "ab67398eef926e6d56483a6fa761909d1c8720c0b9f48049fe5d1e47416c11b5",
+      "catalogName": "Namco 3xx",
+      "aliasOf": null,
+      "crop": [
+        13,
+        8,
+        965,
+        248
+      ],
+      "intrinsicSize": [
+        952,
+        240
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/namco3xx.png",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/namco3xx.png"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "neocdz",
+      "extension": ".svg",
+      "source": "canvas-es-main/_inc/systems/logos/neogeocd.svg",
+      "standardSha256": "ebb58f7511b158ca7cac0cce4ac40ef2b665b68080ec7e202080136c795478a1",
+      "catalogName": "neocdz",
+      "aliasOf": "neogeocd",
+      "crop": null,
+      "intrinsicSize": [
+        3839,
+        1376.30005
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/neocdz.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/neocdz.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "neogeo64",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/neogeo64.svg",
+      "standardSha256": "5b13ff28ae1e736803a9358ebd7fa6a1d2c15cdb3d2fbf0b9f9e00a9bc4b14a0",
+      "catalogName": "neogeo64",
+      "aliasOf": null,
+      "crop": [
+        -2.499999982319423e-05,
+        42.674511200000005,
+        2277.80005,
+        504.9479742
+      ],
+      "intrinsicSize": [
+        2277.80005,
+        504.9479742
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/neogeo64.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/neogeo64.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "neogeomvs",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/neogeomvs.svg",
+      "standardSha256": "f730cc817dad62b0b8665d28d4745f6ef247c6d2f3afd12b23abf5deced287f9",
+      "catalogName": "neogeomvs",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        400,
+        150
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/neogeomvs.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/neogeomvs.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "nesj",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/nesj.svg",
+      "standardSha256": "cede3d66979a0da7ca3a8e1ba2046ba6fd98f23cfe22f87ed4549deb51085007",
+      "catalogName": "nesj",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        984,
+        177
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/nesj.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/nesj.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "nichibutsu",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/nichibutsu-w.svg",
+      "standardSha256": "95d2ff0dd308eef47ce3ef7f444f5745f023bdf230d1086e69c084aebe6ef528",
+      "catalogName": "nichibutsu",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        793.700806,
+        188.976379
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/nichibutsu.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/nichibutsu.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "nintendo",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/nintendo.svg",
+      "standardSha256": "0afb53e24e3714449d35358a9c1d77369efdbe26997f80aa02f7ba5805f5f044",
+      "catalogName": "nintendo",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        1000,
+        246.341995
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/nintendo.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/nintendo.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "nmk",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/nmk.svg",
+      "standardSha256": "2e7fbf28531aa7a1353eff9ec5a380c130b0385cbf4dbbad70bed95a38ce6d9f",
+      "catalogName": "nmk",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        431.295013,
+        156.875
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/nmk.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/nmk.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "nreader",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/nreader.svg",
+      "standardSha256": "ebeda297fbb49599719be2bd868a22343d0d176c62f4c94c9b0f4d40af7b5e91",
+      "catalogName": "nreader",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        3839.01074,
+        1125.86853
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/nreader.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/nreader.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "o2em",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/o2em.svg",
+      "standardSha256": "4c7e2eaab555421ac7e5c3a224dcc983c1425746a6025798b73d61206f7ceed4",
+      "catalogName": "o2em",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        553,
+        235
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/o2em.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/o2em.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "odcommander",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/odcommander-w.svg",
+      "standardSha256": "b034af762ff2bd76bc67e39c791f2f3c485c172c309793f5c693a1711ce4d509",
+      "catalogName": "OD-Commander",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        1409.823,
+        133.091995
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/odcommander.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/odcommander.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "opengoal",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/opengoal.png",
+      "standardSha256": "b65162fe10ddce2108258ef4cd02f1080623e61f4d1f1a1354fb6e2b02b6db28",
+      "catalogName": "OpenGOAL",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        1450,
+        291
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/opengoal.png",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/opengoal.png"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "openjazz",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/openjazz.svg",
+      "standardSha256": "38cb59c372f3477c9fa23379b67827e5f883cf9d6245d06a7882a11cdb494358",
+      "catalogName": "Jazz Jackrabbit",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        320.105988,
+        148.744995
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/openjazz.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/openjazz.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "openlara",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/openlara.svg",
+      "standardSha256": "748bbdbd98f584b7379b5a3985cd290716be839f10683dd12f522b3758107866",
+      "catalogName": "openlara",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        1077,
+        206
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/openlara.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/openlara.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "p2000t",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/p2000t.svg",
+      "standardSha256": "3f4c9829127d5c125b0c23da83ad1d3ec279e65b52eb8e1a60eba37405e4e1a3",
+      "catalogName": "p2000t",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        624,
+        358
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/p2000t.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/p2000t.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "pc60",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/pc60-w.svg",
+      "standardSha256": "00cfbb8d6820f435ce87c8f0f4af8c6cfb33ab08db475e6aa7cfe1874c0ec92c",
+      "catalogName": "PC-6000",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        2557.69409,
+        945.101013
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/pc60.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/pc60.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "pcw",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/pcw-w.svg",
+      "standardSha256": "4b3aaca8625f8b7a5c05903edcbe39952eb34069883b7d4a0b079a25c8199bbe",
+      "catalogName": "Amstrad PCW",
+      "aliasOf": null,
+      "crop": [
+        -1.0000130061495085,
+        3.2281599582632716,
+        37.98186278772971,
+        11.832840041736729
+      ],
+      "intrinsicSize": [
+        379.783304064,
+        118.317395664
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/pcw.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/pcw.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "pdark",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/pdark.png",
+      "standardSha256": "8ada1d6ed14418b20aa649650ff992684ab9ebc310d55aaf4ac7e6117392e0e3",
+      "catalogName": "pdark",
+      "aliasOf": null,
+      "crop": [
+        6,
+        36,
+        1862,
+        590
+      ],
+      "intrinsicSize": [
+        1856,
+        554
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/pdark.png",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/pdark.png"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "pecom64",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/pecom64.svg",
+      "standardSha256": "8e5b0bfbfcbfca6b9a6406122d1a065046fb8013b683e1602222bd25d94f0753",
+      "catalogName": "pecom64",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": [
+        36.1999962,
+        58.2400009,
+        521.1000647999999,
+        172.5300001
+      ],
+      "intrinsicSize": [
+        521.1000647999999,
+        172.5300001
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/pecom64.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/pecom64.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "pegasus",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/pegasus.png",
+      "standardSha256": "80e86952c489a69612e3a6f546646c03780f4453a8f42923d828b1a14adef6a0",
+      "catalogName": "pegasus",
+      "aliasOf": null,
+      "crop": [
+        29,
+        32,
+        571,
+        267
+      ],
+      "intrinsicSize": [
+        542,
+        235
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/pegasus.png",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/pegasus.png"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "pinballfx",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/pinballfx.png",
+      "standardSha256": "ce7bc369a1b4bce778b1e763e35fe2a6638c36e1648054a0adaf4b9ec303fddb",
+      "catalogName": "pinballfx",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        900,
+        499
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/pinballfx.png",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/pinballfx.png"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "pinballfx2",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/pinballfx2.png",
+      "standardSha256": "14aae1c8f0b25d13a1a10d9207c411054eda162e0d64eab67ff9ec29924b4e5c",
+      "catalogName": "pinballfx2",
+      "aliasOf": null,
+      "crop": [
+        0,
+        18,
+        550,
+        152
+      ],
+      "intrinsicSize": [
+        550,
+        134
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/pinballfx2.png",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/pinballfx2.png"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "pinballfx3",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/pinballfx3.svg",
+      "standardSha256": "991921817ebab9562d4892db3149c3423658e2992e635e750395b5ae829eaf00",
+      "catalogName": "pinballfx3",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        2194.7749,
+        456.408997
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/pinballfx3.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/pinballfx3.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "pinballm",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/pinballm.png",
+      "standardSha256": "3f69f7533653c0f59e39a9fcf5020d31688e9da3474ce3bc1f69dd688fb8a714",
+      "catalogName": "pinballm",
+      "aliasOf": null,
+      "crop": [
+        170,
+        164,
+        1993,
+        915
+      ],
+      "intrinsicSize": [
+        1823,
+        751
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/pinballm.png",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/pinballm.png"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "playchoice",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/playchoice.svg",
+      "standardSha256": "3182af077a1f4322de0ef497d72c5640d773b527480072fb6192d80e3624b37f",
+      "catalogName": "playchoice",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        857.508972,
+        164.813004
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/playchoice.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/playchoice.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "pocketstation",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/pocketstation.svg",
+      "standardSha256": "2284510d08da2be27abcd027bf94a0a7b94c66ca556b166d2df63ccb88d6c64e",
+      "catalogName": "pocketstation",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        3840,
+        478.666656
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/pocketstation.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/pocketstation.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "powerbomberman",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/powerbomberman.png",
+      "standardSha256": "c6d4c4b20490ea6fc47a3dbe02b786118bd6e86135914db45eaf2b5ade2b422e",
+      "catalogName": "powerbomberman",
+      "aliasOf": null,
+      "crop": [
+        2,
+        15,
+        279,
+        153
+      ],
+      "intrinsicSize": [
+        277,
+        138
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/powerbomberman.png",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/powerbomberman.png"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "projectarcade",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/projectarcade.png",
+      "standardSha256": "788b73c20823291efb0c33cdf244368b26e486b83495161d6b6ca9cab9052532",
+      "catalogName": "projectarcade",
+      "aliasOf": null,
+      "crop": [
+        23,
+        56,
+        477,
+        144
+      ],
+      "intrinsicSize": [
+        454,
+        88
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/projectarcade.png",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/projectarcade.png"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "ps4pro",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/ps4pro.svg",
+      "standardSha256": "3488723e127deade0c8af3f2cc855aca8d7f3dc681ea0d13b65c8a686ff5ab90",
+      "catalogName": "ps4pro",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        3838.99902,
+        652.099976
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/ps4pro.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/ps4pro.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "psikyo",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/psikyo-w.svg",
+      "standardSha256": "719013d94254604899ad31e6c863d45a3469d8ba4a58d68a71f2afae6be33de1",
+      "catalogName": "psikyo",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        1000,
+        501
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/psikyo.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/psikyo.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "quake3",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/quake3.svg",
+      "standardSha256": "59b6f6b1fcadd6d963c9f73306b0d1cf4fe7efc2975cd3eaba4a6111ef539d75",
+      "catalogName": "Quake III",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        1063,
+        231
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/quake3.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/quake3.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "rawthrills",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/rawthrills.png",
+      "standardSha256": "5ace2a8160474be85cad36829e1d4545c437c5ab1d0ad6a756ff5384822c9101",
+      "catalogName": "Raw Thrills",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        600,
+        569
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/rawthrills.png",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/rawthrills.png"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "raze",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/raze.svg",
+      "standardSha256": "75ae87457c7a24059d59d4d7b8849d4104220994ba8fa85af4ebdf3b8eb8395e",
+      "catalogName": "Raze",
+      "aliasOf": null,
+      "crop": [
+        46.25823466118813,
+        -1.8356029728076525e-06,
+        320.4002293862294,
+        81.01000367120595
+      ],
+      "intrinsicSize": [
+        320.400223172,
+        81.0100021
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/raze.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/raze.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "recordings",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/recordings-w.svg",
+      "standardSha256": "002c17bdc8dc97e00001ef4142dc5a93b73985a698c11dce0901029340a0de2d",
+      "catalogName": "Recordings",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        315.062012,
+        162.906006
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/recordings.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/recordings.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "reminiscence",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/reminiscence.svg",
+      "standardSha256": "095cf392b9767e08ec9ebb72c39cf9fa59c8c2d625d3e14053185f3b6901adee",
+      "catalogName": "REminiscence",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        925,
+        151
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/reminiscence.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/reminiscence.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "residualvm",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/residualvm.svg",
+      "standardSha256": "64a9b8613790afbb5140d085bd991ecc89396004487b7a50f74dbef0c1cb5666",
+      "catalogName": "residualvm",
+      "aliasOf": null,
+      "crop": [
+        53.599921134648085,
+        0.6156535637319784,
+        481.3498244891609,
+        114.52934643626801
+      ],
+      "intrinsicSize": [
+        481.349812056,
+        114.529343478
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/residualvm.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/residualvm.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "retrobat_old",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/retrobat_old.svg",
+      "standardSha256": "dc630b8f0b4cc5464984cceb9b2c818de96e206c8519079bb2cf3ee7d484ef89",
+      "catalogName": "retrobat_old",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        731.291626,
+        239.99527
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/retrobat_old.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/retrobat_old.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "sammy",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/sammy-w.svg",
+      "standardSha256": "5f78af8e49ace3faea90346b04e070167dbbae4d96b765b8a360733ea63ee4b3",
+      "catalogName": "sammy",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        568.398987,
+        175.932999
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/sammy.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/sammy.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "sc-3000",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/sc-3000.svg",
+      "standardSha256": "448dfee0438da087b6b9bb24aa2b9bc34b61fee48de9e99e28d8f91087313857",
+      "catalogName": "SC-3000",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        3839.10693,
+        1022.89801
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/sc-3000.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/sc-3000.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "sc3000",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/sc3000.svg",
+      "standardSha256": "448dfee0438da087b6b9bb24aa2b9bc34b61fee48de9e99e28d8f91087313857",
+      "catalogName": "sc3000",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        3839.10693,
+        1022.89801
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/sc3000.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/sc3000.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "sdlpop",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/sdlpop.svg",
+      "standardSha256": "6f4e98ccb303b88698287f38de97c960988324a348f8bf07c1330645c787818e",
+      "catalogName": "SdlPop",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        522.698975,
+        129.270996
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/sdlpop.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/sdlpop.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "sega",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/sega.svg",
+      "standardSha256": "06e5881d1ec526782ef5a077e657330fad7c51aec84eb00244a21d4f7eea9d80",
+      "catalogName": "sega",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        500,
+        165.942001
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/sega.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/sega.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "segaclassics",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/segaclassics.svg",
+      "standardSha256": "a61dfb0084429a8666a7898748d1bb5eaa4b17fa0b6914f5d515da2ceafc37cb",
+      "catalogName": "segaclassics",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        600,
+        300
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/segaclassics.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/segaclassics.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "segasystem32",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/segasystem32.svg",
+      "standardSha256": "b6f766cc00a8dc2845af8eb85617c26aec0557baa4292501fe383a3b7a120eaf",
+      "catalogName": "segasystem32",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        833,
+        436
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/segasystem32.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/segasystem32.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "seibu",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/seibu.svg",
+      "standardSha256": "a91650fa82c434e6ee6e88eba66d7c6f919a21523aef54d36819cde7067649a7",
+      "catalogName": "seibu",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        287.299011,
+        164.585007
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/seibu.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/seibu.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "seibukaihatsu",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/seibukaihatsu.svg",
+      "standardSha256": "a91650fa82c434e6ee6e88eba66d7c6f919a21523aef54d36819cde7067649a7",
+      "catalogName": "seibukaihatsu",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        287.299011,
+        164.585007
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/seibukaihatsu.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/seibukaihatsu.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "semicom",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/semicom-w.svg",
+      "standardSha256": "c706da9764acae5eaeb6e698b63f830bed8664347d2d2701eb38938d76348297",
+      "catalogName": "semicom",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": [
+        0.0,
+        57.345000500000005,
+        600.0,
+        186.1000035
+      ],
+      "intrinsicSize": [
+        600,
+        186.1000035
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/semicom.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/semicom.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "seta",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/seta.svg",
+      "standardSha256": "b33979787a66dc84c895f8508383a479620c95989682f4269f44c3c7c9a3d7fc",
+      "catalogName": "seta",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        500,
+        186
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/seta.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/seta.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "setup",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/setup.svg",
+      "standardSha256": "1f66a922e08793fcbe5b33764ae13bd090c6c396bea8db9f52fa58adbc26e6b0",
+      "catalogName": "setup",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        936,
+        371
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/setup.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/setup.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "singe",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/singe.svg",
+      "standardSha256": "7ab71792d633f6602f6d97713401bf5447673f02e32ac00db0159931e4d645a6",
+      "catalogName": "Singe",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        1412.28601,
+        545.138977
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/singe.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/singe.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "snes-msu",
+      "extension": ".svg",
+      "source": "canvas-es-main/_inc/systems/logos/snes-msu1.svg",
+      "standardSha256": "5c5fd9134ba4d36f30875ce73f0e46eeb5ce4e9891868f908f1909c1366fc5cf",
+      "catalogName": "snes-msu",
+      "aliasOf": "snes-msu1",
+      "approvedOpticalAliasOf": "snes-msu1",
+      "approvedOpticalGroup": "roomy",
+      "crop": null,
+      "intrinsicSize": [
+        264,
+        95
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/snes-msu.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/snes-msu.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "snk",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/snk.svg",
+      "standardSha256": "ed7974d872f2108ba94a4dc793f7da1eb825efd614ce81b28bcc4fc60a900bc8",
+      "catalogName": "snk",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        1000.41998,
+        229.182007
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/snk.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/snk.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "soh",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/soh-w.png",
+      "standardSha256": "94c0a2d208df60519c3a3cd9d26f99f07059b290fcca4a83521dac1ceddb9da2",
+      "catalogName": "soh",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        512,
+        179
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/soh.png",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/soh.png"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "sonic-mania",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/sonic-mania.svg",
+      "standardSha256": "e100b4a7e91dad5f20b609423ad45b37842f3dc1a2b22ead6d8ef4ffc0f1bf0f",
+      "catalogName": "Sonic Mania",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        360,
+        216
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/sonic-mania.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/sonic-mania.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "sonic3-air",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/sonic3-air.png",
+      "standardSha256": "bed47f3a1da675c44403b278573be9d11366586ff545d469dd723f1e8aa2367a",
+      "catalogName": "Sonic 3 A.I.R.",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        465,
+        204
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/sonic3-air.png",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/sonic3-air.png"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "spinner",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/spinner.png",
+      "standardSha256": "38b014b526c8fec5817a0d9cf2fb55ebcb20c96e05a0991393927518a7685180",
+      "catalogName": "spinner",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        1047,
+        300
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/spinner.png",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/spinner.png"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "starship",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/starship.png",
+      "standardSha256": "23a7c15ff7c464dab6dd48fe9a7517a8bc4769b3e01a556c6199ef248120d982",
+      "catalogName": "starship",
+      "aliasOf": null,
+      "crop": [
+        62,
+        18,
+        3560,
+        1158
+      ],
+      "intrinsicSize": [
+        3498,
+        1140
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/starship.png",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/starship.png"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "stratagus",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/stratagus.svg",
+      "standardSha256": "64027a39dc65e34c33fb48b3fb9f1b05cba4239e7546e66f63178baf54b4dbcb",
+      "catalogName": "stratagus",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        566.93103,
+        154.093002
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/stratagus.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/stratagus.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "svc",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/svc.svg",
+      "standardSha256": "4c540f941c22ba29150f3af6b4a084e3f4db3a4ed1581087fbad1f5d0bdb820c",
+      "catalogName": "svc",
+      "aliasOf": null,
+      "crop": [
+        51.2794502,
+        0.0,
+        296.14140580000003,
+        175.0
+      ],
+      "intrinsicSize": [
+        296.14140580000003,
+        175
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/svc.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/svc.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "switch2",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/switch2.svg",
+      "standardSha256": "b50cf293623c1f180ca082becd607d70545e433d3c90826ba627415ceed605a0",
+      "catalogName": "switch2",
+      "aliasOf": null,
+      "crop": [
+        55.5850112,
+        50.263974700000006,
+        400.6532008,
+        356.3876253
+      ],
+      "intrinsicSize": [
+        400.6532008,
+        356.3876253
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/switch2.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/switch2.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "taito",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/taito.svg",
+      "standardSha256": "30b59e3913710addea1ab454ca725e326d669aca74164567b446a190ded5852e",
+      "catalogName": "taito",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        554.562988,
+        183.358994
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/taito.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/taito.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "taitofx1",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/taitofx1.svg",
+      "standardSha256": "ddf7c3583545af1d8e97081ef354553eae0670bff63c645c7c446485c1037923",
+      "catalogName": "Taito FX-1",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": [
+        2.988787807999973,
+        19.988799808,
+        607.932312384,
+        120.02227838399999
+      ],
+      "intrinsicSize": [
+        607.932312384,
+        120.02227838399999
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/taitofx1.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/taitofx1.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "taitognet",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/taitognet.svg",
+      "standardSha256": "f2f46404e3813ad89a7bcef5e3451eb5645fe17742eefce752e44524d2b80d13",
+      "catalogName": "Taito G-Net",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": [
+        1.985600127693537,
+        18.985599122106933,
+        745.8844027135771,
+        122.02867975578417
+      ],
+      "intrinsicSize": [
+        745.884390808,
+        122.02867780799998
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/taitognet.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/taitognet.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "taitox",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/taitox.svg",
+      "standardSha256": "8082bb22118a5b04ed01b9c7245304cff5648092668ff77e843e33add0d7d38e",
+      "catalogName": "taitox",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        710.481995,
+        162.404007
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/taitox.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/taitox.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "tandy1k",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/tandy1k.svg",
+      "standardSha256": "9427b0b63116baf8457aa4609e85c4945929c70fe01d3a185cf2c68df32ac0dd",
+      "catalogName": "tandy1k",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        1998.03406,
+        154.343002
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/tandy1k.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/tandy1k.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "technos",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/technos-w.svg",
+      "standardSha256": "db7fac89cf0fdc08d70626c78ad93141e5d51cdadc74ef6ec37d1aed6fd39a35",
+      "catalogName": "technos",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        496.26001,
+        191.371994
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/technos.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/technos.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "tecmo",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/tecmo.svg",
+      "standardSha256": "c40acd9e34f75e7b00cf49004d3ca25701e78f5ebd4a1faa3fe2cef16bf834f4",
+      "catalogName": "tecmo",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        1000.948,
+        193.589996
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/tecmo.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/tecmo.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "tecmotps",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/tecmotps.svg",
+      "standardSha256": "1e971ab1678f62f9faabddddb6d8cd19d999ee3f6378ffcce1ffc46ed2256a88",
+      "catalogName": "Tecmo TPS",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": [
+        2.456993614200016,
+        29.457288554199998,
+        683.7430434818,
+        101.0847510916
+      ],
+      "intrinsicSize": [
+        683.7430434818,
+        101.0847510916
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/tecmotps.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/tecmotps.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "teknoparrot",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/teknoparrot.svg",
+      "standardSha256": "3c165e099abb4f6ca22b761e05d2d9bef6b5b0457552d347fb2bdc26f26d748b",
+      "catalogName": "teknoparrot",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        393.216003,
+        165.755997
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/teknoparrot.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/teknoparrot.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "theforceengine",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/theforceengine.png",
+      "standardSha256": "56c22e8ef183e0c11a4e51e0b7893228c08f2463f6ac0fc2e5d419d4b6dd4ed0",
+      "catalogName": "The Force Engine",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        849,
+        141
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/theforceengine.png",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/theforceengine.png"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "toaplan",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/toaplan.svg",
+      "standardSha256": "3a4ab866d60e07f6b79852b4b4a68707b62e0a0967cec1670a76f916afeeae7d",
+      "catalogName": "toaplan",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        737.52301,
+        170.539993
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/toaplan.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/toaplan.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "trackball",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/trackball.png",
+      "standardSha256": "ae3ce04a7049f0180aa45f3f95ba445722e55246e484eea8ffa1921c293b5e96",
+      "catalogName": "trackball",
+      "aliasOf": null,
+      "crop": [
+        0,
+        0,
+        1350,
+        299
+      ],
+      "intrinsicSize": [
+        1350,
+        299
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/trackball.png",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/trackball.png"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "turrican",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/turrican.svg",
+      "standardSha256": "1f9782e39342dbdc50a5ad1af76acd0c7f8a1372e55ed97e8bc1797e2635b869",
+      "catalogName": "turrican",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        1602,
+        369
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/turrican.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/turrican.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "tvgame",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/tvgame.svg",
+      "standardSha256": "dffa69c6cc623dbb7cd25b0ffb706fba0ef6a209c71f56c01f684ca079746754",
+      "catalogName": "tvgame",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        3839,
+        818
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/tvgame.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/tvgame.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "typex",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/typex.svg",
+      "standardSha256": "de836e8c31e1651d6f2623130df2e0ae641780312cf160d71aa5034fddf70456",
+      "catalogName": "typex",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        918.666992,
+        192
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/typex.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/typex.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "typex2",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/typex2.svg",
+      "standardSha256": "3166979fa28c352f2040f060b5de5443eaf84dc8b56b957105516b5b92d151c4",
+      "catalogName": "typex2",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        918.666992,
+        192
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/typex2.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/typex2.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "universal",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/universal.svg",
+      "standardSha256": "32090801eb6e24c6d6e544edc3a6e3904f9e7b5f6e9f566691d9044f44ff09ce",
+      "catalogName": "universal",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        595.854004,
+        147.865997
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/universal.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/universal.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "vemulator",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/vemulator.svg",
+      "standardSha256": "d6309366ef2b198ec77e422d2db975bf375b59a899be2b99a52ede2d970afa63",
+      "catalogName": "Dreamcast VMU",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        417.868011,
+        97.9670029
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/vemulator.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/vemulator.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "vg5k",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/vg5k-w.svg",
+      "standardSha256": "8805cedf9660435915c81d85356de931117eea639158b44097e03e335fde4ea9",
+      "catalogName": "vg5k",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        578.104004,
+        161.018997
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/vg5k.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/vg5k.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "vircon32",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/vircon32-w.svg",
+      "standardSha256": "18b46cb2193444a23ffb55852892da9d4721ade9180b7d25853cd933def852fc",
+      "catalogName": "vircon32",
+      "aliasOf": null,
+      "crop": [
+        8.442339067999999,
+        9.701662268,
+        300.842372964,
+        80.455134964
+      ],
+      "intrinsicSize": [
+        300.842372964,
+        80.455134964
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/vircon32.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/vircon32.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "visco",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/visco.svg",
+      "standardSha256": "9b9f3db5673018e537023e14003d1fdd21768db7e9f02f0f5e41350b5b88de03",
+      "catalogName": "visco",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        664.882996,
+        161.503998
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/visco.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/visco.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "vitaquake2",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/vitaquake2.svg",
+      "standardSha256": "6b146a0d701a5d6b95b2932a67c32c92944f3cdbed4b88ed1335fc0d851a2305",
+      "catalogName": "vitaquake2",
+      "aliasOf": null,
+      "contrastBacking": true,
+      "crop": null,
+      "intrinsicSize": [
+        1457.80005,
+        452.57901
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/vitaquake2.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/vitaquake2.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "vsc",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/vsc.svg",
+      "standardSha256": "d8f2cb407f97631cfc7907ea405a84877ad9b2f9f551b37f46e086bd86693e4a",
+      "catalogName": "vsc",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        850.442017,
+        170.485992
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/vsc.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/vsc.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "windows_installers",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/windows_installers.svg",
+      "standardSha256": "fb37ddd4c36dca120ed5fc6b5b9364f8f4f41e683505a25517ee12d3865ebd96",
+      "catalogName": "Install a new Windows game",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        1703,
+        360
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/windows_installers.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/windows_installers.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "xash3d_fwgs",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/xash3d_fwgs.svg",
+      "standardSha256": "a8294b61a660a314a2390d606e45b04233f650d0a2cfc2670b3158da7b1fe890",
+      "catalogName": "xash3d_fwgs",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        800.046021,
+        176.475998
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/xash3d_fwgs.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/xash3d_fwgs.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "xrick",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/xrick.svg",
+      "standardSha256": "88e267e9891cddb1bb39a0c7aaa164806a514c5eb8b04dba75fcea8d6d8f6042",
+      "catalogName": "xrick",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        1384.02502,
+        146.309006
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/xrick.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/xrick.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "zaccariapinball",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/zaccariapinball.svg",
+      "standardSha256": "955d7c495f2e06ed045141b871b8ee849d96fa1bde593d5b58c401cc6b589b3a",
+      "catalogName": "zaccariapinball",
+      "aliasOf": null,
+      "crop": null,
+      "intrinsicSize": [
+        640,
+        360
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/zaccariapinball.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/zaccariapinball.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "zinc",
+      "extension": ".png",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/zinc.png",
+      "standardSha256": "338637090696bba17b57d82ce3c6c7f99e9489a8577bb294fddc4a05cab9bc67",
+      "catalogName": "zinc",
+      "aliasOf": null,
+      "crop": [
+        14,
+        0,
+        742,
+        285
+      ],
+      "intrinsicSize": [
+        728,
+        285
+      ],
+      "gridLayout": "roomy",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/zinc.png",
+      "installedOptical": "canvas-es-main/240p-logos/stock/roomy/zinc.png"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "zn1",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/zn1.svg",
+      "standardSha256": "91ac01789be6d2947e792c589b5c5fdc04e421a6495f6dc8562fe8a84570b900",
+      "catalogName": "Sony ZN-1",
+      "aliasOf": null,
+      "crop": [
+        8.72560050159043,
+        39.52559764235218,
+        486.94881708136705,
+        80.94880521529564
+      ],
+      "intrinsicSize": [
+        486.94880560800004,
+        80.94880330800001
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/zn1.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/zn1.svg"
+    },
+    {
+      "theme": "canvas-es-main",
+      "id": "zn2",
+      "extension": ".svg",
+      "source": "es-theme-carbon-master.zip:es-theme-carbon-master/art/logos/zn2.svg",
+      "standardSha256": "ff84046416873f51f673d55ace8fb86b455fab2edb8758c23662504f856e6144",
+      "catalogName": "Sony ZN-2",
+      "aliasOf": null,
+      "crop": [
+        8.59760049240435,
+        39.39759766847509,
+        507.80482320833863,
+        81.20480516304981
+      ],
+      "intrinsicSize": [
+        507.804811608,
+        81.20480330800001
+      ],
+      "gridLayout": "regular",
+      "installedStandard": "canvas-es-main/_inc/systems/logos/zn2.svg",
+      "installedOptical": "canvas-es-main/240p-logos/stock/regular/zn2.svg"
+    }
+  ],
+  "secondaryImages": [
+    {
+      "id": "3dsen",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/3dsen.jpg",
+      "destination": "_inc/systems/carousel-icons-art/3dsen.webp"
+    },
+    {
+      "id": "64dd",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/64dd.jpg",
+      "destination": "_inc/systems/carousel-icons-art/64dd.webp"
+    },
+    {
+      "id": "64dd",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/64dd.png",
+      "destination": "_inc/systems/carousel-icons-icons/64dd.webp"
+    },
+    {
+      "id": "aarch",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/aarch.png",
+      "destination": "_inc/systems/carousel-icons-art/aarch.webp"
+    },
+    {
+      "id": "aarch",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/aarch.png",
+      "destination": "_inc/systems/carousel-icons-icons/aarch.webp"
+    },
+    {
+      "id": "abuse",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/abuse.jpg",
+      "destination": "_inc/systems/carousel-icons-art/abuse.webp"
+    },
+    {
+      "id": "abuse",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/abuse.png",
+      "destination": "_inc/systems/carousel-icons-icons/abuse.webp"
+    },
+    {
+      "id": "alphadenshi",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/alphadenshi.png",
+      "destination": "_inc/systems/carousel-icons-art/alphadenshi.webp"
+    },
+    {
+      "id": "alphadenshi",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/alphadenshi.png",
+      "destination": "_inc/systems/carousel-icons-icons/alphadenshi.webp"
+    },
+    {
+      "id": "amazon",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/amazon.jpg",
+      "destination": "_inc/systems/carousel-icons-art/amazon.webp"
+    },
+    {
+      "id": "apogee",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/apogee.png",
+      "destination": "_inc/systems/carousel-icons-art/apogee.webp"
+    },
+    {
+      "id": "apogee",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/apogee.png",
+      "destination": "_inc/systems/carousel-icons-icons/apogee.webp"
+    },
+    {
+      "id": "aquarius",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/aquarius.jpg",
+      "destination": "_inc/systems/carousel-icons-icons/aquarius.webp"
+    },
+    {
+      "id": "atari",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/atari.png",
+      "destination": "_inc/systems/carousel-icons-art/atari.webp"
+    },
+    {
+      "id": "atari8bit",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/atari8bit.jpg",
+      "destination": "_inc/systems/carousel-icons-art/atari8bit.webp"
+    },
+    {
+      "id": "atari8bit",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/atari8bit.png",
+      "destination": "_inc/systems/carousel-icons-icons/atari8bit.webp"
+    },
+    {
+      "id": "atlus",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/atlus.png",
+      "destination": "_inc/systems/carousel-icons-art/atlus.webp"
+    },
+    {
+      "id": "auto-fight",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/controllers/auto-fight.svg",
+      "destination": "_inc/systems/carousel-icons-art/auto-fight.webp"
+    },
+    {
+      "id": "auto-fight",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/controllers/auto-fight.svg",
+      "destination": "_inc/systems/carousel-icons-icons/auto-fight.webp"
+    },
+    {
+      "id": "auto-racedriving",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/controllers/auto-racedriving.svg",
+      "destination": "_inc/systems/carousel-icons-art/auto-racedriving.webp"
+    },
+    {
+      "id": "banpresto",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/banpresto.png",
+      "destination": "_inc/systems/carousel-icons-art/banpresto.webp"
+    },
+    {
+      "id": "banpresto",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/banpresto.png",
+      "destination": "_inc/systems/carousel-icons-icons/banpresto.webp"
+    },
+    {
+      "id": "bennugd",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/bennugd.jpg",
+      "destination": "_inc/systems/carousel-icons-art/bennugd.webp"
+    },
+    {
+      "id": "bstone",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/bstone.jpg",
+      "destination": "_inc/systems/carousel-icons-art/bstone.webp"
+    },
+    {
+      "id": "c16",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/c16.jpg",
+      "destination": "_inc/systems/carousel-icons-art/c16.webp"
+    },
+    {
+      "id": "c16",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/c16.png",
+      "destination": "_inc/systems/carousel-icons-icons/c16.webp"
+    },
+    {
+      "id": "cannonball",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/cannonball.jpg",
+      "destination": "_inc/systems/carousel-icons-art/cannonball.webp"
+    },
+    {
+      "id": "capcom",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/capcom.jpg",
+      "destination": "_inc/systems/carousel-icons-art/capcom.webp"
+    },
+    {
+      "id": "capcom",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/capcom.png",
+      "destination": "_inc/systems/carousel-icons-icons/capcom.webp"
+    },
+    {
+      "id": "cave",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/cave.jpg",
+      "destination": "_inc/systems/carousel-icons-art/cave.webp"
+    },
+    {
+      "id": "cave",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/cave.png",
+      "destination": "_inc/systems/carousel-icons-icons/cave.webp"
+    },
+    {
+      "id": "cdogs",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/cdogs.jpg",
+      "destination": "_inc/systems/carousel-icons-art/cdogs.webp"
+    },
+    {
+      "id": "cdogs",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/cdogs.png",
+      "destination": "_inc/systems/carousel-icons-icons/cdogs.webp"
+    },
+    {
+      "id": "centurye",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/centurye.png",
+      "destination": "_inc/systems/carousel-icons-art/centurye.webp"
+    },
+    {
+      "id": "centurye",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/centurye.png",
+      "destination": "_inc/systems/carousel-icons-icons/centurye.webp"
+    },
+    {
+      "id": "cgenie",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/cgenie.png",
+      "destination": "_inc/systems/carousel-icons-art/cgenie.webp"
+    },
+    {
+      "id": "cgenie",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/cgenie.png",
+      "destination": "_inc/systems/carousel-icons-icons/cgenie.webp"
+    },
+    {
+      "id": "chihiro",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/chihiro.jpg",
+      "destination": "_inc/systems/carousel-icons-art/chihiro.webp"
+    },
+    {
+      "id": "chihiro",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/chihiro.png",
+      "destination": "_inc/systems/carousel-icons-icons/chihiro.webp"
+    },
+    {
+      "id": "cinematronics",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/cinematronics.png",
+      "destination": "_inc/systems/carousel-icons-art/cinematronics.webp"
+    },
+    {
+      "id": "cinematronics",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/cinematronics.png",
+      "destination": "_inc/systems/carousel-icons-icons/cinematronics.webp"
+    },
+    {
+      "id": "comad",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/comad.png",
+      "destination": "_inc/systems/carousel-icons-art/comad.webp"
+    },
+    {
+      "id": "comad",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/comad.png",
+      "destination": "_inc/systems/carousel-icons-icons/comad.webp"
+    },
+    {
+      "id": "commanderx16",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/commanderx16.jpg",
+      "destination": "_inc/systems/carousel-icons-art/commanderx16.webp"
+    },
+    {
+      "id": "commanderx16",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/commanderx16.png",
+      "destination": "_inc/systems/carousel-icons-icons/commanderx16.webp"
+    },
+    {
+      "id": "corsixth",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/corsixth.jpg",
+      "destination": "_inc/systems/carousel-icons-art/corsixth.webp"
+    },
+    {
+      "id": "corsixth",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/corsixth.png",
+      "destination": "_inc/systems/carousel-icons-icons/corsixth.webp"
+    },
+    {
+      "id": "cplus4",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/cplus4.jpg",
+      "destination": "_inc/systems/carousel-icons-art/cplus4.webp"
+    },
+    {
+      "id": "cplus4",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/cplus4.png",
+      "destination": "_inc/systems/carousel-icons-icons/cplus4.webp"
+    },
+    {
+      "id": "dataeast",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/dataeast.png",
+      "destination": "_inc/systems/carousel-icons-art/dataeast.webp"
+    },
+    {
+      "id": "dataeast",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/dataeast.png",
+      "destination": "_inc/systems/carousel-icons-icons/dataeast.webp"
+    },
+    {
+      "id": "devilutionx",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/devilutionx.jpg",
+      "destination": "_inc/systems/carousel-icons-art/devilutionx.webp"
+    },
+    {
+      "id": "devilutionx",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/devilutionx.png",
+      "destination": "_inc/systems/carousel-icons-icons/devilutionx.webp"
+    },
+    {
+      "id": "dice",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/dice.jpg",
+      "destination": "_inc/systems/carousel-icons-art/dice.webp"
+    },
+    {
+      "id": "dxx-rebirth",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/dxx-rebirth.jpg",
+      "destination": "_inc/systems/carousel-icons-art/dxx-rebirth.webp"
+    },
+    {
+      "id": "dynax",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/dynax.png",
+      "destination": "_inc/systems/carousel-icons-art/dynax.webp"
+    },
+    {
+      "id": "dynax",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/dynax.png",
+      "destination": "_inc/systems/carousel-icons-icons/dynax.webp"
+    },
+    {
+      "id": "eagames",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/eagames.jpg",
+      "destination": "_inc/systems/carousel-icons-art/eagames.webp"
+    },
+    {
+      "id": "ecwolf",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/ecwolf.jpg",
+      "destination": "_inc/systems/carousel-icons-art/ecwolf.webp"
+    },
+    {
+      "id": "ecwolf",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/ecwolf.png",
+      "destination": "_inc/systems/carousel-icons-icons/ecwolf.webp"
+    },
+    {
+      "id": "eduke32",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/eduke32.jpg",
+      "destination": "_inc/systems/carousel-icons-art/eduke32.webp"
+    },
+    {
+      "id": "eduke32",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/eduke32.png",
+      "destination": "_inc/systems/carousel-icons-icons/eduke32.webp"
+    },
+    {
+      "id": "eighting",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/eighting.png",
+      "destination": "_inc/systems/carousel-icons-art/eighting.webp"
+    },
+    {
+      "id": "eighting",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/eighting.png",
+      "destination": "_inc/systems/carousel-icons-icons/eighting.webp"
+    },
+    {
+      "id": "enterprise",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/enterprise.jpg",
+      "destination": "_inc/systems/carousel-icons-art/enterprise.webp"
+    },
+    {
+      "id": "enterprise",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/enterprise.png",
+      "destination": "_inc/systems/carousel-icons-icons/enterprise.webp"
+    },
+    {
+      "id": "etlegacy",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/etlegacy.jpg",
+      "destination": "_inc/systems/carousel-icons-art/etlegacy.webp"
+    },
+    {
+      "id": "etlegacy",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/etlegacy.png",
+      "destination": "_inc/systems/carousel-icons-icons/etlegacy.webp"
+    },
+    {
+      "id": "exidy",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/exidy.png",
+      "destination": "_inc/systems/carousel-icons-art/exidy.webp"
+    },
+    {
+      "id": "exidy",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/exidy.png",
+      "destination": "_inc/systems/carousel-icons-icons/exidy.webp"
+    },
+    {
+      "id": "exl100",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/exl100.png",
+      "destination": "_inc/systems/carousel-icons-art/exl100.webp"
+    },
+    {
+      "id": "exl100",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/exl100.png",
+      "destination": "_inc/systems/carousel-icons-icons/exl100.webp"
+    },
+    {
+      "id": "fallout1-ce",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/fallout1-ce.jpg",
+      "destination": "_inc/systems/carousel-icons-art/fallout1-ce.webp"
+    },
+    {
+      "id": "fallout1-ce",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/fallout1-ce.png",
+      "destination": "_inc/systems/carousel-icons-icons/fallout1-ce.webp"
+    },
+    {
+      "id": "fallout2-ce",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/fallout2-ce.jpg",
+      "destination": "_inc/systems/carousel-icons-art/fallout2-ce.webp"
+    },
+    {
+      "id": "fallout2-ce",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/fallout2-ce.png",
+      "destination": "_inc/systems/carousel-icons-icons/fallout2-ce.webp"
+    },
+    {
+      "id": "fbn",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/fbn.jpg",
+      "destination": "_inc/systems/carousel-icons-art/fbn.webp"
+    },
+    {
+      "id": "fbn",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/fbn.png",
+      "destination": "_inc/systems/carousel-icons-icons/fbn.webp"
+    },
+    {
+      "id": "flatpak",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/flatpak.jpg",
+      "destination": "_inc/systems/carousel-icons-art/flatpak.webp"
+    },
+    {
+      "id": "flatpak",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/flatpak.png",
+      "destination": "_inc/systems/carousel-icons-icons/flatpak.webp"
+    },
+    {
+      "id": "fury",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/fury.jpg",
+      "destination": "_inc/systems/carousel-icons-art/fury.webp"
+    },
+    {
+      "id": "fury",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/fury.png",
+      "destination": "_inc/systems/carousel-icons-icons/fury.webp"
+    },
+    {
+      "id": "gaelco",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/gaelco.jpg",
+      "destination": "_inc/systems/carousel-icons-art/gaelco.webp"
+    },
+    {
+      "id": "gaelco",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/gaelco.png",
+      "destination": "_inc/systems/carousel-icons-icons/gaelco.webp"
+    },
+    {
+      "id": "ggh",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/ggh.jpg",
+      "destination": "_inc/systems/carousel-icons-art/ggh.webp"
+    },
+    {
+      "id": "ggh",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/ggh.png",
+      "destination": "_inc/systems/carousel-icons-icons/ggh.webp"
+    },
+    {
+      "id": "gog",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/gog.jpg",
+      "destination": "_inc/systems/carousel-icons-art/gog.webp"
+    },
+    {
+      "id": "gottlieb",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/gottlieb.png",
+      "destination": "_inc/systems/carousel-icons-art/gottlieb.webp"
+    },
+    {
+      "id": "gottlieb",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/gottlieb.png",
+      "destination": "_inc/systems/carousel-icons-icons/gottlieb.webp"
+    },
+    {
+      "id": "gzdoom",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/gzdoom.jpg",
+      "destination": "_inc/systems/carousel-icons-art/gzdoom.webp"
+    },
+    {
+      "id": "gzdoom",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/gzdoom.png",
+      "destination": "_inc/systems/carousel-icons-icons/gzdoom.webp"
+    },
+    {
+      "id": "hcl",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/hcl.jpg",
+      "destination": "_inc/systems/carousel-icons-art/hcl.webp"
+    },
+    {
+      "id": "hcl",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/hcl.png",
+      "destination": "_inc/systems/carousel-icons-icons/hcl.webp"
+    },
+    {
+      "id": "heroic",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/heroic.jpg",
+      "destination": "_inc/systems/carousel-icons-art/heroic.webp"
+    },
+    {
+      "id": "heroic",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/heroic.png",
+      "destination": "_inc/systems/carousel-icons-icons/heroic.webp"
+    },
+    {
+      "id": "hikaru",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/hikaru.jpg",
+      "destination": "_inc/systems/carousel-icons-art/hikaru.webp"
+    },
+    {
+      "id": "hikaru",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/hikaru.png",
+      "destination": "_inc/systems/carousel-icons-icons/hikaru.webp"
+    },
+    {
+      "id": "hurrican",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/hurrican.jpg",
+      "destination": "_inc/systems/carousel-icons-art/hurrican.webp"
+    },
+    {
+      "id": "hurrican",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/hurrican.png",
+      "destination": "_inc/systems/carousel-icons-icons/hurrican.webp"
+    },
+    {
+      "id": "igs",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/igs.jpg",
+      "destination": "_inc/systems/carousel-icons-art/igs.webp"
+    },
+    {
+      "id": "igs",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/igs.png",
+      "destination": "_inc/systems/carousel-icons-icons/igs.webp"
+    },
+    {
+      "id": "ikemen",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/ikemen.jpg",
+      "destination": "_inc/systems/carousel-icons-art/ikemen.webp"
+    },
+    {
+      "id": "ikemen",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/ikemen.png",
+      "destination": "_inc/systems/carousel-icons-icons/ikemen.webp"
+    },
+    {
+      "id": "internet",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/internet.jpg",
+      "destination": "_inc/systems/carousel-icons-art/internet.webp"
+    },
+    {
+      "id": "internet",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/internet.png",
+      "destination": "_inc/systems/carousel-icons-icons/internet.webp"
+    },
+    {
+      "id": "iortcw",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/iortcw.jpg",
+      "destination": "_inc/systems/carousel-icons-art/iortcw.webp"
+    },
+    {
+      "id": "iortcw",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/iortcw.png",
+      "destination": "_inc/systems/carousel-icons-icons/iortcw.webp"
+    },
+    {
+      "id": "irem",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/irem.jpg",
+      "destination": "_inc/systems/carousel-icons-art/irem.webp"
+    },
+    {
+      "id": "irem",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/irem.png",
+      "destination": "_inc/systems/carousel-icons-icons/irem.webp"
+    },
+    {
+      "id": "jaleco",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/jaleco.png",
+      "destination": "_inc/systems/carousel-icons-art/jaleco.webp"
+    },
+    {
+      "id": "jaleco",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/jaleco.png",
+      "destination": "_inc/systems/carousel-icons-icons/jaleco.webp"
+    },
+    {
+      "id": "jupace",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/jupace.png",
+      "destination": "_inc/systems/carousel-icons-art/jupace.webp"
+    },
+    {
+      "id": "jupace",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/jupace.png",
+      "destination": "_inc/systems/carousel-icons-icons/jupace.webp"
+    },
+    {
+      "id": "kaneko",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/kaneko.png",
+      "destination": "_inc/systems/carousel-icons-art/kaneko.webp"
+    },
+    {
+      "id": "kaneko",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/kaneko.png",
+      "destination": "_inc/systems/carousel-icons-icons/kaneko.webp"
+    },
+    {
+      "id": "konami",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/konami.png",
+      "destination": "_inc/systems/carousel-icons-art/konami.webp"
+    },
+    {
+      "id": "konami",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/konami.png",
+      "destination": "_inc/systems/carousel-icons-icons/konami.webp"
+    },
+    {
+      "id": "konamigq",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/konamigq.jpg",
+      "destination": "_inc/systems/carousel-icons-art/konamigq.webp"
+    },
+    {
+      "id": "konamigq",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/konamigq.png",
+      "destination": "_inc/systems/carousel-icons-icons/konamigq.webp"
+    },
+    {
+      "id": "konamigv",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/konamigv.jpg",
+      "destination": "_inc/systems/carousel-icons-art/konamigv.webp"
+    },
+    {
+      "id": "konamigv",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/konamigv.png",
+      "destination": "_inc/systems/carousel-icons-icons/konamigv.webp"
+    },
+    {
+      "id": "lightgun",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/lightgun.jpg",
+      "destination": "_inc/systems/carousel-icons-art/lightgun.webp"
+    },
+    {
+      "id": "lightgun",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/lightgun.png",
+      "destination": "_inc/systems/carousel-icons-icons/lightgun.webp"
+    },
+    {
+      "id": "lindbergh",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/lindbergh.jpg",
+      "destination": "_inc/systems/carousel-icons-art/lindbergh.webp"
+    },
+    {
+      "id": "linux",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/linux.jpg",
+      "destination": "_inc/systems/carousel-icons-art/linux.webp"
+    },
+    {
+      "id": "linux",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/linux.png",
+      "destination": "_inc/systems/carousel-icons-icons/linux.webp"
+    },
+    {
+      "id": "loopy",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/loopy.jpg",
+      "destination": "_inc/systems/carousel-icons-art/loopy.webp"
+    },
+    {
+      "id": "mame-libretro",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/mame-libretro.png",
+      "destination": "_inc/systems/carousel-icons-art/mame-libretro.webp"
+    },
+    {
+      "id": "mame-libretro",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/mame-libretro.png",
+      "destination": "_inc/systems/carousel-icons-icons/mame-libretro.webp"
+    },
+    {
+      "id": "mame-mame4all",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/controllers/mame-mame4all.svg",
+      "destination": "_inc/systems/carousel-icons-art/mame-mame4all.webp"
+    },
+    {
+      "id": "mame-mame4all",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/controllers/mame-mame4all.svg",
+      "destination": "_inc/systems/carousel-icons-icons/mame-mame4all.webp"
+    },
+    {
+      "id": "megadrive-msu",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/megadrive-msu.jpg",
+      "destination": "_inc/systems/carousel-icons-art/megadrive-msu.webp"
+    },
+    {
+      "id": "megadrive-msu",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/megadrive-msu.png",
+      "destination": "_inc/systems/carousel-icons-icons/megadrive-msu.webp"
+    },
+    {
+      "id": "megadrivemsu",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/controllers/megadrivemsu.svg",
+      "destination": "_inc/systems/carousel-icons-art/megadrivemsu.webp"
+    },
+    {
+      "id": "megadrivemsu",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/controllers/megadrivemsu.svg",
+      "destination": "_inc/systems/carousel-icons-icons/megadrivemsu.webp"
+    },
+    {
+      "id": "midway",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/midway.png",
+      "destination": "_inc/systems/carousel-icons-art/midway.webp"
+    },
+    {
+      "id": "midway",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/midway.png",
+      "destination": "_inc/systems/carousel-icons-icons/midway.webp"
+    },
+    {
+      "id": "mitchell",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/mitchell.png",
+      "destination": "_inc/systems/carousel-icons-art/mitchell.webp"
+    },
+    {
+      "id": "mitchell",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/mitchell.png",
+      "destination": "_inc/systems/carousel-icons-icons/mitchell.webp"
+    },
+    {
+      "id": "model1",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/model1.jpg",
+      "destination": "_inc/systems/carousel-icons-art/model1.webp"
+    },
+    {
+      "id": "model1",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/model1.png",
+      "destination": "_inc/systems/carousel-icons-icons/model1.webp"
+    },
+    {
+      "id": "mrboom",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/mrboom.jpg",
+      "destination": "_inc/systems/carousel-icons-art/mrboom.webp"
+    },
+    {
+      "id": "mrboom",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/mrboom.png",
+      "destination": "_inc/systems/carousel-icons-icons/mrboom.webp"
+    },
+    {
+      "id": "msu-md",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/msu-md.jpg",
+      "destination": "_inc/systems/carousel-icons-art/msu-md.webp"
+    },
+    {
+      "id": "msu-md",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/msu-md.png",
+      "destination": "_inc/systems/carousel-icons-icons/msu-md.webp"
+    },
+    {
+      "id": "namco",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/namco.png",
+      "destination": "_inc/systems/carousel-icons-art/namco.webp"
+    },
+    {
+      "id": "namco",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/namco.png",
+      "destination": "_inc/systems/carousel-icons-icons/namco.webp"
+    },
+    {
+      "id": "namco11",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/namco11.jpg",
+      "destination": "_inc/systems/carousel-icons-art/namco11.webp"
+    },
+    {
+      "id": "namco11",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/namco11.png",
+      "destination": "_inc/systems/carousel-icons-icons/namco11.webp"
+    },
+    {
+      "id": "namco12",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/namco12.jpg",
+      "destination": "_inc/systems/carousel-icons-art/namco12.webp"
+    },
+    {
+      "id": "namco12",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/namco12.png",
+      "destination": "_inc/systems/carousel-icons-icons/namco12.webp"
+    },
+    {
+      "id": "neogeo64",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/neogeo64.jpg",
+      "destination": "_inc/systems/carousel-icons-art/neogeo64.webp"
+    },
+    {
+      "id": "neogeo64",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/neogeo64.png",
+      "destination": "_inc/systems/carousel-icons-icons/neogeo64.webp"
+    },
+    {
+      "id": "nichibutsu",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/nichibutsu.png",
+      "destination": "_inc/systems/carousel-icons-art/nichibutsu.webp"
+    },
+    {
+      "id": "nichibutsu",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/nichibutsu.png",
+      "destination": "_inc/systems/carousel-icons-icons/nichibutsu.webp"
+    },
+    {
+      "id": "nintendo",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/nintendo.png",
+      "destination": "_inc/systems/carousel-icons-art/nintendo.webp"
+    },
+    {
+      "id": "nintendo",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/nintendo.png",
+      "destination": "_inc/systems/carousel-icons-icons/nintendo.webp"
+    },
+    {
+      "id": "nmk",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/nmk.png",
+      "destination": "_inc/systems/carousel-icons-art/nmk.webp"
+    },
+    {
+      "id": "nmk",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/nmk.png",
+      "destination": "_inc/systems/carousel-icons-icons/nmk.webp"
+    },
+    {
+      "id": "odcommander",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/odcommander.jpg",
+      "destination": "_inc/systems/carousel-icons-art/odcommander.webp"
+    },
+    {
+      "id": "odcommander",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/odcommander.png",
+      "destination": "_inc/systems/carousel-icons-icons/odcommander.webp"
+    },
+    {
+      "id": "opengoal",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/opengoal.jpg",
+      "destination": "_inc/systems/carousel-icons-art/opengoal.webp"
+    },
+    {
+      "id": "openjazz",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/controllers/openjazz.svg",
+      "destination": "_inc/systems/carousel-icons-art/openjazz.webp"
+    },
+    {
+      "id": "openjazz",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/controllers/openjazz.svg",
+      "destination": "_inc/systems/carousel-icons-icons/openjazz.webp"
+    },
+    {
+      "id": "openlara",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/openlara.jpg",
+      "destination": "_inc/systems/carousel-icons-art/openlara.webp"
+    },
+    {
+      "id": "openlara",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/openlara.png",
+      "destination": "_inc/systems/carousel-icons-icons/openlara.webp"
+    },
+    {
+      "id": "p2000t",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/p2000t.jpg",
+      "destination": "_inc/systems/carousel-icons-art/p2000t.webp"
+    },
+    {
+      "id": "pcw",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/pcw.jpg",
+      "destination": "_inc/systems/carousel-icons-art/pcw.webp"
+    },
+    {
+      "id": "pcw",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/pcw.png",
+      "destination": "_inc/systems/carousel-icons-icons/pcw.webp"
+    },
+    {
+      "id": "pdark",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/pdark.jpg",
+      "destination": "_inc/systems/carousel-icons-art/pdark.webp"
+    },
+    {
+      "id": "pdp1",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/pdp1.jpg",
+      "destination": "_inc/systems/carousel-icons-art/pdp1.webp"
+    },
+    {
+      "id": "pdp1",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/pdp1.png",
+      "destination": "_inc/systems/carousel-icons-icons/pdp1.webp"
+    },
+    {
+      "id": "pecom64",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/pecom64.png",
+      "destination": "_inc/systems/carousel-icons-art/pecom64.webp"
+    },
+    {
+      "id": "pecom64",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/pecom64.png",
+      "destination": "_inc/systems/carousel-icons-icons/pecom64.webp"
+    },
+    {
+      "id": "pegasus",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/pegasus.png",
+      "destination": "_inc/systems/carousel-icons-art/pegasus.webp"
+    },
+    {
+      "id": "pegasus",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/pegasus.png",
+      "destination": "_inc/systems/carousel-icons-icons/pegasus.webp"
+    },
+    {
+      "id": "pico",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/pico.jpg",
+      "destination": "_inc/systems/carousel-icons-art/pico.webp"
+    },
+    {
+      "id": "pico",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/pico.png",
+      "destination": "_inc/systems/carousel-icons-icons/pico.webp"
+    },
+    {
+      "id": "pinballfx",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/pinballfx.jpg",
+      "destination": "_inc/systems/carousel-icons-art/pinballfx.webp"
+    },
+    {
+      "id": "pinballfx",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/pinballfx.png",
+      "destination": "_inc/systems/carousel-icons-icons/pinballfx.webp"
+    },
+    {
+      "id": "pinballfx2",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/pinballfx2.jpg",
+      "destination": "_inc/systems/carousel-icons-art/pinballfx2.webp"
+    },
+    {
+      "id": "pinballfx2",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/pinballfx2.png",
+      "destination": "_inc/systems/carousel-icons-icons/pinballfx2.webp"
+    },
+    {
+      "id": "pinballfx3",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/pinballfx3.jpg",
+      "destination": "_inc/systems/carousel-icons-art/pinballfx3.webp"
+    },
+    {
+      "id": "pinballfx3",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/pinballfx3.png",
+      "destination": "_inc/systems/carousel-icons-icons/pinballfx3.webp"
+    },
+    {
+      "id": "pinballm",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/pinballm.jpg",
+      "destination": "_inc/systems/carousel-icons-art/pinballm.webp"
+    },
+    {
+      "id": "pocketstation",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/pocketstation.png",
+      "destination": "_inc/systems/carousel-icons-art/pocketstation.webp"
+    },
+    {
+      "id": "pocketstation",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/pocketstation.png",
+      "destination": "_inc/systems/carousel-icons-icons/pocketstation.webp"
+    },
+    {
+      "id": "powerbomberman",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/powerbomberman.jpg",
+      "destination": "_inc/systems/carousel-icons-art/powerbomberman.webp"
+    },
+    {
+      "id": "projectarcade",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/projectarcade.jpg",
+      "destination": "_inc/systems/carousel-icons-art/projectarcade.webp"
+    },
+    {
+      "id": "projectarcade",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/projectarcade.png",
+      "destination": "_inc/systems/carousel-icons-icons/projectarcade.webp"
+    },
+    {
+      "id": "psikyo",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/psikyo.png",
+      "destination": "_inc/systems/carousel-icons-art/psikyo.webp"
+    },
+    {
+      "id": "psikyo",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/psikyo.png",
+      "destination": "_inc/systems/carousel-icons-icons/psikyo.webp"
+    },
+    {
+      "id": "quake3",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/quake3.jpg",
+      "destination": "_inc/systems/carousel-icons-art/quake3.webp"
+    },
+    {
+      "id": "quake3",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/quake3.png",
+      "destination": "_inc/systems/carousel-icons-icons/quake3.webp"
+    },
+    {
+      "id": "rawthrills",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/rawthrills.jpg",
+      "destination": "_inc/systems/carousel-icons-art/rawthrills.webp"
+    },
+    {
+      "id": "rawthrills",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/rawthrills.png",
+      "destination": "_inc/systems/carousel-icons-icons/rawthrills.webp"
+    },
+    {
+      "id": "raze",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/raze.jpg",
+      "destination": "_inc/systems/carousel-icons-art/raze.webp"
+    },
+    {
+      "id": "raze",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/raze.png",
+      "destination": "_inc/systems/carousel-icons-icons/raze.webp"
+    },
+    {
+      "id": "reminiscence",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/reminiscence.jpg",
+      "destination": "_inc/systems/carousel-icons-art/reminiscence.webp"
+    },
+    {
+      "id": "reminiscence",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/reminiscence.png",
+      "destination": "_inc/systems/carousel-icons-icons/reminiscence.webp"
+    },
+    {
+      "id": "residualvm",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/residualvm.jpg",
+      "destination": "_inc/systems/carousel-icons-art/residualvm.webp"
+    },
+    {
+      "id": "residualvm",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/residualvm.png",
+      "destination": "_inc/systems/carousel-icons-icons/residualvm.webp"
+    },
+    {
+      "id": "retrobat",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/retrobat.jpg",
+      "destination": "_inc/systems/carousel-icons-art/retrobat.webp"
+    },
+    {
+      "id": "sammy",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/sammy.png",
+      "destination": "_inc/systems/carousel-icons-art/sammy.webp"
+    },
+    {
+      "id": "sammy",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/sammy.png",
+      "destination": "_inc/systems/carousel-icons-icons/sammy.webp"
+    },
+    {
+      "id": "sc-3000",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/sc-3000.jpg",
+      "destination": "_inc/systems/carousel-icons-art/sc-3000.webp"
+    },
+    {
+      "id": "sc-3000",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/sc-3000.png",
+      "destination": "_inc/systems/carousel-icons-icons/sc-3000.webp"
+    },
+    {
+      "id": "sdlpop",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/sdlpop.jpg",
+      "destination": "_inc/systems/carousel-icons-art/sdlpop.webp"
+    },
+    {
+      "id": "sdlpop",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/sdlpop.png",
+      "destination": "_inc/systems/carousel-icons-icons/sdlpop.webp"
+    },
+    {
+      "id": "sega",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/sega.png",
+      "destination": "_inc/systems/carousel-icons-art/sega.webp"
+    },
+    {
+      "id": "sega",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/sega.png",
+      "destination": "_inc/systems/carousel-icons-icons/sega.webp"
+    },
+    {
+      "id": "seibukaihatsu",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/seibukaihatsu.png",
+      "destination": "_inc/systems/carousel-icons-art/seibukaihatsu.webp"
+    },
+    {
+      "id": "seibukaihatsu",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/seibukaihatsu.png",
+      "destination": "_inc/systems/carousel-icons-icons/seibukaihatsu.webp"
+    },
+    {
+      "id": "semicom",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/semicom.png",
+      "destination": "_inc/systems/carousel-icons-art/semicom.webp"
+    },
+    {
+      "id": "semicom",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/semicom.png",
+      "destination": "_inc/systems/carousel-icons-icons/semicom.webp"
+    },
+    {
+      "id": "setup",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/setup.jpg",
+      "destination": "_inc/systems/carousel-icons-art/setup.webp"
+    },
+    {
+      "id": "setup",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/setup.png",
+      "destination": "_inc/systems/carousel-icons-icons/setup.webp"
+    },
+    {
+      "id": "singe",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/singe.jpg",
+      "destination": "_inc/systems/carousel-icons-art/singe.webp"
+    },
+    {
+      "id": "snes-msu",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/snes-msu.jpg",
+      "destination": "_inc/systems/carousel-icons-art/snes-msu.webp"
+    },
+    {
+      "id": "snes-msu",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/snes-msu.png",
+      "destination": "_inc/systems/carousel-icons-icons/snes-msu.webp"
+    },
+    {
+      "id": "snes-msu1",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/snes-msu1.jpg",
+      "destination": "_inc/systems/carousel-icons-art/snes-msu1.webp"
+    },
+    {
+      "id": "snk",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/snk.png",
+      "destination": "_inc/systems/carousel-icons-art/snk.webp"
+    },
+    {
+      "id": "snk",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/snk.png",
+      "destination": "_inc/systems/carousel-icons-icons/snk.webp"
+    },
+    {
+      "id": "sonic-mania",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/sonic-mania.jpg",
+      "destination": "_inc/systems/carousel-icons-art/sonic-mania.webp"
+    },
+    {
+      "id": "sonic-mania",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/sonic-mania.png",
+      "destination": "_inc/systems/carousel-icons-icons/sonic-mania.webp"
+    },
+    {
+      "id": "sonic3-air",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/sonic3-air.jpg",
+      "destination": "_inc/systems/carousel-icons-art/sonic3-air.webp"
+    },
+    {
+      "id": "sonic3-air",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/sonic3-air.png",
+      "destination": "_inc/systems/carousel-icons-icons/sonic3-air.webp"
+    },
+    {
+      "id": "sonicretro",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/sonicretro.jpg",
+      "destination": "_inc/systems/carousel-icons-art/sonicretro.webp"
+    },
+    {
+      "id": "sonicretro",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/sonicretro.png",
+      "destination": "_inc/systems/carousel-icons-icons/sonicretro.webp"
+    },
+    {
+      "id": "spinner",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/controllers/spinner.svg",
+      "destination": "_inc/systems/carousel-icons-art/spinner.webp"
+    },
+    {
+      "id": "spinner",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/controllers/spinner.svg",
+      "destination": "_inc/systems/carousel-icons-icons/spinner.webp"
+    },
+    {
+      "id": "starship",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/starship.jpg",
+      "destination": "_inc/systems/carousel-icons-art/starship.webp"
+    },
+    {
+      "id": "superbroswar",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/superbroswar.jpg",
+      "destination": "_inc/systems/carousel-icons-art/superbroswar.webp"
+    },
+    {
+      "id": "superbroswar",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/superbroswar.png",
+      "destination": "_inc/systems/carousel-icons-icons/superbroswar.webp"
+    },
+    {
+      "id": "switch2",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/switch2.jpg",
+      "destination": "_inc/systems/carousel-icons-art/switch2.webp"
+    },
+    {
+      "id": "taito",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/taito.png",
+      "destination": "_inc/systems/carousel-icons-art/taito.webp"
+    },
+    {
+      "id": "taito",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/taito.png",
+      "destination": "_inc/systems/carousel-icons-icons/taito.webp"
+    },
+    {
+      "id": "taitofx1",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/taitofx1.jpg",
+      "destination": "_inc/systems/carousel-icons-art/taitofx1.webp"
+    },
+    {
+      "id": "taitofx1",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/taitofx1.png",
+      "destination": "_inc/systems/carousel-icons-icons/taitofx1.webp"
+    },
+    {
+      "id": "taitognet",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/taitognet.jpg",
+      "destination": "_inc/systems/carousel-icons-art/taitognet.webp"
+    },
+    {
+      "id": "taitognet",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/taitognet.png",
+      "destination": "_inc/systems/carousel-icons-icons/taitognet.webp"
+    },
+    {
+      "id": "tandy1k",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/tandy1k.jpg",
+      "destination": "_inc/systems/carousel-icons-art/tandy1k.webp"
+    },
+    {
+      "id": "tandy1k",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/tandy1k.png",
+      "destination": "_inc/systems/carousel-icons-icons/tandy1k.webp"
+    },
+    {
+      "id": "technos",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/technos.png",
+      "destination": "_inc/systems/carousel-icons-art/technos.webp"
+    },
+    {
+      "id": "technos",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/technos.png",
+      "destination": "_inc/systems/carousel-icons-icons/technos.webp"
+    },
+    {
+      "id": "tecmo",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/tecmo.png",
+      "destination": "_inc/systems/carousel-icons-art/tecmo.webp"
+    },
+    {
+      "id": "tecmo",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/tecmo.png",
+      "destination": "_inc/systems/carousel-icons-icons/tecmo.webp"
+    },
+    {
+      "id": "tecmotps",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/tecmotps.jpg",
+      "destination": "_inc/systems/carousel-icons-art/tecmotps.webp"
+    },
+    {
+      "id": "tecmotps",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/tecmotps.png",
+      "destination": "_inc/systems/carousel-icons-icons/tecmotps.webp"
+    },
+    {
+      "id": "teknoparrot",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/teknoparrot.jpg",
+      "destination": "_inc/systems/carousel-icons-art/teknoparrot.webp"
+    },
+    {
+      "id": "teknoparrot",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/teknoparrot.png",
+      "destination": "_inc/systems/carousel-icons-icons/teknoparrot.webp"
+    },
+    {
+      "id": "theforceengine",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/theforceengine.jpg",
+      "destination": "_inc/systems/carousel-icons-art/theforceengine.webp"
+    },
+    {
+      "id": "theforceengine",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/theforceengine.png",
+      "destination": "_inc/systems/carousel-icons-icons/theforceengine.webp"
+    },
+    {
+      "id": "toaplan",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/toaplan.png",
+      "destination": "_inc/systems/carousel-icons-art/toaplan.webp"
+    },
+    {
+      "id": "toaplan",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/toaplan.png",
+      "destination": "_inc/systems/carousel-icons-icons/toaplan.webp"
+    },
+    {
+      "id": "trackball",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/controllers/trackball.svg",
+      "destination": "_inc/systems/carousel-icons-art/trackball.webp"
+    },
+    {
+      "id": "trackball",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/controllers/trackball.svg",
+      "destination": "_inc/systems/carousel-icons-icons/trackball.webp"
+    },
+    {
+      "id": "turrican",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/controllers/turrican.svg",
+      "destination": "_inc/systems/carousel-icons-art/turrican.webp"
+    },
+    {
+      "id": "turrican",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/controllers/turrican.svg",
+      "destination": "_inc/systems/carousel-icons-icons/turrican.webp"
+    },
+    {
+      "id": "tyrian",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/tyrian.jpg",
+      "destination": "_inc/systems/carousel-icons-art/tyrian.webp"
+    },
+    {
+      "id": "tyrian",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/tyrian.png",
+      "destination": "_inc/systems/carousel-icons-icons/tyrian.webp"
+    },
+    {
+      "id": "universal",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/universal.png",
+      "destination": "_inc/systems/carousel-icons-art/universal.webp"
+    },
+    {
+      "id": "universal",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/universal.png",
+      "destination": "_inc/systems/carousel-icons-icons/universal.webp"
+    },
+    {
+      "id": "vg5k",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/vg5k.jpg",
+      "destination": "_inc/systems/carousel-icons-art/vg5k.webp"
+    },
+    {
+      "id": "vg5k",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/vg5k.png",
+      "destination": "_inc/systems/carousel-icons-icons/vg5k.webp"
+    },
+    {
+      "id": "vircon32",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/vircon32.jpg",
+      "destination": "_inc/systems/carousel-icons-art/vircon32.webp"
+    },
+    {
+      "id": "visco",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/visco.png",
+      "destination": "_inc/systems/carousel-icons-art/visco.webp"
+    },
+    {
+      "id": "visco",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/visco.png",
+      "destination": "_inc/systems/carousel-icons-icons/visco.webp"
+    },
+    {
+      "id": "vitaquake2",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/vitaquake2.jpg",
+      "destination": "_inc/systems/carousel-icons-art/vitaquake2.webp"
+    },
+    {
+      "id": "vitaquake2",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/vitaquake2.png",
+      "destination": "_inc/systems/carousel-icons-icons/vitaquake2.webp"
+    },
+    {
+      "id": "vsc",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/consoles/vsc.png",
+      "destination": "_inc/systems/carousel-icons-art/vsc.webp"
+    },
+    {
+      "id": "vsc",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/vsc.png",
+      "destination": "_inc/systems/carousel-icons-icons/vsc.webp"
+    },
+    {
+      "id": "windows_installers",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/windows_installers.jpg",
+      "destination": "_inc/systems/carousel-icons-art/windows_installers.webp"
+    },
+    {
+      "id": "windows_installers",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/windows_installers.png",
+      "destination": "_inc/systems/carousel-icons-icons/windows_installers.webp"
+    },
+    {
+      "id": "xash3d_fwgs",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/xash3d_fwgs.jpg",
+      "destination": "_inc/systems/carousel-icons-art/xash3d_fwgs.webp"
+    },
+    {
+      "id": "xash3d_fwgs",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/xash3d_fwgs.png",
+      "destination": "_inc/systems/carousel-icons-icons/xash3d_fwgs.webp"
+    },
+    {
+      "id": "xrick",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/xrick.jpg",
+      "destination": "_inc/systems/carousel-icons-art/xrick.webp"
+    },
+    {
+      "id": "xrick",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/xrick.png",
+      "destination": "_inc/systems/carousel-icons-icons/xrick.webp"
+    },
+    {
+      "id": "zaccariapinball",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/zaccariapinball.jpg",
+      "destination": "_inc/systems/carousel-icons-art/zaccariapinball.webp"
+    },
+    {
+      "id": "zinc",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/zinc.jpg",
+      "destination": "_inc/systems/carousel-icons-art/zinc.webp"
+    },
+    {
+      "id": "zn1",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/zn1.jpg",
+      "destination": "_inc/systems/carousel-icons-art/zn1.webp"
+    },
+    {
+      "id": "zn1",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/zn1.png",
+      "destination": "_inc/systems/carousel-icons-icons/zn1.webp"
+    },
+    {
+      "id": "zn2",
+      "role": "art",
+      "source": "es-theme-carbon-master/art/background/zn2.jpg",
+      "destination": "_inc/systems/carousel-icons-art/zn2.webp"
+    },
+    {
+      "id": "zn2",
+      "role": "icons",
+      "source": "es-theme-carbon-master/art/consoles/zn2.png",
+      "destination": "_inc/systems/carousel-icons-icons/zn2.webp"
+    }
+  ],
+  "metadataDefaultIds": [
+    "3dsen",
+    "64dd",
+    "aae",
+    "aarch",
+    "abuse",
+    "acclaim",
+    "actionmax",
+    "aleck64",
+    "alg",
+    "alphadenshi",
+    "amazon",
+    "amcoe",
+    "amiga4000",
+    "amiga500",
+    "apogee",
+    "apogeesoftware",
+    "appleios",
+    "aquarius",
+    "astrocde",
+    "atari",
+    "atari8bit",
+    "atlus",
+    "auto-asiaticboard",
+    "auto-runandgun",
+    "auto-spinner",
+    "auto-trackball",
+    "banpresto",
+    "bbc",
+    "bennugd",
+    "boom3",
+    "bstone",
+    "c128",
+    "c16",
+    "c20",
+    "cannonball",
+    "capcom",
+    "cassettevision",
+    "cave",
+    "cave3rd",
+    "cavestory",
+    "cdi",
+    "cdogs",
+    "centurye",
+    "cgenie",
+    "cgenius",
+    "chihiro",
+    "cinematronics",
+    "coleco",
+    "comad",
+    "commanderx16",
+    "corsixth",
+    "cplus4",
+    "darkforces",
+    "dataeast",
+    "devilutionx",
+    "dice",
+    "dxx-rebirth",
+    "dynavision",
+    "dynax",
+    "eagames",
+    "ecwolf",
+    "eduke32",
+    "eighting",
+    "enterprise",
+    "etlegacy",
+    "exidy",
+    "exl100",
+    "fallout1-ce",
+    "fallout2-ce",
+    "fbn",
+    "flatpak",
+    "fmtownsmarty",
+    "freejdme",
+    "fury",
+    "gaelco",
+    "gamegearh",
+    "gb-msu",
+    "gb2players",
+    "gba2players",
+    "gbahack",
+    "gbc2players",
+    "gemrb",
+    "ggh",
+    "gmloader",
+    "gog",
+    "gong",
+    "gottlieb",
+    "gzdoom",
+    "hbmame",
+    "hcl",
+    "heroic",
+    "hikaru",
+    "homebrew",
+    "hurrican",
+    "ibmpc",
+    "igs",
+    "ikemen",
+    "imageviewer",
+    "incredibletech",
+    "internet",
+    "iortcw",
+    "iqueplayer",
+    "irem",
+    "jaleco",
+    "jupace",
+    "kaneko",
+    "karaoke",
+    "konami",
+    "konamigq",
+    "konamigv",
+    "library",
+    "lightgun",
+    "lindbergh",
+    "linux",
+    "loopy",
+    "love",
+    "makecode",
+    "mame-libretro",
+    "mame-mame4all",
+    "mame4all",
+    "megadrive-msu",
+    "megadrivemsu",
+    "megaplay",
+    "megatech",
+    "midway",
+    "mikrosha",
+    "mitchell",
+    "moonlight",
+    "mrboom",
+    "msu-md",
+    "msx2+",
+    "msxlaserdisk",
+    "namco",
+    "namco11",
+    "namco12",
+    "namco22",
+    "namco3xx",
+    "neocdz",
+    "neogeo64",
+    "neogeomvs",
+    "nesj",
+    "nichibutsu",
+    "nintendo",
+    "nmk",
+    "nreader",
+    "o2em",
+    "odcommander",
+    "opengoal",
+    "openjazz",
+    "openlara",
+    "p2000t",
+    "pc60",
+    "pcw",
+    "pdark",
+    "pdp1",
+    "pecom64",
+    "pegasus",
+    "pico",
+    "pinballfx",
+    "pinballfx2",
+    "pinballfx3",
+    "pinballm",
+    "playchoice",
+    "pocketstation",
+    "powerbomberman",
+    "projectarcade",
+    "ps4pro",
+    "psikyo",
+    "pygame",
+    "pyxel",
+    "quake3",
+    "rawthrills",
+    "raze",
+    "recordings",
+    "reminiscence",
+    "residualvm",
+    "retrobat",
+    "retrobat_old",
+    "sammy",
+    "sc-3000",
+    "sc3000",
+    "sdlpop",
+    "sega",
+    "segaclassics",
+    "segasystem32",
+    "seibu",
+    "seibukaihatsu",
+    "semicom",
+    "seta",
+    "setup",
+    "singe",
+    "snes-msu",
+    "snes-msu1",
+    "snk",
+    "soh",
+    "sonic-mania",
+    "sonic3-air",
+    "sonicretro",
+    "spinner",
+    "starship",
+    "stratagus",
+    "superbroswar",
+    "svc",
+    "switch2",
+    "taito",
+    "taitofx1",
+    "taitognet",
+    "taitox",
+    "tandy1k",
+    "technos",
+    "tecmo",
+    "tecmotps",
+    "teknoparrot",
+    "theforceengine",
+    "toaplan",
+    "trackball",
+    "turrican",
+    "tvgame",
+    "typex",
+    "typex2",
+    "tyrian",
+    "tyrquake",
+    "universal",
+    "vemulator",
+    "vg5k",
+    "videopacplus",
+    "vircon32",
+    "vis",
+    "visco",
+    "vitaquake2",
+    "vsc",
+    "windows_installers",
+    "xash3d_fwgs",
+    "xrick",
+    "zaccariapinball",
+    "zinc",
+    "zn1",
+    "zn2"
+  ]
+}
