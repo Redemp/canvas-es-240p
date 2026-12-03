@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<theme>
+  <variables>
+    <systemName>Tyrian</systemName>
+    <systemDescription>${system.fullName}</systemDescription>
+    <systemManufacturer>Ports</systemManufacturer>
+    <systemReleaseYear> </systemReleaseYear>
+    <systemReleaseDate> </systemReleaseDate>
+    <systemReleaseDateFormated> </systemReleaseDateFormated>
+    <systemHardwareType>Port</systemHardwareType>
+    <systemCoverSize>1-1</systemCoverSize>
+    <systemColor>222222</systemColor>
+    <systemColorPalette1>999999</systemColorPalette1>
+    <systemColorPalette2>777777</systemColorPalette2>
+    <systemColorPalette3>555555</systemColorPalette3>
+    <systemColorPalette4>333333</systemColorPalette4>
+    <systemCartSize>1-1</systemCartSize>
+    <screensize>4-3</screensize>
+  </variables>
+</theme>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+  <formatVersion>7</formatVersion>
+  <!-- System item templates resolve these values before the final layout. -->
+  <variables>
+    <systemDescriptionFontSize>0.035</systemDescriptionFontSize>
+    <systemYearFontSize>0.032</systemYearFontSize>
+  </variables>
+</theme>

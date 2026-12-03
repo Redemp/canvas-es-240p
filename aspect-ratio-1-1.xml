@@ -136,7 +136,7 @@ based on 1920 x 1080
 									<zIndex>10</zIndex>
 							</text>
 							<image name="theLogoImage" pos="0.5 0.755" origin="0.5 0" maxSize="0.6 0.18" linearSmooth="true">
-							<path>${themePath}/_inc/systems/logos/{system:theme}.svg</path>
+							<path>firstfile("${themePath}/_inc/systems/logos/" + {system:theme} + ".svg", "${themePath}/_inc/systems/logos/" + {system:theme} + ".png")</path>
 							<zIndex>6</zIndex>
 							<color>${systemInfoColor}</color>
 							</image>
@@ -223,7 +223,7 @@ based on 1920 x 1080
 							</storyboard>
 						</image>
 						<image name="theLogoImage" pos="0.5 0.65" origin="0.5 0" maxSize="0.45 0.25" linearSmooth="true" extra="true">
-							<path>${themePath}/_inc/systems/logos/{system:theme}.svg</path>
+							<path>firstfile("${themePath}/_inc/systems/logos/" + {system:theme} + ".svg", "${themePath}/_inc/systems/logos/" + {system:theme} + ".png")</path>
 							<zIndex>5</zIndex>
 							<color>${systemInfoColor}</color>
 							</image>
@@ -348,7 +348,7 @@ based on 1920 x 1080
 					<zIndex>5</zIndex>
 				</text>
 		        <image name="theLogoImage" pos="0.5 0.92" origin="0.5 0.75" maxSize="0.6 0.16" linearSmooth="true">
-              		<path>${themePath}/_inc/systems/logos/{system:theme}.svg</path>
+              		<path>firstfile("${themePath}/_inc/systems/logos/" + {system:theme} + ".svg", "${themePath}/_inc/systems/logos/" + {system:theme} + ".png")</path>
 					<zIndex>4</zIndex>
 					<color>${systemInfoColor}</color>
             	</image>
@@ -432,7 +432,7 @@ based on 1920 x 1080
 					<zIndex>6</zIndex>
 				</text>
 				<image name="theLogoImage" pos="0.5 0.8" origin="0.5 1" maxSize="0.45 0.20" linearSmooth="true">
-					<path>${themePath}/_inc/systems/logos/{system:theme}.svg</path>
+					<path>firstfile("${themePath}/_inc/systems/logos/" + {system:theme} + ".svg", "${themePath}/_inc/systems/logos/" + {system:theme} + ".png")</path>
 					<zIndex>6</zIndex>
 					<color>${systemInfoColor}</color>
 					</image>

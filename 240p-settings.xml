@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- English 240p captions; other languages and normal-resolution captions retain upstream text. -->
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <menu240p.label1>Metadata Image Type</menu240p.label1>
+    <menu240p.label2>Metadata Rating/Playtime</menu240p.label2>
+    <menu240p.label3>Automatic Grid-Detailed Size</menu240p.label3>
+  </variables>
+  <variables if="${crt240pEnabled} == 1" />
+  <variables if="${crt240pEnabled} == 1" lang="en">
+    <menu240p.label1>Image type</menu240p.label1>
+    <menu240p.label2>Rating / playtime</menu240p.label2>
+    <menu240p.label3>Detail grid size</menu240p.label3>
+  </variables>
+</theme>
